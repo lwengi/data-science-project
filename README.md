@@ -27,12 +27,61 @@ Python, Pandas, NumPy, Matplotlib, Plotly, Folium, Scikit-learn, Jupyter Noteboo
 The Asia-Pacific region records far more frequent large-magnitude earthquakes; however, population exposure patterns differ due to uneven settlement density. The US West Coast shows clustered seismicity along the San Andreas Fault system with well-documented urban exposure.]
 
 ## Repository Structure
-├── data/               # Raw and cleaned earthquake & population datasets
-├── notebooks/          # Jupyter notebooks for geospatial analysis and plotting
-├── figures/            # Maps, time-series charts and comparison plots
-├── CISC7204 Class A_Team03 Final Project Proposal.pdf   # Full group final report
-├── requirements.txt    # Python package dependencies
-└── README.md
+├── requirements.txt
+├── config.json
+├── tests/
+│   └── test_declustering_time_units.py
+├── docs/
+│   ├── DATA_DICTIONARY.md
+│   ├── README_legacy_california_only.md
+│   ├── VALIDATION.md
+│   ├── VISUAL_DESIGN_REVIEW.md
+│   ├── FINAL_ARCHIVE_VALIDATION.json
+│   ├── PROPOSAL_REVIEW.md
+│   └── REVISION_SUMMARY.md
+├── README.md
+├── results/
+│   ├── asia_pacific_comparison/
+│   │   ├── tables/
+│   │   ├── figures/
+│   │   ├── analysis_results.json
+│   │   ├── analysis_report.html
+│   │   └── findings.md
+│   ├── tables/
+│   ├── figures/
+│   ├── validation_summary.json
+│   ├── analysis_results.json
+│   ├── annual_summary.xlsx
+│   ├── analysis_report.html
+│   └── findings.md
+├── documents/
+│   ├── meeting_minutes/
+│   ├── video/
+│   ├── proposal/
+│   └── work_plan/
+├── data/
+│   ├── source_provenance.json
+│   ├── manifests/
+│   ├── processed/
+│   │   ├── california_region/
+│   │   └── asia_pacific/
+│   ├── raw/
+│   │   ├── boundaries/
+│   │   ├── population/
+│   │   ├── usgs_comcat_completeness/
+│   │   └── usgs_comcat/
+│   └── reference/
+├── notebooks/
+│   └── CA_Earthquake_Improved.ipynb
+└── src/
+    ├── validate_archive.py
+    ├── run_analysis.py
+    ├── methodology_analysis.py
+    ├── download_methodology_data.py
+    ├── download_catalogs.py
+    ├── add_methodology_completion.py
+    ├── add_asia_pacific_extension.py
+    └── add_proposal_alignment_extension.py
 
 ## How to Run
 1. Clone this repository
