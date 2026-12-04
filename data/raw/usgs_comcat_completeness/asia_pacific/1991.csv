@@ -1,0 +1,1125 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1991-01-01T04:50:15.630Z,29.447,139.4,401.6,4.4,mb,,,,0.5,us,usp0004k21,2014-11-07T00:47:43.264Z,"Izu Islands, Japan region",earthquake,,25.1,,9,reviewed,us,us
+1991-01-01T12:14:23.980Z,0.944,126.256,78.1,4.4,mb,,,,0.5,us,usp0004k2e,2014-11-07T00:47:43.543Z,"126 km W of Ternate, Indonesia",earthquake,,10.3,,3,reviewed,us,us
+1991-01-01T14:40:36.390Z,-16.716,177.144,33,4.4,mb,,,,1.4,us,usp0004k2h,2014-11-07T00:47:43.592Z,"104 km NNW of Lautoka, Fiji",earthquake,,,,4,reviewed,us,us
+1991-01-01T23:57:01.750Z,36.736,71.402,33,4.2,mb,,,,1,us,usp0004k31,2014-11-07T00:47:44.123Z,"13 km WNW of Ashk?sham, Afghanistan",earthquake,,,,3,reviewed,us,us
+1991-01-02T08:37:10.940Z,48.339,154.724,33,4.4,mb,,,,1.2,us,usp0004k3h,2014-11-07T00:47:44.228Z,"278 km SSW of Severo-Kuril’sk, Russia",earthquake,,,,2,reviewed,us,us
+1991-01-02T23:19:00.030Z,23.7,121.355,10,3.6,mb,,,,1.4,us,usp0004k4c,2014-11-07T00:47:44.498Z,"39 km SW of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-01-03T09:40:57.160Z,-20.171,133.827,5,4.3,mb,,,,1.4,us,usp0004k5c,2014-11-07T00:47:44.854Z,"69 km SSW of Tennant Creek, Australia",earthquake,,,,2,reviewed,us,us
+1991-01-04T05:58:32.550Z,44.438,147.971,113.5,4.3,mb,,,,1.3,us,usp0004k6r,2014-11-07T00:47:45.749Z,"87 km S of Kuril’sk, Russia",earthquake,,16.2,,8,reviewed,us,us
+1991-01-04T12:55:18.370Z,-17.808,167.59,10,4.4,mb,,,,1.5,us,usp0004k76,2014-11-07T00:47:45.838Z,"77 km W of Port-Vila, Vanuatu",earthquake,,,,2,reviewed,us,us
+1991-01-04T16:03:04.110Z,-5.813,130.907,33,4.2,mb,,,,1.1,us,usp0004k79,2014-11-07T00:47:45.873Z,"205 km W of Tual, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-01-05T09:03:26.940Z,19.401,121.218,33,4.4,mb,,,,1.2,us,usp0004k7z,2014-11-07T00:47:46.519Z,"87 km N of Namuac, Philippines",earthquake,,,,4,reviewed,us,us
+1991-01-05T12:38:05.090Z,39.535,142.74,33,4,mb,,,,0.9,us,usp0004k89,2014-11-07T00:47:46.601Z,"68 km E of Yamada, Japan",earthquake,,,,3,reviewed,us,us
+1991-01-05T15:38:55.730Z,23.8,95.963,33,4.3,mb,,,,1.4,us,usp0004k8h,2014-11-07T00:47:46.721Z,"112 km NNW of Mogok, Myanmar",earthquake,,,,4,reviewed,us,us
+1991-01-06T06:59:24.730Z,-15.187,166.355,69,4.2,mb,,,,1.1,us,usp0004k9m,2014-11-07T00:47:46.942Z,"78 km WSW of Port-Olry, Vanuatu",earthquake,,10.5,,2,reviewed,us,us
+1991-01-06T13:56:48.970Z,0.122,122.723,81.8,4.4,mb,,,,0.1,us,usp0004ka2,2014-11-07T00:47:47.019Z,"59 km SW of Gorontalo, Indonesia",earthquake,,17,,4,reviewed,us,us
+1991-01-06T16:11:00.250Z,44.514,149.579,73.9,4.2,mb,,,,1,us,usp0004kac,2014-11-07T00:47:47.188Z,"156 km ESE of Kuril’sk, Russia",earthquake,,20.1,,10,reviewed,us,us
+1991-01-06T22:13:22.400Z,17.263,73.896,80.2,4.4,mb,,,,0.9,us,usp0004kap,2014-11-07T00:47:47.325Z,"12 km S of P?tan, India",earthquake,,17.2,,3,reviewed,us,us
+1991-01-06T23:56:42.680Z,33.463,132.292,64,4.3,mb,,,,0.7,us,usp0004kas,2014-11-07T00:47:47.492Z,"24 km W of ?zu, Japan",earthquake,,12.8,,6,reviewed,us,us
+1991-01-07T07:38:18.700Z,-31.486,177.529,33,4.2,mb,,,,1.3,us,usp0004kbe,2014-11-07T00:47:47.758Z,"north of New Zealand",earthquake,,,,1,reviewed,us,us
+1991-01-07T15:43:28.840Z,36.211,121.88,10,3.8,mb,,,,1.3,us,usp0004kc7,2014-11-07T00:47:47.837Z,"90 km SE of Dongcun, China",earthquake,,,,1,reviewed,us,us
+1991-01-08T11:37:35.090Z,15.848,147.242,33,4.3,mb,,,,1,us,usp0004kda,2014-11-07T00:47:47.915Z,"174 km ENE of Saipan, Northern Mariana Islands",earthquake,,,,4,reviewed,us,us
+1991-01-08T15:55:38.860Z,34.073,137.049,340.5,4.3,mb,,,,1,us,usp0004kdg,2014-11-07T00:47:47.926Z,"49 km SSE of Toba, Japan",earthquake,,8.5,,20,reviewed,us,us
+1991-01-09T01:18:19.680Z,20.851,120.2,33,4.3,mb,,,,1.4,us,usp0004ke2,2014-11-07T00:47:48.070Z,"139 km SSW of Hengchun, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-01-09T10:22:33.880Z,-17.598,123.98,10,4.3,mb,,,,1.1,us,usp0004kec,2014-11-07T00:47:48.291Z,"49 km SE of Derby, Australia",earthquake,,,,1,reviewed,us,us
+1991-01-09T20:43:18.020Z,44.674,141.694,226.2,4.2,mb,,,,0.6,us,usp0004key,2014-11-07T00:47:48.812Z,"66 km SE of Rishiri Town, Japan",earthquake,,30.6,,4,reviewed,us,us
+1991-01-10T01:33:18.100Z,34.331,74.662,33,3.9,mb,,,,0.4,us,usp0004kf8,2014-11-07T00:47:48.847Z,"5 km NE of H?jan, India",earthquake,,,,3,reviewed,us,us
+1991-01-11T02:18:36.960Z,44.047,147.898,137.1,4,mb,,,,1.5,us,usp0004kgw,2014-11-07T00:47:49.061Z,"98 km ENE of Shikotan, Russia",earthquake,,45.1,,3,reviewed,us,us
+1991-01-12T04:56:51.270Z,22.342,120.586,10,4.3,mb,,,,1.3,us,usp0004kjj,2014-11-07T00:47:49.444Z,"19 km SE of Donggang, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-01-12T07:51:28.090Z,14.737,119.272,33,4.4,mb,,,,0.7,us,usp0004kjp,2014-11-07T00:47:49.510Z,"89 km WSW of San Nicolas, Philippines",earthquake,,,,4,reviewed,us,us
+1991-01-12T17:48:43.910Z,25.954,125.356,149.6,4,mb,,,,0.6,us,usp0004kka,2014-11-07T00:47:49.576Z,"127 km N of Hirara, Japan",earthquake,,16.8,,5,reviewed,us,us
+1991-01-12T23:16:38.150Z,23.695,121.758,10,4.3,mb,,,,1.3,us,usp0004kkk,2014-11-07T00:47:49.609Z,"34 km SSE of Hualien City, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-01-13T06:35:44.790Z,23.848,96.221,33,3.8,mb,,,,0.3,us,usp0004km1,2014-11-07T00:47:49.903Z,"107 km NNW of Mogok, Myanmar",earthquake,,,,1,reviewed,us,us
+1991-01-13T07:45:01.810Z,-10.098,123.226,33,4,mb,,,,1,us,usp0004km4,2014-11-07T00:47:49.909Z,"42 km W of Kupang, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-01-13T21:51:54.740Z,41.79,81.286,33,4.3,mb,,,,0.3,us,usp0004kna,2014-11-07T00:47:50.049Z,"107 km NE of Aksu, China",earthquake,,,,3,reviewed,us,us
+1991-01-14T01:22:40.280Z,23.673,121.377,10,3.6,mb,,,,1.1,us,usp0004knj,2014-11-07T00:47:50.063Z,"40 km SW of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-01-14T06:38:58.860Z,37.961,71.844,33,4.2,mb,,,,0.9,us,usp0004kny,2014-11-07T00:47:50.081Z,"58 km NNE of Khorugh, Tajikistan",earthquake,,,,5,reviewed,us,us
+1991-01-14T07:45:59.140Z,21.524,143.273,250,4.4,mb,,,,1,us,usp0004kp8,2014-11-07T00:47:50.127Z,"Mariana Islands region",earthquake,,,,7,reviewed,us,us
+1991-01-14T09:12:40.080Z,30.374,70.132,33,4.4,mb,,,,1.7,us,usp0004kpb,2014-11-07T00:47:50.135Z,"60 km NW of Dera Ghazi Khan, Pakistan",earthquake,,,,9,reviewed,us,us
+1991-01-14T17:57:20.370Z,7.414,126.563,81.7,4.2,mb,,,,1,us,usp0004kpy,2014-11-07T00:47:50.195Z,"3 km SSE of San Luis, Philippines",earthquake,,18.8,,4,reviewed,us,us
+1991-01-15T00:21:14.190Z,-15.796,178.12,33,4.1,md,,,,0.5,us,usp0004kqa,2014-11-07T00:47:50.238Z,"150 km WNW of Labasa, Fiji",earthquake,,,,,reviewed,us,sva
+1991-01-15T08:10:30.420Z,-13.119,118.406,33,4.2,mb,,,,0.8,us,usp0004kqq,2014-11-07T00:47:50.381Z,"northwest of Australia",earthquake,,,,2,reviewed,us,us
+1991-01-15T21:00:28.260Z,-13.556,167.289,263.2,4,mb,,,,1.1,us,usp0004kr8,2014-11-07T00:47:50.438Z,"45 km NW of Sola, Vanuatu",earthquake,,34.7,,2,reviewed,us,us
+1991-01-16T09:30:13.640Z,17.192,120.844,33,4,mb,,,,0.8,us,usp0004krs,2014-11-07T00:47:50.507Z,"10 km N of Besao, Philippines",earthquake,,,,1,reviewed,us,us
+1991-01-17T05:00:47.360Z,22.411,144.774,33,4.3,mb,,,,1.5,us,usp0004ksr,2014-11-07T00:47:50.578Z,"Volcano Islands, Japan region",earthquake,,,,2,reviewed,us,us
+1991-01-17T23:05:28.000Z,15.723,122.741,33,4.4,mb,,,,1,us,usp0004kth,2014-11-07T00:47:50.669Z,"111 km NE of Karligan, Philippines",earthquake,,,,8,reviewed,us,us
+1991-01-18T09:32:24.210Z,16.739,146.196,80.2,3.9,mb,,,,0.7,us,usp0004kub,2014-11-07T00:47:50.748Z,"175 km NNE of Saipan, Northern Mariana Islands",earthquake,,37.7,,2,reviewed,us,us
+1991-01-18T12:38:07.950Z,45.844,150.557,85.8,3.8,mb,,,,1.4,us,usp0004kuk,2014-11-07T00:47:50.786Z,"220 km ENE of Kuril’sk, Russia",earthquake,,23.6,,3,reviewed,us,us
+1991-01-18T12:40:09.600Z,23.705,121.291,10,4.1,mb,,,,1.5,us,usp0004kum,2014-11-07T00:47:50.788Z,"43 km SE of Puli, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-01-18T16:15:23.980Z,14.958,147.623,33,4.1,mb,,,,0.4,us,usp0004kut,2014-11-07T00:47:50.796Z,"202 km E of Saipan, Northern Mariana Islands",earthquake,,,,1,reviewed,us,us
+1991-01-18T16:52:14.440Z,9.904,92.993,100.8,4.3,mb,,,,1.2,us,usp0004kuu,2014-11-07T00:47:50.797Z,"196 km S of Port Blair, India",earthquake,,21,,6,reviewed,us,us
+1991-01-18T20:28:10.310Z,-7.35,126.642,341.8,4.4,mb,,,,0.9,us,usp0004kux,2014-11-07T00:47:50.801Z,"126 km N of Baukau, Timor Leste",earthquake,,12.7,,8,reviewed,us,us
+1991-01-19T00:18:54.840Z,15.701,122.788,33,4.2,mb,,,,1.2,us,usp0004kv5,2014-11-07T00:47:50.885Z,"113 km NE of Karligan, Philippines",earthquake,,,,2,reviewed,us,us
+1991-01-19T12:27:57.940Z,15.109,147.696,33,4.2,mb,,,,0.5,us,usp0004kw8,2014-11-07T00:47:50.971Z,"208 km E of Saipan, Northern Mariana Islands",earthquake,,,,3,reviewed,us,us
+1991-01-19T12:28:43.370Z,23.144,124.112,33,4.3,mb,,,,0.5,us,usp0004kw9,2014-11-07T00:47:50.973Z,"133 km S of Ishigaki, Japan",earthquake,,,,1,reviewed,us,us
+1991-01-19T13:24:09.400Z,23.614,121.742,10,4.4,mb,,,,1.4,us,usp0004kwc,2014-11-07T00:47:50.980Z,"42 km SSE of Hualien City, Taiwan",earthquake,,,,5,reviewed,us,us
+1991-01-19T13:52:19.820Z,23.62,121.751,10,4.2,mb,,,,1.1,us,usp0004kwg,2014-11-07T00:47:50.991Z,"42 km SSE of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-01-19T15:59:45.690Z,23.71,121.133,10,4,mb,,,,0.6,us,usp0004kwq,2014-11-07T00:47:51.007Z,"32 km SSE of Puli, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-01-20T06:41:10.320Z,53.058,173.006,33,4.4,mb,,,,0.7,us,usp0004kxp,2020-09-14T18:45:36.808Z,"26 km NNW of Attu Station, Alaska",earthquake,,,,7,reviewed,us,us
+1991-01-20T13:45:11.410Z,48.693,149.245,426.4,4.2,mb,,,,0.7,us,usp0004ky7,2014-11-07T00:47:51.608Z,"northwest of the Kuril Islands",earthquake,,12.6,,9,reviewed,us,us
+1991-01-20T21:37:09.400Z,42.514,83.22,33,4.2,mb,,,,1.5,us,usp0004kyu,2014-11-07T00:47:51.662Z,"91 km NNE of Kuqa, China",earthquake,,,,6,reviewed,us,us
+1991-01-20T22:08:16.590Z,-5.944,147.117,74.3,3.8,mb,,,,0.3,us,usp0004kyv,2014-11-07T00:47:51.664Z,"87 km N of Lae, Papua New Guinea",earthquake,,17.8,,1,reviewed,us,us
+1991-01-20T23:37:17.540Z,48.022,146.321,472.9,3.8,mb,,,,1.2,us,usp0004kz0,2014-11-07T00:47:51.685Z,"271 km ESE of Makarov, Russia",earthquake,,14.9,,5,reviewed,us,us
+1991-01-21T01:50:51.470Z,23.616,121.391,9.7,4.4,mb,,,,1.2,us,usp0004kz7,2014-11-07T00:47:51.729Z,"45 km SSW of Hualien City, Taiwan",earthquake,,3.9,,6,reviewed,us,us
+1991-01-21T22:13:48.610Z,23.646,121.338,10,4.1,mb,,,,1,us,usp0004m0j,2014-11-07T00:47:51.873Z,"45 km SW of Hualien City, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-01-22T00:44:07.830Z,-19.927,133.882,5,3.6,ml,,,,1.1,us,usp0004m0q,2014-11-07T00:47:51.886Z,"44 km SW of Tennant Creek, Australia",earthquake,,,,,reviewed,us,qis
+1991-01-22T18:40:57.600Z,23.6,121.395,10,3.6,mb,,,,1.4,us,usp0004m1h,2014-11-07T00:47:52.130Z,"46 km SSW of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-01-22T18:49:10.310Z,-10.259,118.968,33,4.2,mb,,,,1.1,us,usp0004m1j,2014-11-07T00:47:52.132Z,"156 km WSW of Waingapu, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-01-22T21:38:18.460Z,36.595,71.087,170.7,3.6,mb,,,,0.3,us,usp0004m1p,2014-11-07T00:47:52.144Z,"37 km SE of Jurm, Afghanistan",earthquake,,26.8,,2,reviewed,us,us
+1991-01-23T11:05:06.350Z,-20.31,168.023,33,4.3,mb,,,,1.3,us,usp0004m2b,2014-11-07T00:47:52.268Z,"103 km NE of Wé, New Caledonia",earthquake,,,,4,reviewed,us,us
+1991-01-23T18:26:36.630Z,34.719,141.79,33,4.4,mb,,,,1.1,us,usp0004m2u,2014-11-07T00:47:52.299Z,"140 km ESE of ?hara, Japan",earthquake,,,,5,reviewed,us,us
+1991-01-24T01:17:17.640Z,23.64,121.33,10,4.2,mb,,,,1.1,us,usp0004m31,2014-11-07T00:47:52.312Z,"46 km SW of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-01-24T04:01:23.620Z,23.628,121.36,10,3.9,mb,,,,1.2,us,usp0004m35,2014-11-07T00:47:52.320Z,"45 km SSW of Hualien City, Taiwan",earthquake,,,,5,reviewed,us,us
+1991-01-24T12:07:58.050Z,34.923,104.324,33,4,mb,,,,0.8,us,usp0004m3j,2014-11-07T00:47:52.348Z,"77 km NW of Mawu, China",earthquake,,,,2,reviewed,us,us
+1991-01-24T16:48:11.360Z,30.249,141.067,64.6,3.9,mb,,,,1.3,us,usp0004m3r,2014-11-07T00:47:52.363Z,"Izu Islands, Japan region",earthquake,,30,,3,reviewed,us,us
+1991-01-24T21:00:28.930Z,4.821,127.385,106.9,4,mb,,,,0.3,us,usp0004m3w,2014-11-07T00:47:52.384Z,"216 km SE of Pondaguitan, Philippines",earthquake,,15.6,,1,reviewed,us,us
+1991-01-25T09:06:49.360Z,24.194,122.639,33,4.1,mb,,,,0.9,us,usp0004m4f,2014-11-07T00:47:52.431Z,"47 km SW of Yonakuni, Japan",earthquake,,,,2,reviewed,us,us
+1991-01-26T06:31:04.840Z,37.393,72.064,33,4,mb,,,,1.4,us,usp0004m5n,2014-11-07T00:47:52.907Z,"46 km ESE of Khorugh, Tajikistan",earthquake,,,,4,reviewed,us,us
+1991-01-27T15:34:07.100Z,43.433,136.094,350.5,4,mb,,,,0.4,us,usp0004m78,2014-11-07T00:47:53.222Z,"73 km ESE of Ol’ga, Russia",earthquake,,31.8,,7,reviewed,us,us
+1991-01-27T18:02:18.120Z,36.715,141.706,55.8,4,mb,,,,0.8,us,usp0004m7e,2014-11-07T00:47:53.235Z,"82 km ESE of Iwaki, Japan",earthquake,,11.8,,3,reviewed,us,us
+1991-01-27T18:16:32.580Z,-19.948,168.332,30.5,4.4,mb,,,,1,us,usp0004m7f,2014-11-07T00:47:53.237Z,"Vanuatu",earthquake,,10.9,,5,reviewed,us,us
+1991-01-27T23:56:20.960Z,25.306,123.548,192.4,4.2,mb,,,,1.2,us,usp0004m80,2014-11-07T00:47:53.283Z,"108 km NNE of Yonakuni, Japan",earthquake,,10.9,,7,reviewed,us,us
+1991-01-28T00:26:09.370Z,32.275,83.205,33,3.5,mb,,,,1.1,us,usp0004m81,2014-11-07T00:47:53.286Z,"292 km NE of Burang, China",earthquake,,,,1,reviewed,us,us
+1991-01-28T02:36:42.000Z,-11.14,163.383,42.2,4.3,mb,,,,1.1,us,usp0004m87,2014-11-07T00:47:53.298Z,"Solomon Islands",earthquake,,25,,3,reviewed,us,us
+1991-01-29T08:31:14.560Z,14.129,144.862,169.6,4.3,mb,,,,0.8,us,usp0004ma5,2014-11-07T00:47:53.544Z,"65 km N of Yigo Village, Guam",earthquake,,5.3,,4,reviewed,us,us
+1991-01-29T18:48:55.760Z,-41.871,171.564,27.1,3.7,ml,,,,0.8,us,usp0004mas,2014-11-07T00:47:53.610Z,"13 km SSW of Westport, New Zealand",earthquake,,6.2,,,reviewed,us,wel
+1991-01-29T21:19:38.360Z,-41.883,171.517,28,3.5,ml,,,,0.7,us,usp0004may,2014-11-07T00:47:53.625Z,"16 km SSW of Westport, New Zealand",earthquake,,6.7,,,reviewed,us,wel
+1991-01-30T07:52:01.060Z,52.288,160.619,33,4.3,mb,,,,0.3,us,usp0004mbg,2014-11-07T00:47:53.733Z,"off the east coast of the Kamchatka Peninsula, Russia",earthquake,,,,4,reviewed,us,us
+1991-01-30T18:08:52.820Z,24.191,125.368,33,4.4,mb,,,,1.1,us,usp0004mbz,2014-11-07T00:47:53.771Z,"68 km S of Hirara, Japan",earthquake,,,,8,reviewed,us,us
+1991-01-30T19:53:40.850Z,45.969,144.58,33,4.1,mb,,,,1.3,us,usp0004mc4,2014-11-07T00:47:53.803Z,"157 km ESE of Korsakov, Russia",earthquake,,,,1,reviewed,us,us
+1991-01-30T21:49:47.450Z,52.775,160.604,33,4.3,mb,,,,1,us,usp0004mc8,2014-11-07T00:47:53.812Z,"134 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,,,,8,reviewed,us,us
+1991-01-31T00:08:47.320Z,34.855,124.036,33,4.1,mb,,,,1.2,us,usp0004mcd,2014-11-07T00:47:53.821Z,"189 km W of Sinan, South Korea",earthquake,,,,4,reviewed,us,us
+1991-02-01T03:27:52.620Z,23.909,122.847,10,3.7,mb,,,,1.1,us,usp0004mds,2014-11-07T00:47:55.402Z,"63 km SSW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-02-02T06:24:05.850Z,34.794,104.838,10,3.5,mb,,,,0.7,us,usp0004mfp,2014-11-07T00:47:56.730Z,"41 km N of Mawu, China",earthquake,,,,1,reviewed,us,us
+1991-02-02T09:43:46.640Z,-12.25,118.02,33,4.2,mb,,,,1.3,us,usp0004mfu,2014-11-07T00:47:56.799Z,"south of Sumbawa, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-02-02T11:35:45.720Z,20.679,94.666,112.7,4.4,mb,,,,1.1,us,usp0004mfx,2014-11-07T00:47:56.843Z,"29 km SSW of Chauk, Myanmar",earthquake,,17.1,,1,reviewed,us,us
+1991-02-02T16:58:31.390Z,24.891,124.331,10,4.1,mb,,,,1.4,us,usp0004mg8,2014-11-07T00:47:56.954Z,"63 km NNE of Ishigaki, Japan",earthquake,,,,4,reviewed,us,us
+1991-02-02T21:17:26.430Z,39.502,142.749,58.4,4.1,mb,,,,0.7,us,usp0004mgg,2014-11-07T00:47:57.045Z,"68 km E of Yamada, Japan",earthquake,,18.3,,2,reviewed,us,us
+1991-02-03T08:46:17.860Z,-2.928,138.443,33,4.2,mb,,,,1.6,us,usp0004mh2,2014-11-07T00:47:57.174Z,"246 km W of Abepura, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-02-03T13:22:10.680Z,25.394,91.662,33,3.8,mb,,,,0.7,us,usp0004mha,2014-11-07T00:47:57.382Z,"10 km NNW of Cherrapunji, India",earthquake,,,,2,reviewed,us,us
+1991-02-03T18:38:12.230Z,36.643,69.634,33,4.1,mb,,,,1.1,us,usp0004mhh,2014-11-07T00:47:57.413Z,"13 km SE of Taloqan, Afghanistan",earthquake,,,,3,reviewed,us,us
+1991-02-04T06:09:48.280Z,36.05,140.21,84.7,3.8,mb,,,,0.7,us,usp0004mj5,2014-11-07T00:47:57.589Z,"near the east coast of Honshu, Japan",earthquake,,4.9,,3,reviewed,us,us
+1991-02-05T19:37:23.690Z,-15.165,166.485,79.1,4.2,mb,,,,0.7,us,usp0004mkm,2014-11-07T00:47:57.962Z,"64 km WSW of Port-Olry, Vanuatu",earthquake,,11.8,,2,reviewed,us,us
+1991-02-06T07:39:33.350Z,-6.099,142.017,33,4.3,mb,,,,1.2,us,usp0004mm7,2014-11-07T00:47:58.105Z,"80 km E of Kiunga, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-02-06T10:15:57.250Z,44.617,150.128,33,3.8,mb,,,,0.8,us,usp0004mmc,2014-11-07T00:47:58.192Z,"190 km ESE of Kuril’sk, Russia",earthquake,,,,1,reviewed,us,us
+1991-02-06T10:32:42.590Z,23.917,121.693,10,3.9,mb,,,,1.3,us,usp0004mme,2014-11-07T00:47:58.198Z,"11 km SE of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-06T19:38:41.100Z,25.273,95.41,137.8,4,mb,,,,0.3,us,usp0004mms,2014-11-07T00:47:58.264Z,"101 km ESE of Phek, India",earthquake,,19.8,,1,reviewed,us,us
+1991-02-07T04:28:08.570Z,51.543,173.816,33,4.1,mb,,,,0.8,us,usp0004mnd,2020-09-14T18:49:23.041Z,"151 km SSE of Attu Station, Alaska",earthquake,,,,3,reviewed,us,us
+1991-02-07T12:23:32.190Z,12.277,144.462,48.4,4.4,mb,,,,0.7,us,usp0004mny,2014-11-07T00:47:58.596Z,"111 km SSW of Merizo Village, Guam",earthquake,,13.2,,3,reviewed,us,us
+1991-02-07T16:26:33.570Z,28.078,128.498,126,4.4,mb,,,,1.2,us,usp0004mp4,2014-11-07T00:47:58.614Z,"101 km WSW of Naze, Japan",earthquake,,18.3,,7,reviewed,us,us
+1991-02-07T17:48:25.330Z,42.938,146.305,33,4.4,mb,,,,0.8,us,usp0004mp8,2014-11-07T00:47:58.630Z,"73 km SE of Nemuro, Japan",earthquake,,,,4,reviewed,us,us
+1991-02-07T18:55:41.540Z,36.251,76.254,33,3.7,mb,,,,0.9,us,usp0004mpa,2014-11-07T00:47:58.644Z,"119 km NNE of Skardu, Pakistan",earthquake,,,,1,reviewed,us,us
+1991-02-08T05:11:52.450Z,51.596,173.884,33,3.9,mb,,,,0.7,us,usp0004mpr,2020-09-14T18:49:14.141Z,"147 km SSE of Attu Station, Alaska",earthquake,,,,2,reviewed,us,us
+1991-02-09T11:59:20.730Z,38.218,144.169,33,4.1,mb,,,,0.6,us,usp0004mra,2014-11-07T00:47:58.929Z,"232 km ESE of Kamaishi, Japan",earthquake,,,,1,reviewed,us,us
+1991-02-09T15:29:24.170Z,28.257,104.127,10,3.6,mb,,,,1.2,us,usp0004mrg,2014-11-07T00:47:58.949Z,"61 km WSW of Xunchang, China",earthquake,,,,1,reviewed,us,us
+1991-02-09T20:18:42.330Z,39.653,74.874,33,4.2,mb,,,,1.1,us,usp0004mrr,2014-11-07T00:47:59.094Z,"97 km WNW of Kashgar, China",earthquake,,,,4,reviewed,us,us
+1991-02-09T23:59:48.450Z,-39.702,78.767,10,4.4,mb,,,,0.4,us,usp0004mrx,2014-11-07T00:47:59.113Z,"Mid-Indian Ridge",earthquake,,,,3,reviewed,us,us
+1991-02-10T19:48:55.420Z,51.993,177.085,73.5,4,mb,,,,0.8,us,usp0004msr,2020-09-14T18:48:58.832Z,"281 km ESE of Attu Station, Alaska",earthquake,,10.5,,3,reviewed,us,us
+1991-02-10T20:29:22.450Z,49.114,154.09,33,4.4,mb,,,,1.6,us,usp0004msu,2014-11-07T00:47:59.303Z,"227 km SW of Severo-Kuril’sk, Russia",earthquake,,,,7,reviewed,us,us
+1991-02-11T00:29:50.710Z,51.742,173.967,33,4.1,mb,,,,1.1,us,usp0004mt3,2020-09-14T18:48:56.442Z,"133 km SSE of Attu Station, Alaska",earthquake,,,,3,reviewed,us,us
+1991-02-11T08:07:46.090Z,35.872,140.152,75.1,4.2,mb,,,,0.9,us,usp0004mtj,2014-11-07T00:47:59.372Z,"4 km SW of Ry?gasaki, Japan",earthquake,,6.3,,4,reviewed,us,us
+1991-02-11T09:38:45.470Z,-6.446,130.024,183.6,4.4,mb,,,,0.9,us,usp0004mtn,2014-11-07T00:47:59.391Z,"Banda Sea",earthquake,,19.3,,2,reviewed,us,us
+1991-02-11T11:20:03.130Z,21.588,142.825,300,4,mb,,,,0.4,us,usp0004mtv,2014-11-07T00:47:59.415Z,"Mariana Islands region",earthquake,,,,3,reviewed,us,us
+1991-02-11T22:17:36.960Z,23.814,121.671,10,4.3,mb,,,,1,us,usp0004mu9,2014-11-07T00:47:59.469Z,"19 km SSE of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-02-11T22:22:11.370Z,24.512,123.391,33,4.4,mb,,,,0.5,us,usp0004mua,2014-11-07T00:47:59.472Z,"southwestern Ryukyu Islands, Japan",earthquake,,,,2,reviewed,us,us
+1991-02-12T03:23:34.240Z,36.764,71.142,190.8,4.3,mb,,,,0.8,us,usp0004mum,2014-11-07T00:47:59.498Z,"29 km ESE of Jurm, Afghanistan",earthquake,,22.7,,6,reviewed,us,us
+1991-02-12T14:02:56.300Z,30.614,79.288,33,4.1,mb,,,,1.2,us,usp0004mvf,2014-11-07T00:47:59.639Z,"24 km NNW of P?palkoti, India",earthquake,,,,2,reviewed,us,us
+1991-02-12T21:40:06.370Z,32.678,72.382,33,4.4,mb,,,,1.3,us,usp0004mvw,2014-11-07T00:47:59.666Z,"27 km S of Talagang, Pakistan",earthquake,,,,4,reviewed,us,us
+1991-02-13T10:53:24.870Z,29.591,141.406,33,4.3,mb,,,,1.3,us,usp0004mwb,2014-11-07T00:47:59.713Z,"Izu Islands, Japan region",earthquake,,,,5,reviewed,us,us
+1991-02-13T11:24:56.440Z,37.935,102.019,33,3.5,mb,,,,1.3,us,usp0004mwc,2014-11-07T00:47:59.715Z,"53 km W of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1991-02-15T23:45:55.190Z,2.422,66.669,10,4.3,mb,,,,0.8,us,usp0004mzn,2014-11-07T00:48:00.246Z,"Carlsberg Ridge",earthquake,,,,3,reviewed,us,us
+1991-02-16T00:07:20.600Z,-8.914,158.946,33,4.1,mb,,,,0.7,us,usp0004mzq,2014-11-07T00:48:00.368Z,"Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-02-16T00:09:44.080Z,-14.908,167.793,33,4,mb,,,,1.2,us,usp0004mzr,2014-11-07T00:48:00.380Z,"78 km E of Port-Olry, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-02-16T00:19:50.600Z,33.688,104.896,33,3.8,ml,,,,0.7,us,usp0004mzs,2014-11-07T00:48:00.391Z,"81 km S of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-02-16T01:47:31.910Z,48.084,154.531,33,4.3,mb,,,,0.6,us,usp0004mzy,2014-11-07T00:48:00.549Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-02-16T03:11:38.360Z,-3.871,130.214,33,4.2,mb,,,,1.3,us,usp0004n02,2014-11-07T00:48:00.589Z,"155 km ESE of Amahai, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-02-16T18:13:01.610Z,23.682,121.342,10,3.9,mb,,,,0.5,us,usp0004n0t,2014-11-07T00:48:01.013Z,"42 km SW of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-16T19:18:22.570Z,23.67,121.35,10,3.9,mb,,,,0.3,us,usp0004n0x,2014-11-07T00:48:01.019Z,"42 km SW of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-17T19:02:06.490Z,31.685,132.101,33,4.1,mb,,,,1.2,us,usp0004n1v,2014-11-07T00:48:01.161Z,"69 km ESE of Miyazaki, Japan",earthquake,,,,2,reviewed,us,us
+1991-02-17T19:20:12.070Z,23.801,122.452,33,3.9,mb,,,,0.5,us,usp0004n1w,2014-11-07T00:48:01.164Z,"88 km ESE of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-18T11:17:49.710Z,1.174,123.203,33,4.4,mb,,,,0.5,us,usp0004n2y,2014-11-07T00:48:01.444Z,"72 km NNE of Gorontalo, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-02-19T15:05:20.700Z,23.855,121.676,10,3.8,mb,,,,1.5,us,usp0004n4j,2014-11-07T00:48:02.189Z,"15 km SSE of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-20T02:01:23.200Z,38.275,143.689,32.5,4.3,mb,,,,1.3,us,usp0004n5e,2014-11-07T00:48:02.296Z,"193 km ESE of ?funato, Japan",earthquake,,13.8,,3,reviewed,us,us
+1991-02-20T12:26:18.000Z,33.483,83.316,33,3.5,md,,,,1.6,us,usp0004n67,2014-11-07T00:48:03.151Z,"western Xizang",earthquake,,,,,reviewed,us,ndi
+1991-02-21T06:05:10.560Z,36.805,71.672,33,4.2,mb,,,,0.9,us,usp0004n7d,2014-11-07T00:48:04.236Z,"10 km NNE of Ishqoshim, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-02-23T07:14:44.910Z,37.463,113.461,33,3.5,ml,,,,0.7,us,usp0004nac,2014-11-07T00:48:04.583Z,"44 km SSW of Yangquan, China",earthquake,,,,,reviewed,us,bji
+1991-02-23T07:29:03.840Z,37.303,71.463,33,4.2,mb,,,,0.4,us,usp0004nae,2014-11-07T00:48:04.597Z,"22 km SSW of Khorugh, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-02-23T08:52:16.610Z,-4.774,144.755,33,4.4,mb,,,,1.2,us,usp0004nag,2014-11-07T00:48:04.599Z,"109 km SE of Angoram, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-02-24T13:15:24.720Z,44.004,148.674,33,4.1,mb,,,,1.1,us,usp0004ncf,2014-11-07T00:48:04.973Z,"149 km SSE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-02-24T16:32:50.020Z,51.352,179.508,85.7,4.3,mb,,,,1.2,us,usp0004ncn,2020-09-14T18:47:38.822Z,"273 km WSW of Adak, Alaska",earthquake,,11.7,,4,reviewed,us,us
+1991-02-25T04:44:06.430Z,11.44,124.856,60,4.4,mb,,,,0.7,us,usp0004nd1,2014-11-07T00:48:05.016Z,"2 km NE of Babatngon, Philippines",earthquake,,,,3,reviewed,us,us
+1991-02-25T09:13:40.310Z,22.714,121.583,10,3.6,mb,,,,0.8,us,usp0004nd6,2014-11-07T00:48:05.051Z,"116 km NE of Hengchun, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-02-25T10:46:48.960Z,38.158,73.981,33,3.8,mb,,,,1,us,usp0004nda,2014-11-07T00:48:05.061Z,"1 km SE of Murghob, Tajikistan",earthquake,,,,1,reviewed,us,us
+1991-02-25T12:12:35.430Z,36.441,70.896,195.5,4.4,mb,,,,1.1,us,usp0004nde,2014-11-07T00:48:05.075Z,"47 km S of Jurm, Afghanistan",earthquake,,,,8,reviewed,us,us
+1991-02-25T19:06:13.260Z,37.828,72.474,33,4.2,mb,,,,0.4,us,usp0004ndw,2014-11-07T00:48:05.285Z,"89 km ENE of Khorugh, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-02-25T20:08:38.710Z,52.778,172.635,33,4.1,mb,,,,0.8,us,usp0004ndz,2020-09-14T18:47:32.021Z,"37 km WSW of Attu Station, Alaska",earthquake,,,,2,reviewed,us,us
+1991-02-26T01:19:27.390Z,31.353,67.2,33,4.3,mb,,,,0.5,us,usp0004nec,2014-11-07T00:48:05.332Z,"82 km NW of Khadan Khak, Pakistan",earthquake,,,,1,reviewed,us,us
+1991-02-26T08:54:42.100Z,37.863,112.419,33,3.6,ml,,,,1.3,us,usp0004nem,2014-11-07T00:48:05.387Z,"12 km W of Taiyuan, China",earthquake,,,,,reviewed,us,bji
+1991-02-26T19:19:32.740Z,32.811,86.277,33,4.3,mb,,,,1.1,us,usp0004nf0,2014-11-07T00:48:05.425Z,"western Xizang",earthquake,,,,4,reviewed,us,us
+1991-02-26T21:54:56.000Z,16.991,145.364,128.4,4.3,mb,,,,0.6,us,usp0004nf3,2014-11-07T00:48:05.430Z,"201 km NNW of Saipan, Northern Mariana Islands",earthquake,,17.9,,3,reviewed,us,us
+1991-02-27T00:36:00.550Z,24.428,123.797,33,4.3,mb,,,,0.9,us,usp0004nfa,2014-11-07T00:48:05.444Z,"37 km WNW of Ishigaki, Japan",earthquake,,,,5,reviewed,us,us
+1991-02-27T13:24:41.840Z,36.493,70.819,198.8,4.3,mb,,,,1.2,us,usp0004nfw,2014-11-07T00:48:05.561Z,"41 km S of Jurm, Afghanistan",earthquake,,13.8,,7,reviewed,us,us
+1991-03-01T01:43:22.930Z,8.771,125.651,10,4.4,mb,,,,0.7,us,usp0004nhw,2014-11-07T00:48:07.271Z,"7 km SW of Sibagat, Philippines",earthquake,,,,5,reviewed,us,us
+1991-03-01T14:00:13.630Z,23.816,95.878,33,4.3,mb,,,,1.3,us,usp0004njk,2014-11-07T00:48:07.840Z,"118 km NNW of Mogok, Myanmar",earthquake,,,,6,reviewed,us,us
+1991-03-02T03:23:10.010Z,36.486,71.132,148.5,4.4,mb,,,,0.9,us,usp0004nk5,2014-11-07T00:48:08.605Z,"Afghanistan-Tajikistan-Pakistan region",earthquake,,12.6,,25,reviewed,us,us
+1991-03-02T04:56:37.430Z,24.091,121.807,34.8,4.4,mb,,,,1.3,us,usp0004nkb,2014-11-07T00:48:08.714Z,"24 km ENE of Hualien City, Taiwan",earthquake,,7.7,,9,reviewed,us,us
+1991-03-02T06:16:41.910Z,9.211,126.876,72,4.3,mb,,,,1.1,us,usp0004nkc,2014-11-07T00:48:08.728Z,"71 km ENE of Bacolod, Philippines",earthquake,,18.3,,4,reviewed,us,us
+1991-03-02T08:07:08.950Z,-9.195,124.316,84,4.4,mb,,,,0.6,us,usp0004nkf,2014-11-07T00:48:08.757Z,"7 km W of Pante Makasar, Timor Leste",earthquake,,31.3,,2,reviewed,us,us
+1991-03-02T16:09:53.100Z,7.225,127.342,10,4.2,mb,,,,0.7,us,usp0004nkr,2014-11-07T00:48:08.874Z,"85 km E of Santiago, Philippines",earthquake,,,,1,reviewed,us,us
+1991-03-03T04:36:44.680Z,23.879,121.914,10,4.2,mb,,,,1.5,us,usp0004nm9,2014-11-07T00:48:09.081Z,"33 km ESE of Hualien City, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-03-03T09:34:52.100Z,41.317,79.315,33,4,mb,,,,0.5,us,usp0004nmn,2014-11-07T00:48:09.160Z,"79 km WNW of Aykol, China",earthquake,,,,4,reviewed,us,us
+1991-03-03T10:11:25.780Z,16.363,120.395,10,4.1,mb,,,,1.2,us,usp0004nms,2014-11-07T00:48:09.189Z,"0 km E of Leones East, Philippines",earthquake,,,,5,reviewed,us,us
+1991-03-03T14:04:27.240Z,48.507,153.324,126.4,4.4,mb,,,,0.9,us,usp0004nmz,2014-11-07T00:48:09.218Z,"Kuril Islands",earthquake,,13.8,,18,reviewed,us,us
+1991-03-04T04:27:01.080Z,23.539,121.591,25.1,3.6,ml,,,,1,us,usp0004nns,2014-11-07T00:48:09.497Z,"48 km S of Hualien City, Taiwan",earthquake,,6.7,,,reviewed,us,bji
+1991-03-04T04:48:11.980Z,-6.264,150.669,33,4.4,mb,,,,1,us,usp0004nnt,2014-11-07T00:48:09.503Z,"98 km SE of Kimbe, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-03-05T01:49:24.040Z,22.687,120.588,34,4,mb,,,,1,us,usp0004npq,2014-11-07T00:48:09.684Z,"28 km NNE of Donggang, Taiwan",earthquake,,9.1,,3,reviewed,us,us
+1991-03-05T08:44:11.090Z,13.528,121.774,91.4,3.5,mb,,,,0.6,us,usp0004nq1,2014-11-07T00:48:09.759Z,"10 km W of Balanacan, Philippines",earthquake,,7.4,,1,reviewed,us,us
+1991-03-05T09:18:01.710Z,22.996,102.196,33,4.4,mb,,,,1.3,us,usp0004nq3,2014-11-07T00:48:09.764Z,"106 km WSW of Gejiu, China",earthquake,,,,5,reviewed,us,us
+1991-03-05T10:30:04.420Z,41.282,141.763,54.9,3.7,mb,,,,1.1,us,usp0004nq5,2014-11-07T00:48:09.778Z,"45 km E of Mutsu, Japan",earthquake,,9.8,,3,reviewed,us,us
+1991-03-05T23:19:33.930Z,36.83,71.474,153.8,4.4,mb,,,,0.4,us,usp0004nqv,2014-11-07T00:48:10.070Z,"17 km NW of Ishqoshim, Tajikistan",earthquake,,28.5,,6,reviewed,us,us
+1991-03-06T11:33:18.800Z,33.395,104.349,10,3.7,ml,,,,0.3,us,usp0004nrd,2014-11-07T00:48:10.194Z,"125 km SSW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-03-06T15:37:44.240Z,-9.127,123.503,222.4,4.1,mb,,,,1,us,usp0004nrk,2014-11-07T00:48:10.225Z,"59 km NNW of Naisano Dua, Indonesia",earthquake,,12.3,,3,reviewed,us,us
+1991-03-06T16:04:08.810Z,35.874,80.955,33,4.1,mb,,,,0.7,us,usp0004nrn,2014-11-07T00:48:10.252Z,"164 km SSE of Hotan, China",earthquake,,,,1,reviewed,us,us
+1991-03-07T00:50:35.710Z,-4.848,137.688,33,4.2,mb,,,,0.9,us,usp0004nrw,2014-11-07T00:48:10.280Z,"293 km SE of Nabire, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-03-07T05:36:28.300Z,37.537,105.537,10,4.3,mb,,,,1.5,us,usp0004ns2,2014-11-07T00:48:10.321Z,"121 km SSW of Yinchuan, China",earthquake,,,,5,reviewed,us,us
+1991-03-07T15:34:14.820Z,22.961,120.55,14.4,4.1,mb,,,,0.5,us,usp0004nsh,2014-11-07T00:48:10.381Z,"20 km SSE of Yujing, Taiwan",earthquake,,4.7,,2,reviewed,us,us
+1991-03-07T20:58:48.920Z,25.031,95.337,109,4.4,mb,,,,1,us,usp0004nst,2014-11-07T00:48:10.415Z,"109 km SE of Phek, India",earthquake,,19.8,,2,reviewed,us,us
+1991-03-08T05:08:18.080Z,-6.689,146.148,89.7,4.3,mb,,,,0.1,us,usp0004nt7,2014-11-07T00:48:10.463Z,"54 km SE of Kainantu, Papua New Guinea",earthquake,,37.4,,3,reviewed,us,us
+1991-03-09T20:48:41.760Z,36.459,70.927,220.6,4.1,mb,,,,0.5,us,usp0004nvh,2014-11-07T00:48:10.889Z,"45 km S of Jurm, Afghanistan",earthquake,,18.3,,6,reviewed,us,us
+1991-03-10T12:47:31.070Z,39.85,75.992,33,4.1,mb,,,,1.2,us,usp0004nwe,2014-11-07T00:48:11.080Z,"42 km N of Kashgar, China",earthquake,,,,6,reviewed,us,us
+1991-03-10T17:30:19.530Z,33.771,135.554,423.8,3.6,mb,,,,0.5,us,usp0004nwp,2014-11-07T00:48:11.112Z,"17 km ENE of Tanabe, Japan",earthquake,,11.7,,5,reviewed,us,us
+1991-03-10T18:16:14.730Z,13.154,145.85,33,4,mb,,,,1.2,us,usp0004nwt,2014-11-07T00:48:11.120Z,"112 km ESE of Yigo Village, Guam",earthquake,,,,4,reviewed,us,us
+1991-03-11T07:54:34.710Z,24.151,95.923,33,3.9,mb,,,,0.6,us,usp0004nxh,2014-11-07T00:48:11.425Z,"133 km W of Bhamo, Myanmar",earthquake,,,,1,reviewed,us,us
+1991-03-11T21:42:03.870Z,33.402,142.002,33,4,mb,,,,1.5,us,usp0004nyb,2014-11-07T00:48:11.559Z,"248 km SE of Katsuura, Japan",earthquake,,,,1,reviewed,us,us
+1991-03-11T23:27:17.190Z,33.171,142.106,33,4.3,mb,,,,0.5,us,usp0004nyc,2014-11-07T00:48:11.566Z,"274 km SE of Katsuura, Japan",earthquake,,,,2,reviewed,us,us
+1991-03-12T06:54:22.940Z,23.272,120.015,10,3.5,mb,,,,1.5,us,usp0004nyj,2014-11-07T00:48:11.608Z,"37 km NNW of Tainan, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-03-12T08:32:42.480Z,23.134,120.289,10,3.5,mb,,,,1.3,us,usp0004nys,2014-11-07T00:48:11.620Z,"17 km NNE of Tainan, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-03-12T11:22:13.930Z,23.23,120.057,10,3.6,mb,,,,1.6,us,usp0004nyz,2014-11-07T00:48:11.643Z,"30 km NNW of Tainan, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-03-12T19:16:47.750Z,23.051,120.091,10,3.9,mb,,,,1.6,us,usp0004nzc,2014-11-07T00:48:11.674Z,"14 km WNW of Tainan, Taiwan",earthquake,,,,5,reviewed,us,us
+1991-03-12T19:46:11.810Z,23.169,120.036,23,4.1,mb,,,,1.6,us,usp0004nze,2014-11-07T00:48:11.711Z,"26 km NW of Tainan, Taiwan",earthquake,,8.4,,3,reviewed,us,us
+1991-03-13T15:57:20.600Z,11.646,124.373,53.4,4,mb,,,,0.8,us,usp0004p0e,2014-11-07T00:48:11.822Z,"2 km NNW of Almeria, Philippines",earthquake,,11.3,,3,reviewed,us,us
+1991-03-13T16:31:17.990Z,37.939,121.094,33,4,mb,,,,1.3,us,usp0004p0h,2014-11-07T00:48:11.827Z,"32 km ENE of Dengzhou, China",earthquake,,,,4,reviewed,us,us
+1991-03-13T20:34:31.380Z,37.631,121.449,10,4,mb,,,,1.4,us,usp0004p0w,2014-11-07T00:48:11.979Z,"17 km N of Yantai, China",earthquake,,,,3,reviewed,us,us
+1991-03-14T15:00:21.470Z,6.76,94.256,33,4,mb,,,,0.7,us,usp0004p1t,2014-11-07T00:48:12.041Z,"151 km NW of Sabang, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-03-14T17:49:42.910Z,-13.067,118.819,33,4.1,mb,,,,1.7,us,usp0004p1y,2014-11-07T00:48:12.083Z,"northwest of Australia",earthquake,,,,8,reviewed,us,us
+1991-03-14T19:54:22.240Z,-18.315,167.994,33,4.2,mb,,,,1.5,us,usp0004p25,2014-11-07T00:48:12.096Z,"72 km SSW of Port-Vila, Vanuatu",earthquake,,,,1,reviewed,us,us
+1991-03-15T12:00:16.160Z,-9.228,125.984,33,4.1,mb,,,,1.6,us,usp0004p2z,2014-11-07T00:48:12.183Z,"44 km SE of Same, Timor Leste",earthquake,,,,3,reviewed,us,us
+1991-03-16T08:28:02.170Z,-10.14,119.192,33,3.8,mb,,,,0.8,us,usp0004p4c,2014-11-07T00:48:12.365Z,"129 km WSW of Waingapu, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-03-16T23:22:25.660Z,15.767,119.128,33,4,mb,,,,1.1,us,usp0004p54,2014-11-07T00:48:12.545Z,"71 km WSW of Ilioilio, Philippines",earthquake,,,,2,reviewed,us,us
+1991-03-17T04:37:04.890Z,23.189,119.982,10,4.3,mb,,,,1.1,us,usp0004p5f,2014-11-07T00:48:12.571Z,"32 km NW of Tainan, Taiwan",earthquake,,,,7,reviewed,us,us
+1991-03-17T09:38:25.510Z,-28.077,114.077,33,3.8,mb,,,,1.2,us,usp0004p5s,2014-11-07T00:48:12.624Z,"41 km SSW of Kalbarri, Australia",earthquake,,,,1,reviewed,us,us
+1991-03-18T09:36:07.170Z,1.452,123.603,74.3,4.4,mb,,,,1.4,us,usp0004p6t,2014-11-07T00:48:12.753Z,"117 km NNE of Gorontalo, Indonesia",earthquake,,16.8,,4,reviewed,us,us
+1991-03-18T12:43:57.740Z,17.571,120.786,33,4.1,mb,,,,0.8,us,usp0004p6x,2014-11-07T00:48:12.776Z,"11 km SE of Dolores, Philippines",earthquake,,,,2,reviewed,us,us
+1991-03-18T13:49:34.610Z,54.184,167.893,33,4.4,mb,,,,1.4,us,usp0004p71,2014-11-07T00:48:12.783Z,"Komandorskiye Ostrova, Russia region",earthquake,,,,11,reviewed,us,us
+1991-03-18T15:17:49.710Z,34.353,86.2,33,4,mb,,,,0.9,us,usp0004p79,2014-11-07T00:48:12.811Z,"western Xizang",earthquake,,,,3,reviewed,us,us
+1991-03-18T21:56:32.190Z,36.179,137.288,281.5,4.3,mb,,,,1.1,us,usp0004p7k,2014-11-07T00:48:12.831Z,"6 km NE of Takayama, Japan",earthquake,,11.2,,5,reviewed,us,us
+1991-03-19T06:23:23.930Z,37.237,71.013,33,3.8,mb,,,,0.6,us,usp0004p84,2014-11-07T00:48:13.034Z,"40 km ENE of Fayzabad, Afghanistan",earthquake,,,,4,reviewed,us,us
+1991-03-19T15:44:10.610Z,32.653,88.987,33,4.4,mb,,,,1.6,us,usp0004p8q,2014-11-07T00:48:13.112Z,"western Xizang",earthquake,,,,4,reviewed,us,us
+1991-03-19T23:04:04.170Z,51.001,156.191,130.4,4.4,mb,,,,0.6,us,usp0004p9h,2014-11-07T00:48:13.188Z,"36 km N of Severo-Kuril’sk, Russia",earthquake,,10.9,,7,reviewed,us,us
+1991-03-20T15:04:41.180Z,24.638,120.434,33,3.6,mb,,,,0.6,us,usp0004pa6,2014-11-07T00:48:13.245Z,"57 km WSW of Hsinchu, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-03-20T19:41:46.890Z,36.567,142.358,33,4.2,mb,,,,0.9,us,usp0004pag,2014-11-07T00:48:13.268Z,"142 km ESE of Iwaki, Japan",earthquake,,,,5,reviewed,us,us
+1991-03-21T17:22:38.670Z,21.683,122.011,27.1,4.1,mb,,,,1.4,us,usp0004pbn,2014-11-07T00:48:13.404Z,"135 km ESE of Hengchun, Taiwan",earthquake,,,,9,reviewed,us,us
+1991-03-21T19:19:12.070Z,15.618,118.241,33,4,mb,,,,1.1,us,usp0004pbr,2014-11-07T00:48:13.423Z,"167 km WSW of Ilioilio, Philippines",earthquake,,,,2,reviewed,us,us
+1991-03-22T12:39:16.650Z,9.382,126.473,75.6,4.3,mb,,,,0.9,us,usp0004pcq,2014-11-07T00:48:13.565Z,"32 km ENE of Cortes, Philippines",earthquake,,11.5,,3,reviewed,us,us
+1991-03-22T17:08:06.220Z,-19.688,169.663,66.3,4.3,mb,,,,1.5,us,usp0004pd4,2014-11-07T00:48:13.605Z,"43 km ESE of Isangel, Vanuatu",earthquake,,12.6,,4,reviewed,us,us
+1991-03-22T23:43:20.600Z,37.712,75.328,33,4.3,mb,,,,1,us,usp0004pdb,2014-11-07T00:48:13.616Z,"130 km ESE of Murghob, Tajikistan",earthquake,,,,10,reviewed,us,us
+1991-03-23T05:47:02.560Z,31.622,90.636,33,4.1,mb,,,,0.8,us,usp0004pdk,2014-11-07T00:48:13.646Z,"135 km W of Nagqu, China",earthquake,,,,3,reviewed,us,us
+1991-03-23T06:02:56.980Z,36.581,71.034,204.3,3.9,mb,,,,0.4,us,usp0004pdn,2014-11-07T00:48:13.649Z,"36 km SSE of Jurm, Afghanistan",earthquake,,17.5,,6,reviewed,us,us
+1991-03-23T15:58:54.550Z,23.71,123.11,10,4.2,mb,,,,0.8,us,usp0004pe4,2014-11-07T00:48:13.723Z,"84 km S of Yonakuni, Japan",earthquake,,,,2,reviewed,us,us
+1991-03-23T16:56:53.050Z,24.669,120.345,10,3.6,mb,,,,0.2,us,usp0004pe5,2014-11-07T00:48:13.725Z,"64 km WSW of Hsinchu, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-03-23T19:44:55.890Z,14.31,144.318,25.9,4.3,mb,,,,0.7,us,usp0004ped,2014-11-07T00:48:13.744Z,"102 km NNW of Piti Village, Guam",earthquake,,11.4,,5,reviewed,us,us
+1991-03-24T01:50:12.950Z,37.444,70.725,33,4.1,mb,,,,1.2,us,usp0004pep,2014-11-07T00:48:13.784Z,"38 km NNE of Fayzabad, Afghanistan",earthquake,,,,3,reviewed,us,us
+1991-03-24T03:31:14.620Z,23.209,123.279,29.9,4.2,mb,,,,1.1,us,usp0004pes,2014-11-07T00:48:13.787Z,"142 km SSE of Yonakuni, Japan",earthquake,,17.6,,6,reviewed,us,us
+1991-03-24T04:14:55.900Z,46.093,90.533,33,4.2,mb,,,,1.1,us,usp0004pez,2014-11-07T00:48:13.801Z,"228 km SSW of Khovd, Mongolia",earthquake,,,,4,reviewed,us,us
+1991-03-24T23:50:19.480Z,12.128,121.375,80.1,4.1,mb,,,,0.4,us,usp0004pg9,2014-11-07T00:48:13.923Z,"6 km NNW of Semirara, Philippines",earthquake,,15.1,,2,reviewed,us,us
+1991-03-25T08:28:09.910Z,50.369,178.453,33,4.2,mb,,,,0.9,us,usp0004pgm,2020-09-14T18:50:40.807Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,2,reviewed,us,us
+1991-03-25T23:38:56.120Z,24.492,123.854,12.2,3.9,mb,,,,0.8,us,usp0004ph7,2014-11-07T00:48:14.058Z,"34 km WNW of Ishigaki, Japan",earthquake,,9.3,,2,reviewed,us,us
+1991-03-26T04:38:10.900Z,21.911,121.571,10,4.1,mb,,,,1.1,us,usp0004phu,2014-11-07T00:48:14.130Z,"86 km E of Hengchun, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-03-26T05:48:54.000Z,36.784,71.27,99.1,3.7,mb,,,,0.5,us,usp0004phx,2014-11-07T00:48:14.134Z,"26 km WNW of Ashk?sham, Afghanistan",earthquake,,34.6,,5,reviewed,us,us
+1991-03-26T06:34:41.110Z,21.567,121.91,10,4.2,mb,,,,1.3,us,usp0004phz,2014-11-07T00:48:14.149Z,"123 km N of Basco, Philippines",earthquake,,,,6,reviewed,us,us
+1991-03-26T06:37:46.210Z,21.633,121.714,10,4.4,mb,,,,1.1,us,usp0004pj0,2014-11-07T00:48:14.152Z,"108 km ESE of Hengchun, Taiwan",earthquake,,,,5,reviewed,us,us
+1991-03-26T10:00:38.320Z,-31.334,179.158,449.2,4.4,mb,,,,1,us,usp0004pjd,2014-11-07T00:48:14.177Z,"Kermadec Islands region",earthquake,,31.9,,1,reviewed,us,us
+1991-03-26T10:57:11.160Z,21.869,121.813,10,4.2,mb,,,,1.2,us,usp0004pjh,2014-11-07T00:48:14.201Z,"111 km E of Hengchun, Taiwan",earthquake,,,,6,reviewed,us,us
+1991-03-26T11:01:47.410Z,22.431,122.025,10,3.9,mb,,,,0.9,us,usp0004pjj,2014-11-07T00:48:14.204Z,"140 km ENE of Hengchun, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-03-26T12:07:48.360Z,22.07,122.053,10,3.9,mb,,,,1.5,us,usp0004pjr,2014-11-07T00:48:14.213Z,"135 km E of Hengchun, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-03-26T12:40:33.970Z,21.651,121.992,10,4.2,mb,,,,1.5,us,usp0004pjt,2014-11-07T00:48:14.255Z,"Taiwan region",earthquake,,,,1,reviewed,us,us
+1991-03-26T14:20:29.710Z,22.175,121.657,10,4.4,mb,,,,0.7,us,usp0004pjz,2014-11-07T00:48:14.270Z,"96 km E of Hengchun, Taiwan",earthquake,,,,4,reviewed,us,us
+1991-03-26T23:29:17.510Z,40.338,139.055,35.8,4,mb,,,,0.7,us,usp0004pkn,2014-11-07T00:48:14.346Z,"83 km W of Noshiro, Japan",earthquake,,15.4,,1,reviewed,us,us
+1991-03-27T06:37:19.450Z,21.938,121.875,10,4.1,mb,,,,1.1,us,usp0004pm2,2014-11-07T00:48:14.372Z,"117 km E of Hengchun, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-03-27T08:05:09.490Z,21.776,122.17,10,3.9,mb,,,,1.2,us,usp0004pm5,2014-11-07T00:48:14.377Z,"148 km N of Basco, Philippines",earthquake,,,,3,reviewed,us,us
+1991-03-27T18:30:58.840Z,15.755,95.705,33,4.3,mb,,,,1.2,us,usp0004pmz,2014-11-07T00:48:14.715Z,"58 km S of Pyapon, Myanmar",earthquake,,,,2,reviewed,us,us
+1991-03-27T22:08:04.870Z,26.318,97.226,33,4,mb,,,,1.5,us,usp0004pn4,2014-11-07T00:48:14.725Z,"43 km ENE of Sarupathar, India",earthquake,,,,5,reviewed,us,us
+1991-03-28T18:11:05.040Z,44.435,141.403,225.9,4,mb,,,,0.5,us,usp0004pp6,2014-11-07T00:48:14.969Z,"58 km NNW of Rumoi, Japan",earthquake,,18.7,,5,reviewed,us,us
+1991-03-28T20:29:26.510Z,21.556,121.143,10,4,mb,,,,1.4,us,usp0004ppb,2014-11-07T00:48:14.985Z,"64 km SE of Hengchun, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-03-28T20:44:22.110Z,-18.385,167.944,10,4.3,mb,,,,1.2,us,usp0004ppc,2014-11-07T00:48:14.987Z,"81 km SSW of Port-Vila, Vanuatu",earthquake,,,,1,reviewed,us,us
+1991-03-29T02:20:26.510Z,36.185,70.577,97,4.3,mb,,,,0.9,us,usp0004ppj,2014-11-07T00:48:15.043Z,"77 km SE of Farkh?r, Afghanistan",earthquake,,32.6,,3,reviewed,us,us
+1991-03-29T06:51:39.150Z,38.163,72.182,33,4,mb,,,,0.8,us,usp0004ppt,2014-11-07T00:48:15.066Z,"93 km NE of Khorugh, Tajikistan",earthquake,,,,5,reviewed,us,us
+1991-03-29T09:09:55.750Z,25.31,124.201,143.1,4.1,mb,,,,1.1,us,usp0004pq1,2014-11-07T00:48:15.098Z,"107 km N of Ishigaki, Japan",earthquake,,10.3,,9,reviewed,us,us
+1991-03-29T17:32:30.000Z,40.15,78.775,33,4.1,mb,,,,0.7,us,usp0004pqh,2014-11-07T00:48:15.145Z,"146 km SW of Aykol, China",earthquake,,,,5,reviewed,us,us
+1991-03-29T18:11:26.320Z,23.91,121.483,10,3.7,mb,,,,0.5,us,usp0004pqm,2014-11-07T00:48:15.150Z,"14 km WSW of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-03-29T23:49:41.790Z,5.676,126.945,160.3,4.3,mb,,,,1.1,us,usp0004pqw,2014-11-07T00:48:15.188Z,"113 km SE of Pondaguitan, Philippines",earthquake,,14.7,,2,reviewed,us,us
+1991-03-30T11:26:11.400Z,-7.881,146.76,10,4,mb,,,,1,us,usp0004pre,2014-11-07T00:48:15.232Z,"60 km S of Wau, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-03-30T15:23:42.150Z,38.458,71.249,141.2,4.3,mb,,,,0.9,us,usp0004prp,2014-11-07T00:48:15.252Z,"89 km SSW of Karakenja, Tajikistan",earthquake,,15.6,,10,reviewed,us,us
+1991-03-30T18:14:03.360Z,-7.89,128.633,143.9,3.8,mb,,,,1.2,us,usp0004prt,2014-11-07T00:48:15.259Z,"193 km ENE of Lospalos, Timor Leste",earthquake,,47,,1,reviewed,us,us
+1991-03-31T05:58:27.760Z,23.761,121.677,20.9,3.8,mb,,,,1,us,usp0004psh,2014-11-07T00:48:15.319Z,"25 km SSE of Hualien City, Taiwan",earthquake,,12.6,,1,reviewed,us,us
+1991-03-31T08:01:12.610Z,39.595,143.801,8.9,4.3,mb,,,,0.9,us,usp0004psn,2014-11-07T00:48:15.325Z,"159 km E of Yamada, Japan",earthquake,,4.7,,5,reviewed,us,us
+1991-03-31T08:05:34.950Z,39.579,143.735,9.6,4.3,mb,,,,0.7,us,usp0004psp,2014-11-07T00:48:15.327Z,"153 km E of Yamada, Japan",earthquake,,4.4,,3,reviewed,us,us
+1991-03-31T13:10:42.400Z,-5.973,130.367,33,4,mb,,,,1.5,us,usp0004psx,2014-11-07T00:48:15.355Z,"266 km W of Tual, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-03-31T16:45:00.610Z,34.735,139.998,30.3,4.2,mb,,,,0.7,us,usp0004pt2,2014-11-07T00:48:15.366Z,"30 km SSE of Tateyama, Japan",earthquake,,6,,3,reviewed,us,us
+1991-03-31T21:35:24.630Z,39.804,113.838,10,3.6,ml,,,,1.3,us,usp0004pt5,2014-11-07T00:48:15.375Z,"56 km SE of Datong, China",earthquake,,,,,reviewed,us,bji
+1991-04-01T04:40:41.270Z,39.655,143.899,33,4.2,mb,,,,0.5,us,usp0004ptk,2014-11-07T00:48:17.307Z,"168 km E of Miyako, Japan",earthquake,,,,3,reviewed,us,us
+1991-04-01T08:49:30.030Z,-6.515,143.978,44.5,4.1,mb,,,,0.8,us,usp0004ptw,2014-11-07T00:48:17.898Z,"25 km S of Ialibu, Papua New Guinea",earthquake,,8.6,,2,reviewed,us,us
+1991-04-02T02:32:20.350Z,-2.984,119.554,30.8,4.4,mb,,,,0.7,us,usp0004pv3,2014-11-07T00:48:18.295Z,"38 km W of Rantepao, Indonesia",earthquake,,12.5,,2,reviewed,us,us
+1991-04-02T08:21:37.000Z,22.591,121.528,10,4.4,mb,,,,1.3,us,usp0004pv9,2014-11-07T00:48:18.352Z,"103 km NE of Hengchun, Taiwan",earthquake,,,,8,reviewed,us,us
+1991-04-02T18:05:49.260Z,27.34,139.724,506,4.3,mb,,,,0.9,us,usp0004pvn,2014-11-07T00:48:18.501Z,"Bonin Islands, Japan region",earthquake,,17.4,,8,reviewed,us,us
+1991-04-03T02:05:53.930Z,43.59,147.552,33,4.2,mb,,,,1,us,usp0004pvw,2014-11-07T00:48:18.553Z,"70 km ESE of Shikotan, Russia",earthquake,,,,3,reviewed,us,us
+1991-04-03T04:07:28.790Z,26.371,128.589,93,4.2,mb,,,,1.1,us,usp0004pvz,2014-11-07T00:48:18.590Z,"65 km ESE of Nago, Japan",earthquake,,22.1,,10,reviewed,us,us
+1991-04-03T12:00:41.090Z,32.481,61.146,33,4.2,mb,,,,1.2,us,usp0004pw8,2014-11-07T00:48:18.628Z,"56 km WSW of An?r Darah, Afghanistan",earthquake,,,,1,reviewed,us,us
+1991-04-04T14:22:14.290Z,-18.392,168.102,25.9,4.4,mb,,,,1.2,us,usp0004pxn,2014-11-07T00:48:19.053Z,"75 km SSW of Port-Vila, Vanuatu",earthquake,,9.4,,8,reviewed,us,us
+1991-04-04T18:27:41.520Z,37.056,73.393,33,4,mb,,,,1,us,usp0004pxz,2014-11-07T00:48:19.283Z,"96 km E of Khand?d, Afghanistan",earthquake,,,,4,reviewed,us,us
+1991-04-04T22:19:53.580Z,23.677,121.663,10,3.7,mb,,,,0.7,us,usp0004pyb,2014-11-07T00:48:19.391Z,"33 km S of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-04-05T09:13:46.350Z,43.977,149.583,33,4.3,mb,,,,1,us,usp0004pz7,2014-11-07T00:48:19.699Z,"193 km SE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-04-06T17:46:21.950Z,37.602,68.779,33,4.2,mb,,,,0.9,us,usp0004q0z,2014-11-07T00:48:20.158Z,"6 km NW of Orzu, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-04-07T09:09:04.750Z,38.949,140.628,21.8,4.3,mb,,,,1.3,us,usp0004q1m,2014-11-07T00:48:20.226Z,"26 km SSE of Yuzawa, Japan",earthquake,,6.1,,7,reviewed,us,us
+1991-04-07T13:26:06.860Z,37.576,68.722,33,4,mb,,,,0.8,us,usp0004q1u,2014-11-07T00:48:20.263Z,"5 km ESE of Kolkhozobod, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-04-08T16:25:17.400Z,49.283,149.047,462,4.2,mb,,,,0.9,us,usp0004q38,2014-11-07T00:48:20.462Z,"northwest of the Kuril Islands",earthquake,,10.7,,24,reviewed,us,us
+1991-04-08T17:04:43.120Z,-10.242,119.509,81.6,4.4,mb,,,,0.9,us,usp0004q3a,2014-11-07T00:48:20.468Z,"105 km SW of Waingapu, Indonesia",earthquake,,19.3,,2,reviewed,us,us
+1991-04-09T06:45:22.460Z,37.056,71.712,72.5,4.2,mb,,,,0.7,us,usp0004q43,2014-11-07T00:48:20.696Z,"37 km NNE of Ishqoshim, Tajikistan",earthquake,,19.2,,9,reviewed,us,us
+1991-04-09T14:00:14.890Z,-21.637,117.609,10,3.5,mb,,,,0.8,us,usp0004q4h,2014-11-07T00:48:20.733Z,"117 km SSE of Wickham, Australia",earthquake,,,,1,reviewed,us,us
+1991-04-09T17:18:32.940Z,2.458,128.831,33,4.4,mb,,,,0.9,us,usp0004q4m,2014-11-07T00:48:20.743Z,"121 km NE of Tobelo, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-04-09T22:59:11.640Z,26.358,93.025,67.2,4.4,mb,,,,1.2,us,usp0004q50,2014-11-07T00:48:20.768Z,"37 km SE of Tezpur, India",earthquake,,13,,10,reviewed,us,us
+1991-04-10T16:44:35.970Z,-12.304,118.499,33,3.5,mb,,,,1.2,us,usp0004q5r,2014-11-07T00:48:20.852Z,"south of Sumbawa, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-04-11T02:13:11.280Z,15.186,147.708,33,4,mb,,,,1,us,usp0004q60,2014-11-07T00:48:20.868Z,"209 km E of Saipan, Northern Mariana Islands",earthquake,,,,3,reviewed,us,us
+1991-04-11T14:23:21.910Z,-5.715,145.782,33,4.3,mb,,,,1.6,us,usp0004q6y,2014-11-07T00:48:20.976Z,"54 km S of Madang, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-04-11T15:02:15.600Z,-6.677,147.432,73.5,3.6,mb,,,,1.6,us,usp0004q70,2014-11-07T00:48:20.979Z,"47 km WSW of Finschhafen, Papua New Guinea",earthquake,,22.7,,1,reviewed,us,us
+1991-04-12T02:50:42.830Z,-11.22,167.008,33,4.4,mb,,,,1,us,usp0004q7q,2014-11-07T00:48:21.081Z,"143 km ESE of Lata, Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-04-12T10:21:38.500Z,23.746,121.582,10,3.8,mb,,,,1,us,usp0004q82,2014-11-07T00:48:21.121Z,"25 km S of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-04-12T14:25:27.270Z,-22.711,170.698,33,4.1,ms,,,,1.4,us,usp0004q8a,2014-11-07T00:48:21.310Z,"southeast of the Loyalty Islands",earthquake,,,,1,reviewed,us,us
+1991-04-12T18:27:30.050Z,29.047,141.716,33,4.4,mb,,,,1.3,us,usp0004q8j,2014-11-07T00:48:21.392Z,"Izu Islands, Japan region",earthquake,,,,6,reviewed,us,us
+1991-04-13T01:09:35.170Z,24.005,122.752,10,4.3,mb,,,,1.4,us,usp0004q8w,2014-11-07T00:48:21.417Z,"57 km SSW of Yonakuni, Japan",earthquake,,,,6,reviewed,us,us
+1991-04-13T01:14:08.690Z,-17.4,166.979,33,4.3,mb,,,,1.2,us,usp0004q8x,2014-11-07T00:48:21.420Z,"146 km WNW of Port-Vila, Vanuatu",earthquake,,,,1,reviewed,us,us
+1991-04-13T04:58:31.770Z,24.44,91.345,33,4,mb,,,,1.3,us,usp0004q95,2014-11-07T00:48:21.457Z,"8 km S of Baniachang, Bangladesh",earthquake,,,,2,reviewed,us,us
+1991-04-13T12:28:11.260Z,27.264,101.185,59.9,4.1,mb,,,,1.6,us,usp0004q9m,2014-11-07T00:48:21.523Z,"94 km NNW of Dadukou, China",earthquake,,19.7,,4,reviewed,us,us
+1991-04-13T15:32:43.790Z,37.1,71.703,33,3.9,mb,,,,1.5,us,usp0004q9x,2014-11-07T00:48:21.540Z,"Afghanistan-Tajikistan border region",earthquake,,,,4,reviewed,us,us
+1991-04-14T06:36:17.450Z,43.556,134.112,400,4.3,mb,,,,0.8,us,usp0004qam,2014-11-07T00:48:21.597Z,"25 km NE of Lazo, Russia",earthquake,,,,16,reviewed,us,us
+1991-04-14T14:27:02.000Z,13.137,145.486,33,4.1,mb,,,,1,us,usp0004qb9,2014-11-07T00:48:21.875Z,"78 km SE of Yigo Village, Guam",earthquake,,,,3,reviewed,us,us
+1991-04-15T03:01:22.130Z,41.029,141.415,109.5,4.4,mb,,,,1.1,us,usp0004qbs,2014-11-07T00:48:22.263Z,"33 km SSE of Mutsu, Japan",earthquake,,5.6,,9,reviewed,us,us
+1991-04-15T03:12:49.720Z,-10.217,161.093,100.3,4.1,mb,,,,1.1,us,usp0004qbt,2014-11-07T00:48:22.279Z,"94 km WNW of Kirakira, Solomon Islands",earthquake,,14.3,,2,reviewed,us,us
+1991-04-15T16:03:03.490Z,23.925,93.807,33,3.5,mb,,,,1.4,us,usp0004qcg,2014-11-07T00:48:22.838Z,"47 km SSE of Chur?ch?ndpur, India",earthquake,,,,1,reviewed,us,us
+1991-04-15T16:07:03.080Z,-5.623,154.139,33,4.1,mb,,,,1.5,us,usp0004qch,2014-11-07T00:48:22.840Z,"167 km WNW of Panguna, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-04-16T14:55:30.880Z,27.194,100.657,10,3.6,ml,,,,1.1,us,usp0004qdr,2014-11-07T00:48:22.960Z,"56 km NE of Lijiang, China",earthquake,,,,,reviewed,us,bji
+1991-04-16T15:26:07.780Z,24.415,123.795,32.3,4.2,mb,,,,1.1,us,usp0004qds,2014-11-07T00:48:22.961Z,"37 km WNW of Ishigaki, Japan",earthquake,,14.9,,2,reviewed,us,us
+1991-04-17T08:04:44.520Z,30.363,110.885,10,4.2,ml,,,,0.6,us,usp0004qef,2014-11-07T00:48:23.156Z,"54 km SW of Yichang, China",earthquake,,,,,reviewed,us,bji
+1991-04-17T08:37:03.120Z,23.655,121.364,10,4.1,mb,,,,1.4,us,usp0004qeg,2014-11-07T00:48:23.158Z,"43 km SW of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-04-17T09:23:52.970Z,35.188,110.969,10,4,ml,,,,1.4,us,usp0004qej,2014-11-07T00:48:23.164Z,"18 km N of Yuncheng, China",earthquake,,,,,reviewed,us,bji
+1991-04-17T15:16:31.600Z,23.453,102.694,10,3.9,ml,,,,0.7,us,usp0004qes,2014-11-07T00:48:23.194Z,"48 km WNW of Gejiu, China",earthquake,,,,,reviewed,us,bji
+1991-04-17T15:53:43.190Z,43.186,146.312,68.3,4.1,mb,,,,0.8,us,usp0004qeu,2014-11-07T00:48:23.196Z,"61 km ESE of Nemuro, Japan",earthquake,,10.1,,4,reviewed,us,us
+1991-04-18T16:44:44.080Z,39.214,74.076,33,4.3,mb,,,,1.4,us,usp0004qga,2014-11-07T00:48:23.700Z,"116 km N of Murghob, Tajikistan",earthquake,,,,7,reviewed,us,us
+1991-04-18T17:15:31.490Z,36.471,68.978,33,3.7,mb,,,,0.9,us,usp0004qgd,2014-11-07T00:48:23.742Z,"26 km SSW of Khanabad, Afghanistan",earthquake,,,,3,reviewed,us,us
+1991-04-19T01:02:20.610Z,36.606,70.499,187.6,3.8,mb,,,,0.8,us,usp0004qgp,2014-11-07T00:48:24.050Z,"41 km SW of Jurm, Afghanistan",earthquake,,25.8,,4,reviewed,us,us
+1991-04-19T05:33:16.910Z,23.971,121.711,35,3.8,mb,,,,1.5,us,usp0004qgy,2014-11-07T00:48:24.106Z,"10 km E of Hualien City, Taiwan",earthquake,,12.1,,2,reviewed,us,us
+1991-04-19T05:52:33.460Z,36.258,71.15,49.2,4.2,mb,,,,1.4,us,usp0004qgz,2014-11-07T00:48:24.108Z,"58 km SW of Ashk?sham, Afghanistan",earthquake,,28.5,,6,reviewed,us,us
+1991-04-19T07:16:46.170Z,40.615,142.471,60.8,4.3,mb,,,,1.1,us,usp0004qh7,2014-11-07T00:48:24.139Z,"83 km E of Hachinohe, Japan",earthquake,,6.7,,7,reviewed,us,us
+1991-04-19T23:57:18.840Z,43.842,83.557,33,3.9,mb,,,,1.5,us,usp0004qj7,2014-11-07T00:48:24.431Z,"52 km NNE of Xinyuan, China",earthquake,,,,4,reviewed,us,us
+1991-04-20T08:51:04.400Z,33.226,135.021,424.4,4.1,mb,,,,0.7,us,usp0004qjk,2014-11-07T00:48:24.738Z,"64 km SSW of Tanabe, Japan",earthquake,,11.2,,3,reviewed,us,us
+1991-04-20T14:29:00.720Z,39.335,144.835,33,4.3,mb,,,,0.3,us,usp0004qjx,2014-11-07T00:48:25.013Z,"248 km E of Yamada, Japan",earthquake,,,,4,reviewed,us,us
+1991-04-20T17:08:20.240Z,36.416,70.912,33,4.1,mb,,,,0.6,us,usp0004qk0,2020-08-29T00:40:42.368Z,"50 km S of Jurm, Afghanistan",earthquake,,,,2,reviewed,us,us
+1991-04-21T00:00:47.820Z,-15.015,167.317,141,4.4,mb,,,,0.9,us,usp0004qka,2014-11-07T00:48:25.041Z,"26 km E of Port-Olry, Vanuatu",earthquake,,8.6,,2,reviewed,us,us
+1991-04-21T04:12:00.940Z,36.56,71.399,33,3.9,mb,,,,0.9,us,usp0004qkw,2014-11-07T00:48:25.093Z,"18 km SW of Ashk?sham, Afghanistan",earthquake,,,,4,reviewed,us,us
+1991-04-21T06:57:24.390Z,23.179,95.813,33,4.1,mb,,,,1.4,us,usp0004qky,2014-11-07T00:48:25.096Z,"68 km N of Shwebo, Myanmar",earthquake,,,,3,reviewed,us,us
+1991-04-21T12:19:00.020Z,24.359,121.046,10,3.5,mb,,,,1.4,us,usp0004qmg,2014-11-07T00:48:25.857Z,"43 km ENE of Taichung, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-04-21T12:19:44.820Z,23.804,122.888,10,3.7,mb,,,,0.8,us,usp0004qmh,2014-11-07T00:48:25.859Z,"74 km S of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-04-21T16:06:13.770Z,-6.946,129.592,116.8,4.3,mb,,,,0.9,us,usp0004qms,2014-11-07T00:48:26.007Z,"Banda Sea",earthquake,,25.5,,1,reviewed,us,us
+1991-04-21T17:28:07.650Z,24.917,123.803,115.4,4.2,mb,,,,0.8,us,usp0004qmu,2014-11-07T00:48:26.011Z,"72 km NNW of Ishigaki, Japan",earthquake,,57.2,,2,reviewed,us,us
+1991-04-21T21:23:39.990Z,37.741,72.137,33,3.8,mb,,,,1.1,us,usp0004qn3,2014-11-07T00:48:26.027Z,"58 km ENE of Khorugh, Tajikistan",earthquake,,,,1,reviewed,us,us
+1991-04-22T01:34:30.290Z,36.579,71.383,69.1,4.3,mb,,,,0.5,us,usp0004qne,2014-11-07T00:48:26.086Z,"17 km SW of Ashk?sham, Afghanistan",earthquake,,21.9,,8,reviewed,us,us
+1991-04-22T11:11:59.720Z,13.004,94.032,33,4.2,mb,,,,0.4,us,usp0004qnv,2014-11-07T00:48:26.116Z,"203 km NE of Bamboo Flat, India",earthquake,,,,2,reviewed,us,us
+1991-04-22T12:41:41.360Z,35.419,110.368,33,3.8,ml,,,,0.3,us,usp0004qny,2014-11-07T00:48:26.121Z,"7 km SW of Hancheng, China",earthquake,,,,,reviewed,us,bji
+1991-04-22T19:16:01.400Z,36.818,73.169,33,3.7,mb,,,,0.6,us,usp0004qp9,2014-11-07T00:48:26.142Z,"77 km ESE of Khand?d, Afghanistan",earthquake,,,,2,reviewed,us,us
+1991-04-23T06:07:43.680Z,47.682,147.03,400.8,4.3,mb,,,,1,us,usp0004qq8,2014-11-07T00:48:26.350Z,"280 km NNW of Kuril’sk, Russia",earthquake,,12.7,,9,reviewed,us,us
+1991-04-23T12:00:00.010Z,34.168,139.188,49.8,4,mb,,,,1.1,us,usp0004qqn,2014-11-07T00:48:26.594Z,"60 km SSE of Shimoda, Japan",earthquake,,22.4,,5,reviewed,us,us
+1991-04-23T13:52:00.230Z,33.627,138.613,33,4,mb,,,,0.3,us,usp0004qqq,2014-11-07T00:48:26.613Z,"114 km SSE of ?yama, Japan",earthquake,,,,2,reviewed,us,us
+1991-04-23T14:33:02.260Z,34.018,139.195,10,4.3,mb,,,,0.9,us,usp0004qqr,2014-11-07T00:48:26.615Z,"76 km SSE of Shimoda, Japan",earthquake,,,,6,reviewed,us,us
+1991-04-23T16:15:25.950Z,27.001,127.475,99,4.3,mb,,,,1.4,us,usp0004qqw,2014-11-07T00:48:26.637Z,"66 km NW of Nago, Japan",earthquake,,15.2,,10,reviewed,us,us
+1991-04-24T01:34:03.070Z,20.499,97.972,33,4.4,mb,,,,1,us,usp0004qrb,2014-11-07T00:48:26.892Z,"102 km ESE of Taunggyi, Myanmar",earthquake,,,,9,reviewed,us,us
+1991-04-24T03:11:02.310Z,28.294,105.084,10,3.8,ml,,,,0.6,us,usp0004qre,2014-11-07T00:48:26.902Z,"40 km ESE of Xunchang, China",earthquake,,,,,reviewed,us,bji
+1991-04-24T03:39:58.930Z,17.256,120.927,33,4,ms,,,,1.6,us,usp0004qrf,2014-11-07T00:48:26.904Z,"19 km N of Sagada, Philippines",earthquake,,,,1,reviewed,us,us
+1991-04-24T06:50:17.370Z,8.893,126.646,60,4.2,mb,,,,1.2,us,usp0004qrq,2014-11-07T00:48:27.025Z,"36 km E of Aras-asan, Philippines",earthquake,,,,4,reviewed,us,us
+1991-04-24T10:19:29.860Z,8.943,126.787,60,4.4,mb,,,,1,us,usp0004qrw,2014-11-07T00:48:27.086Z,"Mindanao, Philippines",earthquake,,,,5,reviewed,us,us
+1991-04-24T10:37:26.000Z,36.622,71.114,211.6,4.1,mb,,,,0.7,us,usp0004qrz,2014-11-07T00:48:27.090Z,"36 km SE of Jurm, Afghanistan",earthquake,,13.8,,9,reviewed,us,us
+1991-04-24T13:34:59.980Z,24.89,123.239,136.7,3.5,mb,,,,0.1,us,usp0004qs4,2014-11-07T00:48:27.105Z,"52 km NNE of Yonakuni, Japan",earthquake,,35.9,,1,reviewed,us,us
+1991-04-24T18:11:53.650Z,36.001,140.008,62.4,4.3,mb,,,,0.8,us,usp0004qsd,2014-11-07T00:48:27.129Z,"2 km SE of Mitsukaid?, Japan",earthquake,,6.5,,5,reviewed,us,us
+1991-04-24T19:30:49.890Z,38.091,67.731,33,3.6,mb,,,,0.9,us,usp0004qsk,2014-11-07T00:48:27.171Z,"11 km NNW of Sho‘rchi, Uzbekistan",earthquake,,,,3,reviewed,us,us
+1991-04-24T20:53:09.660Z,-5.474,152.875,44.4,4.2,mb,,,,0.8,us,usp0004qsn,2014-11-07T00:48:27.175Z,"141 km SSE of Kokopo, Papua New Guinea",earthquake,,15.3,,5,reviewed,us,us
+1991-04-24T22:34:48.080Z,36.099,113.576,33,4.4,mb,,,,1.4,us,usp0004qst,2014-11-07T00:48:27.189Z,"59 km WNW of Hebi, China",earthquake,,,,4,reviewed,us,us
+1991-04-25T08:03:08.410Z,1.887,96.316,33,4.3,mb,,,,0.9,us,usp0004qt5,2014-11-07T00:48:27.229Z,"65 km S of Sinabang, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-04-25T09:03:33.340Z,12.856,123.139,33,4.4,mb,,,,1.1,us,usp0004qt6,2014-11-07T00:48:27.231Z,"12 km WSW of Claveria, Philippines",earthquake,,,,5,reviewed,us,us
+1991-04-25T10:55:37.090Z,40.373,78.473,33,4.2,mb,,,,0.4,us,usp0004qtb,2014-11-07T00:48:27.242Z,"154 km WSW of Aykol, China",earthquake,,,,7,reviewed,us,us
+1991-04-25T14:12:57.110Z,53.935,160.728,33,4.3,mb,,,,0.7,us,usp0004qth,2014-11-07T00:48:27.275Z,"161 km ESE of Mil’kovo, Russia",earthquake,,,,7,reviewed,us,us
+1991-04-25T23:30:46.610Z,32.932,105.356,33,4.4,ml,,,,0.3,us,usp0004qu1,2014-11-07T00:48:27.326Z,"69 km NW of Guangyuan, China",earthquake,,,,,reviewed,us,bji
+1991-04-26T05:11:44.220Z,33.905,132.429,55.9,4.1,mb,,,,0.4,us,usp0004qud,2014-11-07T00:48:27.359Z,"29 km WNW of Masaki-ch?, Japan",earthquake,,19,,1,reviewed,us,us
+1991-04-26T06:09:34.510Z,-32.332,179.544,282.1,4.4,mb,,,,1.1,us,usp0004quh,2014-11-07T00:48:27.370Z,"south of the Kermadec Islands",earthquake,,29.2,,3,reviewed,us,us
+1991-04-26T09:05:32.520Z,38.826,141.558,33,3.9,mb,,,,0.2,us,usp0004quv,2014-11-07T00:48:27.421Z,"30 km SSW of ?funato, Japan",earthquake,,,,1,reviewed,us,us
+1991-04-26T15:05:15.460Z,9.128,126.391,60,4.2,mb,,,,0.7,us,usp0004qvd,2014-11-07T00:48:27.464Z,"21 km NE of Tago, Philippines",earthquake,,,,3,reviewed,us,us
+1991-04-27T00:10:13.760Z,26.451,126.272,141.9,3.8,mb,,,,0.5,us,usp0004qw1,2014-11-07T00:48:27.615Z,"143 km W of Naha, Japan",earthquake,,29.1,,4,reviewed,us,us
+1991-04-27T00:39:13.290Z,36.441,71.277,240.8,4.4,mb,,,,0.9,us,usp0004qw3,2014-11-07T00:48:27.626Z,"35 km SW of Ashk?sham, Afghanistan",earthquake,,14.6,,18,reviewed,us,us
+1991-04-27T02:29:35.490Z,40.172,113.14,10,4.2,mb,,,,1.1,us,usp0004qw6,2014-11-07T00:48:27.633Z,"15 km NW of Datong, China",earthquake,,,,3,reviewed,us,us
+1991-04-27T10:04:56.500Z,29.703,94.755,33,4.4,mb,,,,0.8,us,usp0004qwu,2014-11-07T00:48:27.702Z,"135 km NNE of Shi Yomi, India",earthquake,,,,10,reviewed,us,us
+1991-04-27T20:29:44.180Z,38.104,69.791,33,4.4,mb,,,,0.8,us,usp0004qxm,2014-11-07T00:48:27.819Z,"18 km ENE of Sovet, Tajikistan",earthquake,,,,6,reviewed,us,us
+1991-04-27T22:37:38.030Z,37.883,142.778,33,4,mb,,,,1.1,us,usp0004qxr,2014-11-07T00:48:27.831Z,"142 km ESE of Ishinomaki, Japan",earthquake,,,,2,reviewed,us,us
+1991-04-28T09:47:29.660Z,37.597,71.369,33,3.8,mb,,,,1,us,usp0004qy6,2014-11-07T00:48:27.865Z,"20 km NW of Khorugh, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-04-28T11:06:04.440Z,9.46,126.735,40.5,4.4,mb,,,,1.4,us,usp0004qy9,2014-11-07T00:48:27.870Z,"62 km ENE of Cortes, Philippines",earthquake,,23.3,,7,reviewed,us,us
+1991-04-28T14:52:17.480Z,23.906,121.865,10,4,mb,,,,1.2,us,usp0004qye,2014-11-07T00:48:27.882Z,"27 km ESE of Hualien City, Taiwan",earthquake,,,,4,reviewed,us,us
+1991-04-29T09:16:42.100Z,-5.975,154.099,33,4.4,mb,,,,0.3,us,usp0004qzb,2014-11-07T00:48:28.037Z,"157 km WNW of Panguna, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-04-30T06:41:11.650Z,22.581,122.266,10,4.2,mb,,,,1.1,us,usp0004r1d,2014-11-07T00:48:28.459Z,"168 km SSE of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-04-30T08:25:19.480Z,-8.956,157.887,33,4.4,mb,,,,1.2,us,usp0004r1k,2014-11-07T00:48:28.478Z,"148 km SE of Gizo, Solomon Islands",earthquake,,,,5,reviewed,us,us
+1991-05-01T04:30:39.410Z,41.505,81.3,33,4.4,mb,,,,1.2,us,usp0004r2x,2014-11-07T00:48:30.270Z,"92 km ENE of Aksu, China",earthquake,,,,4,reviewed,us,us
+1991-05-01T11:29:06.250Z,35.099,110.921,10,3.8,ml,,,,1.1,us,usp0004r3m,2014-11-07T00:48:31.179Z,"10 km NW of Yuncheng, China",earthquake,,,,,reviewed,us,bji
+1991-05-01T17:05:25.950Z,41.135,70.726,33,4.4,mb,,,,1,us,usp0004r3y,2014-11-07T00:48:31.270Z,"Uzbekistan-Kyrgyzstan border region",earthquake,,,,4,reviewed,us,us
+1991-05-01T17:48:24.130Z,-6.899,146.885,33,3.9,mb,,,,1.1,us,usp0004r40,2014-11-07T00:48:31.290Z,"22 km SSW of Lae, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-05-02T17:29:04.700Z,48.493,154.657,33,4.4,mb,,,,0.8,us,usp0004r5d,2014-11-07T00:48:31.784Z,"264 km SSW of Severo-Kuril’sk, Russia",earthquake,,,,9,reviewed,us,us
+1991-05-02T21:52:28.270Z,38.096,68.545,33,4,mb,,,,1.3,us,usp0004r5p,2014-11-07T00:48:31.838Z,"28 km NW of Abdurahmoni Jomí, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-05-04T02:34:31.150Z,-16.369,168.229,32.4,4.1,mb,,,,1.1,us,usp0004r72,2014-11-07T00:48:32.445Z,"91 km ESE of Lakatoro, Vanuatu",earthquake,,14.7,,3,reviewed,us,us
+1991-05-04T06:56:17.320Z,23.787,123.46,33,3.8,mb,,,,0.7,us,usp0004r7b,2014-11-07T00:48:32.594Z,"88 km SSE of Yonakuni, Japan",earthquake,,,,4,reviewed,us,us
+1991-05-04T21:03:16.940Z,10.484,125.275,55.4,4.4,mb,,,,1.4,us,usp0004r8d,2014-11-07T00:48:32.813Z,"13 km ESE of Silago, Philippines",earthquake,,19.3,,4,reviewed,us,us
+1991-05-05T21:52:05.870Z,-6.44,123.757,33,4.2,mb,,,,1.4,us,usp0004r9x,2014-11-07T00:48:33.026Z,"215 km SE of Katabu, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-05-06T19:32:23.070Z,10.549,125.655,33,4.2,mb,,,,1.3,us,usp0004rb7,2014-11-07T00:48:33.270Z,"22 km NNE of Loreto, Philippines",earthquake,,,,4,reviewed,us,us
+1991-05-07T03:08:55.870Z,-18.233,168.705,44.3,4.4,ms,,,,1.3,us,usp0004rbp,2014-11-07T00:48:33.353Z,"68 km SE of Port-Vila, Vanuatu",earthquake,,11.8,,5,reviewed,us,us
+1991-05-07T04:36:48.550Z,23.425,121.79,10,4.1,mb,,,,1.5,us,usp0004rbq,2014-11-07T00:48:33.359Z,"63 km SSE of Hualien City, Taiwan",earthquake,,,,6,reviewed,us,us
+1991-05-08T05:20:59.060Z,-5.584,150.811,89.7,4,mb,,,,0.7,us,usp0004rd4,2014-11-07T00:48:33.519Z,"74 km E of Kimbe, Papua New Guinea",earthquake,,18.1,,3,reviewed,us,us
+1991-05-08T11:31:47.090Z,-6.334,133.357,33,4.2,mb,,,,1,us,usp0004rdd,2014-11-07T00:48:33.540Z,"102 km SE of Tual, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-05-08T15:29:39.150Z,-6.353,146.266,116.8,3.6,mb,,,,1.2,us,usp0004rdj,2014-11-07T00:48:33.552Z,"44 km E of Kainantu, Papua New Guinea",earthquake,,19.6,,2,reviewed,us,us
+1991-05-08T21:43:48.770Z,37.465,77.714,33,4.2,mb,,,,1,us,usp0004rdu,2014-11-07T00:48:33.649Z,"95 km WNW of Zangguy, China",earthquake,,,,8,reviewed,us,us
+1991-05-08T22:37:50.040Z,18.561,119.648,33,4.2,mb,,,,0.8,us,usp0004rdx,2014-11-07T00:48:33.657Z,"98 km W of Davila, Philippines",earthquake,,,,6,reviewed,us,us
+1991-05-09T19:57:43.910Z,46.049,149.833,33,4.4,mb,,,,1.1,us,usp0004rev,2014-11-07T00:48:33.727Z,"177 km ENE of Kuril’sk, Russia",earthquake,,,,10,reviewed,us,us
+1991-05-09T20:10:13.870Z,16.338,121.046,18.2,4.4,mb,,,,1.4,us,usp0004rew,2014-11-07T00:48:33.729Z,"2 km NNW of Banganan, Philippines",earthquake,,,,8,reviewed,us,us
+1991-05-11T06:10:03.550Z,-5.667,146.367,134.2,3.6,mb,,,,1.1,us,usp0004rg9,2014-11-07T00:48:33.931Z,"80 km SE of Madang, Papua New Guinea",earthquake,,17.9,,1,reviewed,us,us
+1991-05-11T08:00:42.800Z,22.378,121.021,27.5,4.2,mb,,,,1.6,us,usp0004rgc,2014-11-07T00:48:33.938Z,"50 km NE of Hengchun, Taiwan",earthquake,,9.4,,5,reviewed,us,us
+1991-05-11T17:26:26.700Z,22.072,121.082,10,4,mb,,,,0.8,us,usp0004rh2,2014-11-07T00:48:34.027Z,"35 km ENE of Hengchun, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-05-12T07:45:19.620Z,25.503,128.621,33,4.4,mb,,,,1.4,us,usp0004rhr,2014-11-07T00:48:34.119Z,"117 km SE of Itoman, Japan",earthquake,,,,9,reviewed,us,us
+1991-05-12T10:30:43.720Z,27.158,140.21,378.4,4.4,mb,,,,1.1,us,usp0004rj4,2014-11-07T00:48:34.150Z,"Bonin Islands, Japan region",earthquake,,19,,10,reviewed,us,us
+1991-05-12T13:16:13.700Z,25.488,98.261,33,3.9,mb,,,,0.5,us,usp0004rjb,2014-11-07T00:48:34.199Z,"87 km E of Myitkyina, Myanmar",earthquake,,,,2,reviewed,us,us
+1991-05-13T08:32:43.820Z,36.3,71.584,73.7,4.1,mb,,,,1.2,us,usp0004rk9,2014-11-07T00:48:34.414Z,"42 km S of Ashk?sham, Afghanistan",earthquake,,29.8,,6,reviewed,us,us
+1991-05-13T14:22:32.630Z,23.763,124.086,33,3.5,mb,,,,0.4,us,usp0004rkq,2014-11-07T00:48:34.457Z,"64 km S of Ishigaki, Japan",earthquake,,,,1,reviewed,us,us
+1991-05-14T00:28:53.320Z,36.583,71.09,67.6,4.4,mb,,,,1.6,us,usp0004rm5,2014-11-07T00:48:35.274Z,"38 km SE of Jurm, Afghanistan",earthquake,,21.8,,9,reviewed,us,us
+1991-05-14T07:46:35.920Z,10.21,122.715,33,4.4,mb,,,,0.7,us,usp0004rmh,2014-11-07T00:48:35.308Z,"15 km W of Binalbagan, Philippines",earthquake,,,,4,reviewed,us,us
+1991-05-14T07:59:08.220Z,18.505,120.965,33,4.4,mb,,,,1.4,us,usp0004rmj,2014-11-07T00:48:35.309Z,"16 km SW of Claveria, Philippines",earthquake,,,,8,reviewed,us,us
+1991-05-14T09:25:11.400Z,41.488,134.024,465.4,4.3,mb,,,,0.8,us,usp0004rmr,2014-11-07T00:48:35.322Z,"157 km S of Preobrazheniye, Russia",earthquake,,7,,7,reviewed,us,us
+1991-05-14T14:36:52.750Z,-5.406,145.102,33,4,mb,,,,1,us,usp0004rn6,2014-11-07T00:48:35.360Z,"69 km NNE of Kundiawa, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-05-14T20:05:19.140Z,-7.324,156.128,89.4,4.1,mb,,,,1.3,us,usp0004rnm,2014-11-07T00:48:35.388Z,"116 km NW of Gizo, Solomon Islands",earthquake,,11.4,,4,reviewed,us,us
+1991-05-14T22:38:03.400Z,36.515,71.468,72.5,3.9,mb,,,,0.4,us,usp0004rnp,2014-11-07T00:48:35.393Z,"19 km SSW of Ashk?sham, Afghanistan",earthquake,,20.2,,4,reviewed,us,us
+1991-05-15T09:06:52.480Z,-23.193,114.323,10,4.1,mb,,,,1.5,us,usp0004rpa,2014-11-07T00:48:35.436Z,"141 km S of Exmouth, Australia",earthquake,,,,1,reviewed,us,us
+1991-05-16T02:02:45.670Z,-25.509,116.368,10,3.5,mb,,,,1.7,us,usp0004rqc,2014-11-07T00:48:35.536Z,"280 km ESE of East Carnarvon, Australia",earthquake,,,,1,reviewed,us,us
+1991-05-16T04:50:36.880Z,23.134,116.844,10,3.9,mb,,,,1.6,us,usp0004rqg,2014-11-07T00:48:35.555Z,"24 km ESE of Haimen, China",earthquake,,,,2,reviewed,us,us
+1991-05-17T04:23:50.990Z,25.265,121.584,47.2,4.2,mb,,,,1.3,us,usp0004rr8,2014-11-07T00:48:35.649Z,"21 km NW of Keelung, Taiwan",earthquake,,12.6,,2,reviewed,us,us
+1991-05-17T17:04:31.630Z,35.257,74.294,33,3.8,mb,,,,1.5,us,usp0004rry,2014-11-07T00:48:35.710Z,"northwestern Kashmir",earthquake,,,,5,reviewed,us,us
+1991-05-17T21:14:05.800Z,24.927,123.766,33,3.9,mb,,,,1.6,us,usp0004rs2,2014-11-07T00:48:35.719Z,"75 km NNW of Ishigaki, Japan",earthquake,,,,3,reviewed,us,us
+1991-05-17T22:03:22.560Z,43.328,147.063,178.6,3.8,mb,,,,0.2,us,usp0004rs7,2014-11-07T00:48:35.733Z,"59 km SSE of Shikotan, Russia",earthquake,,18.4,,4,reviewed,us,us
+1991-05-18T00:43:10.190Z,-3.526,151.35,33,4.4,mb,,,,1.5,us,usp0004rsc,2014-11-07T00:48:35.744Z,"117 km NW of Rabaul, Papua New Guinea",earthquake,,,,7,reviewed,us,us
+1991-05-18T04:17:54.250Z,24.474,122.689,33,3.8,mb,,,,0.5,us,usp0004rsu,2014-11-07T00:48:35.788Z,"31 km W of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-05-18T06:26:29.360Z,10.06,124.296,100.2,4.4,mb,,,,1.2,us,usp0004rt0,2014-11-07T00:48:35.815Z,"4 km SW of San Roque, Philippines",earthquake,,29.4,,3,reviewed,us,us
+1991-05-18T13:27:05.240Z,-3.632,151.451,33,4.2,mb,,,,1.4,us,usp0004rtj,2014-11-07T00:48:35.860Z,"101 km NW of Rabaul, Papua New Guinea",earthquake,,,,4,reviewed,us,us
+1991-05-19T19:48:18.780Z,-16.508,167.34,33,4.4,mb,,,,0,us,usp0004rv1,2014-11-07T00:48:36.069Z,"45 km S of Lakatoro, Vanuatu",earthquake,,,,1,reviewed,us,us
+1991-05-20T01:38:39.040Z,14.904,123.95,33,4.4,mb,,,,1.1,us,usp0004rvj,2014-11-07T00:48:36.116Z,"97 km NNW of Pandan, Philippines",earthquake,,,,8,reviewed,us,us
+1991-05-20T16:28:34.140Z,10.584,125.688,78.9,4.2,mb,,,,0.6,us,usp0004rw9,2014-11-07T00:48:36.188Z,"Leyte, Philippines",earthquake,,19.3,,5,reviewed,us,us
+1991-05-20T16:56:13.640Z,24.959,121.22,10,3.9,mb,,,,1.5,us,usp0004rwc,2014-11-07T00:48:36.201Z,"8 km WSW of Taoyuan City, Taiwan",earthquake,,,,4,reviewed,us,us
+1991-05-20T21:16:48.130Z,37.064,71.411,120,4.1,mb,,,,0.4,us,usp0004rwk,2014-11-07T00:48:36.224Z,"41 km NNW of Ishqoshim, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-05-21T08:17:54.320Z,36.645,71.878,33,3.9,mb,,,,0.2,us,usp0004rx7,2014-11-07T00:48:36.317Z,"25 km ESE of Ishqoshim, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-05-21T15:20:09.780Z,30.901,68.077,10,3.9,mb,,,,1.1,us,usp0004rxk,2014-11-07T00:48:36.546Z,"38 km ENE of Khadan Khak, Pakistan",earthquake,,,,1,reviewed,us,us
+1991-05-21T19:30:47.550Z,-10.272,161.272,83.6,4.4,mb,,,,0.6,us,usp0004ry1,2014-11-07T00:48:36.715Z,"73 km WNW of Kirakira, Solomon Islands",earthquake,,7.2,,4,reviewed,us,us
+1991-05-22T08:47:39.690Z,22.843,121.621,23.3,4,mb,,,,1.2,us,usp0004rys,2014-11-07T00:48:36.861Z,"122 km ESE of Yujing, Taiwan",earthquake,,12.6,,2,reviewed,us,us
+1991-05-22T12:27:37.340Z,30.129,69.649,33,4.2,mb,,,,0.7,us,usp0004ryx,2014-11-07T00:48:36.868Z,"28 km NNE of Barkhan, Pakistan",earthquake,,,,3,reviewed,us,us
+1991-05-22T14:18:37.030Z,36.743,71.329,180.3,3.5,mb,,,,1,us,usp0004rz4,2014-11-07T00:48:36.885Z,"19 km WNW of Ashk?sham, Afghanistan",earthquake,,34.9,,3,reviewed,us,us
+1991-05-22T23:19:38.710Z,-5.38,129.141,33,4.4,mb,,,,1.5,us,usp0004rzk,2014-11-07T00:48:37.023Z,"214 km SSE of Ambon, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-05-23T00:10:46.300Z,-16.56,176.876,33,3.5,mb,,,,0.5,us,usp0004rzm,2014-11-07T00:48:37.024Z,"131 km NNW of Lautoka, Fiji",earthquake,,,,1,reviewed,us,us
+1991-05-23T02:15:41.320Z,-7.366,126.64,33,4.3,mb,,,,1.6,us,usp0004rzn,2014-11-07T00:48:37.026Z,"124 km N of Baukau, Timor Leste",earthquake,,,,2,reviewed,us,us
+1991-05-23T09:02:32.210Z,-5.039,149.852,33,4.2,mb,,,,0.4,us,usp0004s00,2014-11-07T00:48:37.074Z,"64 km NNW of Kimbe, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-05-23T10:03:19.810Z,41.134,69.142,33,4.4,mb,,,,0.5,us,usp0004s03,2014-11-07T00:48:37.080Z,"5 km S of ?rtaowul, Uzbekistan",earthquake,,,,9,reviewed,us,us
+1991-05-23T17:55:39.490Z,-11.525,166.016,82.2,4.3,mb,,,,0.7,us,usp0004s0d,2014-11-07T00:48:37.113Z,"91 km SSE of Lata, Solomon Islands",earthquake,,15.1,,3,reviewed,us,us
+1991-05-23T18:38:09.260Z,31.411,86.755,33,4.3,ms,,,,1.4,us,usp0004s0h,2014-11-07T00:48:37.122Z,"274 km NNE of Saga, China",earthquake,,,,2,reviewed,us,us
+1991-05-23T20:47:17.460Z,40.103,78.949,33,3.9,mb,,,,1.3,us,usp0004s0q,2014-11-07T00:48:37.139Z,"138 km SW of Aykol, China",earthquake,,,,1,reviewed,us,us
+1991-05-24T01:47:47.140Z,24.364,122.509,10,4.2,mb,,,,1.3,us,usp0004s0x,2014-11-07T00:48:37.150Z,"51 km WSW of Yonakuni, Japan",earthquake,,,,4,reviewed,us,us
+1991-05-24T07:26:48.770Z,-7.948,148.306,33,4,mb,,,,1.8,us,usp0004s15,2014-11-07T00:48:37.163Z,"90 km N of Popondetta, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-05-24T10:49:26.090Z,38.541,70.071,33,3.9,mb,,,,1.3,us,usp0004s1b,2014-11-07T00:48:37.175Z,"31 km SSE of Roghun, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-05-24T15:37:49.880Z,35.589,72.03,33,4,mb,,,,0.8,us,usp0004s1k,2014-11-07T00:48:37.196Z,"22 km WNW of Thal, Pakistan",earthquake,,,,3,reviewed,us,us
+1991-05-25T01:20:20.260Z,34.721,105.143,33,4,ml,,,,1.2,us,usp0004s1y,2014-11-07T00:48:37.312Z,"38 km NNE of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-05-25T02:59:58.100Z,24.288,123.271,10,4.3,mb,,,,0.9,us,usp0004s20,2014-11-07T00:48:37.345Z,"33 km SE of Yonakuni, Japan",earthquake,,,,3,reviewed,us,us
+1991-05-25T15:27:37.310Z,-6.438,147.111,90.4,4.4,mb,,,,1.5,us,usp0004s2k,2014-11-07T00:48:37.391Z,"34 km NNE of Lae, Papua New Guinea",earthquake,,12.1,,2,reviewed,us,us
+1991-05-25T19:09:25.280Z,30.895,141.17,33,3.9,mb,,,,0.2,us,usp0004s2s,2014-11-07T00:48:37.401Z,"Izu Islands, Japan region",earthquake,,,,3,reviewed,us,us
+1991-05-25T19:14:15.530Z,7.484,126.716,70,4.2,mb,,,,0.6,us,usp0004s2t,2014-11-07T00:48:37.403Z,"14 km ENE of Baculin, Philippines",earthquake,,,,5,reviewed,us,us
+1991-05-25T23:07:24.640Z,39.294,74.086,33,4.1,mb,,,,0.9,us,usp0004s2y,2014-11-07T00:48:37.412Z,"125 km N of Murghob, Tajikistan",earthquake,,,,5,reviewed,us,us
+1991-05-26T02:08:18.950Z,28.976,142.534,41.9,4.2,mb,,,,1,us,usp0004s31,2014-11-07T00:48:37.416Z,"Bonin Islands, Japan region",earthquake,,,,4,reviewed,us,us
+1991-05-26T10:39:45.550Z,47.833,153.387,108.6,4.3,mb,,,,1.2,us,usp0004s3j,2014-11-07T00:48:37.473Z,"Kuril Islands",earthquake,,19.6,,11,reviewed,us,us
+1991-05-26T20:48:34.160Z,23.945,123.582,33,3.8,mb,,,,1.4,us,usp0004s47,2014-11-07T00:48:37.580Z,"73 km SW of Ishigaki, Japan",earthquake,,,,3,reviewed,us,us
+1991-05-27T01:19:49.550Z,24.027,122.598,10,3.5,mb,,,,1,us,usp0004s4h,2014-11-07T00:48:37.611Z,"63 km SW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-05-28T07:32:06.980Z,24.082,122.507,37.9,4.1,mb,,,,1,us,usp0004s64,2014-11-07T00:48:37.772Z,"65 km SW of Yonakuni, Japan",earthquake,,13.8,,4,reviewed,us,us
+1991-05-29T03:55:04.690Z,25.007,122.516,10,4,mb,,,,1.2,us,usp0004s7m,2014-11-07T00:48:37.900Z,"68 km E of Jiufen, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-05-29T04:52:02.090Z,37.578,71.433,33,4.2,mb,,,,0.8,us,usp0004s7n,2014-11-07T00:48:37.902Z,"14 km NW of Khorugh, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-05-29T09:55:54.300Z,28.729,98.466,33,3.9,mb,,,,0.5,us,usp0004s7s,2014-11-07T00:48:37.916Z,"157 km NW of Shangri-La, China",earthquake,,,,2,reviewed,us,us
+1991-05-29T12:40:43.330Z,-6.99,146.418,61.9,4.2,mb,,,,1.4,us,usp0004s7y,2014-11-07T00:48:37.929Z,"34 km NW of Bulolo, Papua New Guinea",earthquake,,27.6,,2,reviewed,us,us
+1991-05-29T14:53:09.420Z,40.352,78.988,33,3.9,mb,,,,1.1,us,usp0004s83,2014-11-07T00:48:37.956Z,"118 km SW of Aykol, China",earthquake,,,,2,reviewed,us,us
+1991-05-31T00:33:51.850Z,45.315,151.225,33,4.1,mb,,,,0.9,us,usp0004saf,2014-11-07T00:48:38.241Z,"262 km E of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-05-31T01:00:35.650Z,10.111,126.093,33,4.4,mb,,,,1.4,us,usp0004sah,2014-11-07T00:48:38.246Z,"11 km NNE of Santa Monica, Philippines",earthquake,,,,4,reviewed,us,us
+1991-05-31T04:21:33.200Z,-6.459,147.514,75,4.1,mb,,,,1,us,usp0004sat,2014-11-07T00:48:38.276Z,"38 km WNW of Finschhafen, Papua New Guinea",earthquake,,15.1,,3,reviewed,us,us
+1991-05-31T07:50:19.280Z,35.684,80.939,58.9,4.3,mb,,,,1,us,usp0004saz,2014-11-07T00:48:38.360Z,"181 km SSE of Hotan, China",earthquake,,35.9,,5,reviewed,us,us
+1991-05-31T08:58:21.270Z,37.945,72.351,33,4.1,mb,,,,0.8,us,usp0004sb2,2014-11-07T00:48:38.365Z,"86 km NE of Khorugh, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-06-01T02:49:24.700Z,28.743,81.714,33,4.3,mb,,,,1.3,us,usp0004sc1,2014-11-07T00:48:40.087Z,"11 km S of Dailekh, Nepal",earthquake,,,,7,reviewed,us,us
+1991-06-01T07:12:38.430Z,-5.882,131.27,80.5,3.7,mb,,,,0.9,us,usp0004sce,2014-11-07T00:48:40.559Z,"166 km W of Tual, Indonesia",earthquake,,18.8,,2,reviewed,us,us
+1991-06-02T04:13:03.390Z,36.286,69.633,33,4.1,mb,,,,0.8,us,usp0004sdd,2014-11-07T00:48:41.087Z,"37 km SSW of Farkh?r, Afghanistan",earthquake,,,,6,reviewed,us,us
+1991-06-02T06:39:39.930Z,-3.499,136.991,33,4.4,mb,,,,1.1,us,usp0004sdg,2014-11-07T00:48:41.125Z,"166 km E of Nabire, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-06-02T16:44:56.200Z,-9.316,111.6,84.8,4.4,mb,,,,1,us,usp0004sdx,2014-11-07T00:48:41.279Z,"136 km SSW of Boyolangu, Indonesia",earthquake,,14.2,,2,reviewed,us,us
+1991-06-02T22:13:43.170Z,-3.477,134.88,33,4.4,mb,,,,1.4,us,usp0004se9,2014-11-07T00:48:41.468Z,"Papua, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-06-03T03:57:09.090Z,21.152,122.477,33,4.1,mb,,,,0.6,us,usp0004sej,2014-11-07T00:48:41.602Z,"94 km NE of Basco, Philippines",earthquake,,,,1,reviewed,us,us
+1991-06-03T04:54:41.340Z,23.962,118.692,10,3.9,ml,,,,0.9,us,usp0004sem,2014-11-07T00:48:41.611Z,"64 km SE of Jincheng, Taiwan",earthquake,,,,,reviewed,us,bji
+1991-06-03T08:36:53.250Z,48.88,151.652,33,4.4,mb,,,,0.9,us,usp0004sev,2014-11-07T00:48:41.688Z,"Kuril Islands",earthquake,,,,5,reviewed,us,us
+1991-06-03T09:32:38.800Z,27.467,110.753,10,3.8,ml,,,,1.4,us,usp0004sew,2014-11-07T00:48:41.692Z,"6 km S of Xiaoshajiang, China",earthquake,,,,,reviewed,us,bji
+1991-06-03T10:34:05.920Z,24.752,122.63,33,4.3,mb,,,,1.2,us,usp0004sf0,2014-11-07T00:48:41.748Z,"49 km NW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-06-03T16:53:22.520Z,29.069,142.665,33,4.2,mb,,,,0.8,us,usp0004sfc,2014-11-07T00:48:41.795Z,"Izu Islands, Japan region",earthquake,,,,2,reviewed,us,us
+1991-06-03T22:12:23.490Z,-31.648,179.6,412.8,4.3,mb,,,,1.4,us,usp0004sfm,2014-11-07T00:48:41.865Z,"Kermadec Islands region",earthquake,,17.4,,3,reviewed,us,us
+1991-06-05T02:06:55.280Z,-22.158,169.164,33,4.3,ms,,,,1,us,usp0004shg,2014-11-07T00:48:42.365Z,"148 km ESE of Tadine, New Caledonia",earthquake,,,,2,reviewed,us,us
+1991-06-05T04:23:38.430Z,36.419,71.212,225.8,3.9,mb,,,,0.4,us,usp0004shp,2014-11-07T00:48:42.401Z,"41 km SW of Ashk?sham, Afghanistan",earthquake,,10.7,,4,reviewed,us,us
+1991-06-05T06:56:03.700Z,-4.316,147.295,10,4.4,mb,,,,1.5,us,usp0004shu,2014-11-07T00:48:42.447Z,"194 km ENE of Madang, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-06-05T15:28:45.430Z,-19.302,170.282,33,4.3,mb,,,,1.3,us,usp0004sjb,2014-11-07T00:48:42.560Z,"108 km ENE of Isangel, Vanuatu",earthquake,,,,2,reviewed,us,us
+1991-06-05T15:53:37.250Z,-10.201,123.296,33,4,mb,,,,1.5,us,usp0004sjc,2014-11-07T00:48:42.564Z,"34 km W of Kupang, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-06-05T17:40:47.100Z,10.282,125.15,33,4.4,mb,,,,1.1,us,usp0004sjh,2014-11-07T00:48:42.590Z,"13 km SW of Hinundayan, Philippines",earthquake,,,,6,reviewed,us,us
+1991-06-05T20:05:22.540Z,-19.755,170.981,33,4.3,mb,,,,0.6,us,usp0004sjq,2014-11-07T00:48:42.622Z,"179 km E of Isangel, Vanuatu",earthquake,,,,4,reviewed,us,us
+1991-06-06T19:40:21.520Z,4.47,125.622,184.1,4.2,mb,,,,0.8,us,usp0004sm6,2014-11-07T00:48:42.913Z,"Pulau-Pulau Sangihe, Indonesia",earthquake,,14.5,,3,reviewed,us,us
+1991-06-07T23:42:01.020Z,36.637,71.915,33,4.2,mb,,,,1,us,usp0004snd,2014-11-07T00:48:43.520Z,"28 km ESE of Ishqoshim, Tajikistan",earthquake,,,,6,reviewed,us,us
+1991-06-08T05:17:54.420Z,-34.499,178.904,230,4,mb,,,,0.9,us,usp0004snr,2014-11-07T00:48:43.589Z,"south of the Kermadec Islands",earthquake,,,,3,reviewed,us,us
+1991-06-08T07:14:29.940Z,26.141,126.798,127.2,4.4,mb,,,,1.5,us,usp0004snu,2014-11-07T00:48:43.617Z,"87 km W of Itoman, Japan",earthquake,,35.3,,6,reviewed,us,us
+1991-06-08T15:15:43.630Z,8.891,127.401,33,4.3,mb,,,,1.1,us,usp0004sp6,2014-11-07T00:48:43.656Z,"119 km E of Aras-asan, Philippines",earthquake,,,,2,reviewed,us,us
+1991-06-09T04:30:40.470Z,37.296,143.137,33,3.9,mb,,,,0.9,us,usp0004spw,2014-11-07T00:48:43.717Z,"190 km E of Namie, Japan",earthquake,,,,2,reviewed,us,us
+1991-06-09T16:28:05.950Z,36.256,141.724,29.3,4.4,mb,,,,1.4,us,usp0004sqh,2014-11-07T00:48:43.871Z,"99 km NE of Hasaki, Japan",earthquake,,7.3,,3,reviewed,us,us
+1991-06-11T00:42:23.310Z,-11.663,163.528,33,3.8,mb,,,,1.6,us,usp0004ss6,2014-11-07T00:48:44.106Z,"220 km SE of Kirakira, Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-06-11T11:26:45.920Z,-2.385,136.331,33,4.1,mb,,,,1.5,us,usp0004ssr,2014-11-07T00:48:44.208Z,"136 km SSE of Biak, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-06-11T13:25:53.160Z,-6.026,145.458,132.3,4.2,mb,,,,0.7,us,usp0004ssu,2014-11-07T00:48:44.213Z,"10 km NE of Goroka, Papua New Guinea",earthquake,,13,,3,reviewed,us,us
+1991-06-11T14:07:14.980Z,-22.26,170.165,33,4.3,mb,,,,1.5,us,usp0004ssv,2014-11-07T00:48:44.214Z,"248 km ESE of Tadine, New Caledonia",earthquake,,,,5,reviewed,us,us
+1991-06-11T14:24:22.180Z,36.563,70.835,194,4,mb,,,,1,us,usp0004ssw,2014-11-07T00:48:44.217Z,"33 km S of Jurm, Afghanistan",earthquake,,16.5,,9,reviewed,us,us
+1991-06-11T19:46:46.020Z,-6.982,131.004,106.4,4.4,mb,,,,1.3,us,usp0004st4,2014-11-07T00:48:44.274Z,"244 km SW of Tual, Indonesia",earthquake,,17.6,,4,reviewed,us,us
+1991-06-11T22:12:12.670Z,-7.637,133.881,33,4.3,mb,,,,1.3,us,usp0004sta,2014-11-07T00:48:44.300Z,"254 km SSE of Tual, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-06-12T20:08:06.480Z,36.5,71.895,33,3.9,mb,,,,0.9,us,usp0004suh,2014-11-07T00:48:44.495Z,"35 km SE of Ishqoshim, Tajikistan",earthquake,,,,1,reviewed,us,us
+1991-06-13T11:45:07.800Z,-18.167,168.481,56.4,4,mb,,,,1.3,us,usp0004svh,2014-11-07T00:48:44.650Z,"50 km SSE of Port-Vila, Vanuatu",earthquake,,,,5,reviewed,us,us
+1991-06-13T12:30:40.970Z,37.886,70.628,33,4.2,mb,,,,1.6,us,usp0004svm,2014-11-07T00:48:44.657Z,"57 km ESE of M?’minobod, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-06-14T12:22:47.320Z,-32.537,122.379,10,4.3,mb,,,,1.5,us,usp0004swz,2014-11-07T00:48:44.797Z,"150 km NNE of Castletown, Australia",earthquake,,,,2,reviewed,us,us
+1991-06-14T19:42:10.830Z,51.661,178.404,33,4.2,mb,,,,0.8,us,usp0004sxg,2020-09-14T19:02:07.738Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,us,us
+1991-06-15T01:37:12.880Z,-6.203,145.921,116.7,4.3,mb,,,,1.1,us,usp0004sxr,2014-11-07T00:48:44.964Z,"11 km NNE of Kainantu, Papua New Guinea",earthquake,,8,,3,reviewed,us,us
+1991-06-15T02:01:50.160Z,35.701,70.683,33,4.2,mb,,,,0.6,us,usp0004sxs,2014-11-07T00:48:44.966Z,"37 km NW of P?r?n, Afghanistan",earthquake,,,,4,reviewed,us,us
+1991-06-15T05:17:06.080Z,36.352,70.602,224.2,4.2,mb,,,,0.5,us,usp0004sy0,2014-11-07T00:48:44.986Z,"60 km SSW of Jurm, Afghanistan",earthquake,,18.8,,6,reviewed,us,us
+1991-06-15T05:49:45.360Z,28.083,129.864,32.9,4.4,ms,,,,1.5,us,usp0004sy3,2014-11-07T00:48:45.007Z,"48 km SE of Naze, Japan",earthquake,,12.3,,3,reviewed,us,us
+1991-06-15T09:48:56.260Z,14.85,119.977,10,4.4,mb,,,,1.3,us,usp0004syf,2014-11-07T00:48:45.039Z,"15 km SW of San Nicolas, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-15T14:18:13.620Z,15.162,120.415,10,4.3,mb,,,,0.2,us,usp0004sze,2014-11-07T00:48:45.137Z,"13 km NW of Babo-Pangulo, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-15T17:42:12.510Z,31.175,86.582,33,4.4,mb,,,,1.2,us,usp0004szp,2014-11-07T00:48:45.179Z,"243 km NNE of Saga, China",earthquake,,,,4,reviewed,us,us
+1991-06-15T22:19:22.430Z,15.023,120.074,10,4.4,mb,,,,1.1,us,usp0004t07,2014-11-07T00:48:45.261Z,"1 km NW of San Narciso, Philippines",earthquake,,,,4,reviewed,us,us
+1991-06-16T02:41:47.000Z,15.102,120.214,10,4.3,mb,,,,1.4,us,usp0004t0j,2014-11-07T00:48:45.359Z,"10 km N of Santa Fe, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-16T03:31:11.720Z,15.019,120.158,10,4.3,mb,,,,1.7,us,usp0004t0m,2014-11-07T00:48:45.363Z,"4 km N of San Marcelino, Philippines",earthquake,,,,6,reviewed,us,us
+1991-06-16T04:20:00.060Z,15.321,120.295,10,4.3,mb,,,,1,us,usp0004t0n,2014-11-07T00:48:45.365Z,"14 km W of Santa Juliana, Philippines",earthquake,,,,5,reviewed,us,us
+1991-06-16T04:30:03.840Z,15.285,120.188,10,4.4,mb,,,,1.6,us,usp0004t0q,2014-11-07T00:48:45.368Z,"13 km E of San Juan, Philippines",earthquake,,,,6,reviewed,us,us
+1991-06-16T19:27:18.800Z,51.703,173.537,33,4.1,mb,,,,1.5,us,usp0004t1m,2020-09-14T19:01:50.054Z,"129 km S of Attu Station, Alaska",earthquake,,,,3,reviewed,us,us
+1991-06-16T21:20:35.340Z,5.456,94.537,147.4,4.4,mb,,,,0.9,us,usp0004t1u,2014-11-07T00:48:45.550Z,"88 km W of Banda Aceh, Indonesia",earthquake,,20.8,,6,reviewed,us,us
+1991-06-17T03:02:39.870Z,15.322,120.817,10,4.1,mb,,,,0.6,us,usp0004t1z,2014-11-07T00:48:45.566Z,"2 km W of Papaya, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-17T17:14:42.380Z,15.615,120.479,10,4.4,mb,,,,0.8,us,usp0004t32,2014-11-07T00:48:45.653Z,"2 km NNW of Vargas, Philippines",earthquake,,,,2,reviewed,us,us
+1991-06-17T23:10:02.850Z,15.203,120.393,10,4.2,mb,,,,1.6,us,usp0004t3d,2014-11-07T00:48:45.685Z,"14 km SSW of Santa Juliana, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-18T18:32:36.070Z,36.784,71.568,33,4.4,mb,,,,0.7,us,usp0004t48,2014-11-07T00:48:45.823Z,"7 km NNW of Ishqoshim, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-06-18T19:05:35.150Z,-6.016,151.436,33,4.3,mb,,,,0.9,us,usp0004t4b,2014-11-07T00:48:45.830Z,"152 km ESE of Kimbe, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-06-18T20:18:06.290Z,35.805,84.559,33,4,mb,,,,1.3,us,usp0004t4h,2014-11-07T00:48:45.839Z,"Xinjiang-Xizang border region",earthquake,,,,3,reviewed,us,us
+1991-06-19T03:06:42.850Z,15.001,120.034,10,4.4,mb,,,,0.7,us,usp0004t4x,2014-11-07T00:48:45.880Z,"5 km WSW of San Narciso, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-19T08:05:43.250Z,36.285,140.177,100.3,4.3,mb,,,,1,us,usp0004t5b,2014-11-07T00:48:45.919Z,"7 km ENE of Makabe, Japan",earthquake,,18.6,,5,reviewed,us,us
+1991-06-20T04:56:39.740Z,8.888,127.343,33,4.3,mb,,,,0.9,us,usp0004t6e,2014-11-07T00:48:46.028Z,"113 km E of Aras-asan, Philippines",earthquake,,,,4,reviewed,us,us
+1991-06-20T08:54:01.730Z,37.397,71.94,70.9,4.3,mb,,,,0.9,us,usp0004t6y,2014-11-07T00:48:46.150Z,"35 km ESE of Khorugh, Tajikistan",earthquake,,25.1,,5,reviewed,us,us
+1991-06-20T17:39:41.480Z,-8.991,112.118,60.9,4.3,mb,,,,1.2,us,usp0004t7d,2014-11-07T00:48:46.181Z,"98 km S of Ngunut, Indonesia",earthquake,,18.4,,4,reviewed,us,us
+1991-06-20T21:15:08.460Z,10.933,125.912,66.4,4.4,mb,,,,0.9,us,usp0004t7h,2014-11-07T00:48:46.189Z,"9 km E of Sulangan, Philippines",earthquake,,12.6,,7,reviewed,us,us
+1991-06-21T02:38:49.510Z,10.58,125.765,110,4.1,mb,,,,0.5,us,usp0004t7s,2014-11-07T00:48:46.365Z,"31 km NE of Loreto, Philippines",earthquake,,32.1,,2,reviewed,us,us
+1991-06-21T05:16:32.720Z,-8.254,129.448,189.8,4,mb,,,,0.5,us,usp0004t80,2014-11-07T00:48:46.394Z,"271 km E of Lospalos, Timor Leste",earthquake,,25,,1,reviewed,us,us
+1991-06-21T08:10:36.330Z,10.765,125.827,85.7,4.3,mb,,,,1.2,us,usp0004t87,2014-11-07T00:48:46.469Z,"18 km S of Sulangan, Philippines",earthquake,,12.8,,5,reviewed,us,us
+1991-06-21T09:48:48.270Z,39.105,75.466,33,4.2,mb,,,,0.7,us,usp0004t8b,2014-11-07T00:48:46.476Z,"60 km SW of Kashgar, China",earthquake,,,,3,reviewed,us,us
+1991-06-21T16:03:44.600Z,-6.987,147.664,33,4.4,mb,,,,0.8,us,usp0004t8j,2014-11-07T00:48:46.562Z,"51 km SSW of Finschhafen, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-06-21T19:27:01.880Z,-6.96,130.761,69.5,4.2,mb,,,,0.7,us,usp0004t8q,2014-11-07T00:48:46.595Z,"264 km WSW of Tual, Indonesia",earthquake,,35.1,,1,reviewed,us,us
+1991-06-22T08:02:16.000Z,39.004,72.24,33,3.9,mb,,,,0.5,us,usp0004t9c,2014-11-07T00:48:46.684Z,"60 km S of Daroot-Korgon, Kyrgyzstan",earthquake,,,,2,reviewed,us,us
+1991-06-22T10:06:14.830Z,22.537,121.285,75,4.2,mb,,,,1.2,us,usp0004t9e,2014-11-07T00:48:46.690Z,"81 km NE of Hengchun, Taiwan",earthquake,,7.1,,7,reviewed,us,us
+1991-06-22T18:18:37.810Z,-5.157,107.429,310,4.2,mb,,,,1.3,us,usp0004t9m,2014-11-07T00:48:46.703Z,"111 km N of Rengasdengklok, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-06-23T03:43:13.540Z,-16.163,178.184,25.7,4,mb,,,,0.5,us,usp0004t9z,2014-11-07T00:48:46.734Z,"129 km WNW of Labasa, Fiji",earthquake,,9.4,,2,reviewed,us,us
+1991-06-23T07:39:35.480Z,1.337,122.954,33,4.3,mb,,,,1.3,us,usp0004ta6,2014-11-07T00:48:46.761Z,"89 km N of Gorontalo, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-06-23T16:09:30.210Z,11.319,126.057,52.7,4.4,mb,,,,0.4,us,usp0004tan,2014-11-07T00:48:46.868Z,"46 km ENE of Salcedo, Philippines",earthquake,,19.7,,4,reviewed,us,us
+1991-06-23T17:22:34.720Z,28.12,139.617,474.1,4.2,mb,,,,0.9,us,usp0004taq,2014-11-07T00:48:46.870Z,"Bonin Islands, Japan region",earthquake,,13,,15,reviewed,us,us
+1991-06-23T18:03:11.740Z,23,120.578,10,4.3,mb,,,,1.4,us,usp0004tas,2014-11-07T00:48:46.874Z,"18 km SE of Yujing, Taiwan",earthquake,,,,5,reviewed,us,us
+1991-06-24T17:46:22.740Z,24.308,122.242,35.2,4.4,mb,,,,0.9,us,usp0004tbw,2014-11-07T00:48:47.097Z,"70 km SE of Yilan, Taiwan",earthquake,,8,,10,reviewed,us,us
+1991-06-24T18:43:48.760Z,24.716,121.986,20.3,4.3,mb,,,,1.4,us,usp0004tbx,2014-11-07T00:48:47.101Z,"24 km E of Yilan, Taiwan",earthquake,,10.6,,7,reviewed,us,us
+1991-06-24T20:44:01.170Z,-4.978,134.744,33,4.1,mb,,,,1.8,us,usp0004tc2,2014-11-07T00:48:47.142Z,"197 km SSW of Nabire, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-06-25T01:30:18.950Z,10.305,125.118,31.5,4.2,mb,,,,1,us,usp0004tce,2014-11-07T00:48:47.165Z,"15 km WSW of Hinundayan, Philippines",earthquake,,10.2,,2,reviewed,us,us
+1991-06-25T03:30:05.050Z,-9.077,118.453,33,4.3,mb,,,,1.3,us,usp0004tck,2014-11-07T00:48:47.175Z,"59 km S of Dompu, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-06-25T04:03:29.410Z,36.605,141.264,46.7,4.4,mb,,,,1.1,us,usp0004tcn,2014-11-07T00:48:47.192Z,"50 km ESE of Kitaibaraki, Japan",earthquake,,9.9,,2,reviewed,us,us
+1991-06-25T06:08:10.230Z,23.263,94.478,104.1,4,mb,,,,0.4,us,usp0004tcr,2014-11-07T00:48:47.198Z,"42 km S of Mawlaik, Myanmar",earthquake,,23,,1,reviewed,us,us
+1991-06-25T06:46:45.630Z,45.963,151.445,33,4.2,mb,,,,1.1,us,usp0004tcs,2014-11-07T00:48:47.199Z,"290 km ENE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-06-25T09:41:00.160Z,24.733,122.715,10,4.3,mb,,,,1.1,us,usp0004tcy,2014-11-07T00:48:47.212Z,"41 km NW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-06-25T12:23:54.420Z,40.189,63.119,33,4.4,mb,,,,0.7,us,usp0004td2,2014-11-07T00:48:47.217Z,"29 km WNW of Gazli, Uzbekistan",earthquake,,,,15,reviewed,us,us
+1991-06-25T13:36:29.070Z,-8.979,106.449,33,4.4,mb,,,,1.7,us,usp0004td5,2014-11-07T00:48:47.228Z,"220 km S of Pelabuhanratu, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-06-26T15:48:05.810Z,8.246,94.24,33,4.1,mb,,,,1.3,us,usp0004tek,2014-11-07T00:48:47.378Z,"286 km NNW of Sabang, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-06-26T16:17:24.230Z,-2.749,119.655,53.7,4.2,mb,,,,1,us,usp0004ten,2014-11-07T00:48:47.381Z,"36 km NW of Rantepao, Indonesia",earthquake,,14.9,,5,reviewed,us,us
+1991-06-26T16:51:59.660Z,24.567,122.537,29.8,4.2,mb,,,,0.4,us,usp0004teq,2014-11-07T00:48:47.385Z,"48 km WNW of Yonakuni, Japan",earthquake,,11.1,,1,reviewed,us,us
+1991-06-26T17:25:49.570Z,16.735,143.401,33,4.1,mb,,,,0.2,us,usp0004tes,2014-11-07T00:48:47.387Z,"Mariana Islands region",earthquake,,,,1,reviewed,us,us
+1991-06-29T05:18:52.020Z,15.065,120.079,10,4.2,mb,,,,0.7,us,usp0004thx,2014-11-07T00:48:47.751Z,"1 km ENE of Poblacion, San Felipe, Philippines",earthquake,,,,1,reviewed,us,us
+1991-06-29T09:57:48.800Z,36.649,141.612,10,4,mb,,,,1.2,us,usp0004tj5,2014-11-07T00:48:47.767Z,"78 km ESE of Kitaibaraki, Japan",earthquake,,,,1,reviewed,us,us
+1991-06-29T20:50:42.120Z,-0.272,122.794,169.7,4.2,mb,,,,0.3,us,usp0004tjm,2014-11-07T00:48:47.811Z,"75 km N of Luwuk, Indonesia",earthquake,,14.6,,3,reviewed,us,us
+1991-06-30T04:54:42.250Z,8.991,127.132,33,4.4,mb,,,,1.3,us,usp0004tka,2014-11-07T00:48:47.892Z,"90 km E of Aras-asan, Philippines",earthquake,,,,6,reviewed,us,us
+1991-06-30T05:55:11.710Z,47.928,150.136,33,4.2,mb,,,,0.3,us,usp0004tkd,2014-11-07T00:48:47.897Z,"Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-06-30T08:38:26.570Z,14.443,119.649,10,4.1,mb,,,,1.4,us,usp0004tkj,2014-11-07T00:48:47.907Z,"70 km WSW of Sabang, Philippines",earthquake,,,,3,reviewed,us,us
+1991-06-30T22:50:11.890Z,20.822,96.61,33,4.2,mb,,,,1.4,us,usp0004tmf,2014-11-07T00:48:47.967Z,"38 km WNW of Nyaungshwe, Myanmar",earthquake,,,,1,reviewed,us,us
+1991-07-01T02:05:14.660Z,-16.586,167.167,33,4,mb,,,,1,us,usp0004tms,2014-11-07T00:48:49.510Z,"60 km SSW of Lakatoro, Vanuatu",earthquake,,,,2,reviewed,us,us
+1991-07-01T02:26:26.730Z,37.88,139.575,10,4.1,mb,,,,1.1,us,usp0004tmt,2014-11-07T00:48:49.527Z,"22 km ESE of Shibata, Japan",earthquake,,,,1,reviewed,us,us
+1991-07-01T04:56:28.700Z,21.341,94.105,85.3,4.2,mb,,,,0.5,us,usp0004tmy,2014-11-07T00:48:49.601Z,"88 km WNW of Chauk, Myanmar",earthquake,,16.8,,1,reviewed,us,us
+1991-07-01T09:47:18.170Z,29.671,60.442,33,4.4,mb,,,,1.4,us,usp0004tn4,2014-11-07T00:48:49.798Z,"45 km WNW of Zahedan, Iran",earthquake,,,,5,reviewed,us,us
+1991-07-01T14:42:31.740Z,11.239,139.148,33,4.4,mb,,,,0.3,us,usp0004tnf,2014-11-07T00:48:50.159Z,"221 km NNE of Colonia, Micronesia",earthquake,,,,3,reviewed,us,us
+1991-07-02T04:24:28.230Z,43.135,142.091,168.6,4.3,mb,,,,1.2,us,usp0004tp2,2014-11-07T00:48:50.452Z,"27 km ESE of Iwamizawa, Japan",earthquake,,5.3,,15,reviewed,us,us
+1991-07-02T06:48:52.450Z,-27.033,111.413,10,4.1,mb,,,,1.3,us,usp0004tp9,2014-11-07T00:48:50.907Z,"244 km WSW of Denham, Australia",earthquake,,,,1,reviewed,us,us
+1991-07-03T03:13:19.360Z,37.743,142.065,68.1,4.2,mb,,,,1.4,us,usp0004tqe,2014-11-07T00:48:51.334Z,"98 km ENE of Namie, Japan",earthquake,,18.3,,2,reviewed,us,us
+1991-07-03T13:21:30.570Z,-5.027,145.512,33,3.8,mb,,,,1.4,us,usp0004tr2,2014-11-07T00:48:51.467Z,"37 km NW of Madang, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-07-03T15:52:05.050Z,-7.001,125.979,509.1,4.4,mb,,,,1,us,usp0004tr6,2014-11-07T00:48:51.480Z,"167 km N of Manatutu, Timor Leste",earthquake,,29.5,,2,reviewed,us,us
+1991-07-04T14:24:50.540Z,-8.265,124.394,33,4.3,mb,,,,0.7,us,usp0004tsp,2014-11-07T00:48:52.114Z,"97 km WNW of Maubara, Timor Leste",earthquake,,,,3,reviewed,us,us
+1991-07-04T22:47:27.680Z,36.547,71.412,33,4,mb,,,,1.1,us,usp0004tt2,2014-11-07T00:48:52.189Z,"18 km SW of Ashk?sham, Afghanistan",earthquake,,,,2,reviewed,us,us
+1991-07-04T23:27:42.640Z,-8.222,124.473,33,4.3,mb,,,,0.9,us,usp0004tt4,2014-11-07T00:48:52.196Z,"91 km WNW of Maubara, Timor Leste",earthquake,,,,3,reviewed,us,us
+1991-07-05T10:09:56.890Z,-8.27,124.495,33,4,mb,,,,0.7,us,usp0004ttg,2014-11-07T00:48:52.567Z,"86 km WNW of Maubara, Timor Leste",earthquake,,,,2,reviewed,us,us
+1991-07-05T10:23:55.170Z,35.291,140.564,57.4,3.9,mb,,,,0.5,us,usp0004tth,2014-11-07T00:48:52.570Z,"16 km ENE of ?hara, Japan",earthquake,,19,,1,reviewed,us,us
+1991-07-06T16:58:46.570Z,21.121,121.443,103.2,4.2,mb,,,,0.7,us,usp0004tun,2014-11-07T00:48:52.889Z,"92 km NW of Basco, Philippines",earthquake,,9.6,,7,reviewed,us,us
+1991-07-06T17:26:25.870Z,-5.246,145.982,45.7,4.2,mb,,,,0.5,us,usp0004tup,2014-11-07T00:48:52.892Z,"21 km E of Madang, Papua New Guinea",earthquake,,9.8,,1,reviewed,us,us
+1991-07-06T19:47:29.130Z,-15.109,166.849,115.9,4.4,mb,,,,1,us,usp0004tuu,2014-11-07T00:48:52.911Z,"25 km WSW of Port-Olry, Vanuatu",earthquake,,11.4,,2,reviewed,us,us
+1991-07-08T02:54:14.440Z,43.733,148.381,10,3.9,mb,,,,1.4,us,usp0004tw3,2014-11-07T00:48:53.091Z,"133 km E of Shikotan, Russia",earthquake,,,,2,reviewed,us,us
+1991-07-08T09:40:51.630Z,15.04,120.145,10,4.2,mb,,,,0.6,us,usp0004tw9,2014-11-07T00:48:53.100Z,"7 km N of San Marcelino, Philippines",earthquake,,,,2,reviewed,us,us
+1991-07-08T15:55:20.460Z,-6.24,132.732,33,4.3,mb,,,,0.8,us,usp0004twq,2014-11-07T00:48:53.131Z,"67 km S of Tual, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-07-09T01:54:02.820Z,-8.617,124.16,165.5,4.1,mb,,,,0.6,us,usp0004tx7,2014-11-07T00:48:53.211Z,"69 km NNW of Pante Makasar, Timor Leste",earthquake,,14.3,,2,reviewed,us,us
+1991-07-09T11:14:47.120Z,22.131,94.482,132.3,4.3,mb,,,,1.1,us,usp0004txm,2014-11-07T00:48:53.310Z,"67 km W of Monywa, Myanmar",earthquake,,9,,10,reviewed,us,us
+1991-07-09T11:40:00.010Z,43.517,149.1,33,4.2,mb,,,,1.4,us,usp0004txq,2014-11-07T00:48:53.315Z,"194 km E of Shikotan, Russia",earthquake,,,,2,reviewed,us,us
+1991-07-09T12:19:34.750Z,-7.143,129.632,145,4.3,mb,,,,1,us,usp0004txt,2014-11-07T00:48:53.322Z,"Kepulauan Babar, Indonesia",earthquake,,20.6,,3,reviewed,us,us
+1991-07-09T15:49:07.740Z,-10.523,124.01,57.3,3.8,mb,,,,0.6,us,usp0004txz,2014-11-07T00:48:53.356Z,"58 km SE of Kupang, Indonesia",earthquake,,13.4,,2,reviewed,us,us
+1991-07-09T23:20:28.740Z,-6.207,150.181,33,3.9,mb,,,,1.2,us,usp0004tyg,2014-11-07T00:48:53.413Z,"70 km E of Kandrian, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-07-10T15:07:37.300Z,15.064,120.176,33,4.4,mb,,,,1.4,us,usp0004tzd,2014-11-07T00:48:53.537Z,"6 km NNW of Santa Fe, Philippines",earthquake,,,,3,reviewed,us,us
+1991-07-10T19:20:37.810Z,-6.531,103.708,39,4.4,mb,,,,0.6,us,usp0004tzm,2014-11-07T00:48:53.548Z,"210 km SW of Bandar Lampung, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-07-11T03:48:04.470Z,-14.219,166.85,33,4.4,mb,,,,0.9,us,usp0004u07,2014-11-07T00:48:53.620Z,"84 km WSW of Sola, Vanuatu",earthquake,,,,2,reviewed,us,us
+1991-07-11T09:06:24.460Z,53.313,170.171,33,4.2,mb,,,,0.4,us,usp0004u0b,2020-09-14T19:05:51.956Z,"208 km WNW of Attu Station, Alaska",earthquake,,,,5,reviewed,us,us
+1991-07-13T00:51:21.700Z,40.434,140.975,141.4,4.3,mb,,,,0.9,us,usp0004u2z,2014-11-07T00:48:54.554Z,"32 km NNE of Hanawa, Japan",earthquake,,4.5,,10,reviewed,us,us
+1991-07-13T08:31:12.840Z,-5.667,141.268,33,4,mb,,,,1.4,us,usp0004u3h,2014-11-07T00:48:54.785Z,"50 km N of Kiunga, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-07-13T16:32:39.280Z,14.418,146.54,62.4,4.3,mb,,,,1.2,us,usp0004u4f,2014-11-07T00:48:54.896Z,"116 km ESE of San Jose Village, Northern Mariana Islands",earthquake,,,,3,reviewed,us,us
+1991-07-13T23:31:29.150Z,48.635,155.01,33,4.1,mb,,,,0.7,us,usp0004u4w,2014-11-07T00:48:54.961Z,"Kuril Islands",earthquake,,,,4,reviewed,us,us
+1991-07-14T04:15:25.140Z,42.917,147.053,33,4,mb,,,,1.6,us,usp0004u5a,2014-11-07T00:48:54.993Z,"off the coast of Hokkaido, Japan",earthquake,,,,4,reviewed,us,us
+1991-07-14T19:27:59.430Z,41.695,132.345,514.8,4.2,mb,,,,0.8,us,usp0004u64,2014-11-07T00:48:55.139Z,"129 km S of Putyatin, Russia",earthquake,,24.9,,16,reviewed,us,us
+1991-07-14T22:01:33.120Z,37.077,71.373,33,4,mb,,,,1.6,us,usp0004u69,2014-11-07T00:48:55.154Z,"44 km NNW of Ishqoshim, Tajikistan",earthquake,,,,6,reviewed,us,us
+1991-07-15T05:44:56.740Z,14.967,120.232,10,4.1,mb,,,,0.8,us,usp0004u6p,2014-11-07T00:48:55.183Z,"4 km NNE of Pamatawan, Philippines",earthquake,,,,3,reviewed,us,us
+1991-07-15T19:53:01.410Z,25.722,124.771,133.7,3.9,mb,,,,0.7,us,usp0004u7h,2014-11-07T00:48:55.356Z,"114 km NNW of Hirara, Japan",earthquake,,24.5,,5,reviewed,us,us
+1991-07-15T22:42:29.170Z,19.004,119.6,33,4.2,mb,,,,0.9,us,usp0004u7r,2014-11-07T00:48:55.374Z,"118 km WNW of Davila, Philippines",earthquake,,,,4,reviewed,us,us
+1991-07-16T03:30:03.570Z,34.875,70.732,33,4.3,mb,,,,1,us,usp0004u7w,2014-11-07T00:48:55.386Z,"37 km W of Asad?b?d, Afghanistan",earthquake,,,,2,reviewed,us,us
+1991-07-18T04:42:44.960Z,8.131,94.247,33,4,mb,,,,1.2,us,usp0004ua6,2014-11-07T00:48:55.637Z,"274 km NNW of Sabang, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-07-18T07:33:58.930Z,43.194,146.464,33,4.1,mb,,,,1,us,usp0004uac,2014-11-07T00:48:55.666Z,"70 km SSW of Shikotan, Russia",earthquake,,,,1,reviewed,us,us
+1991-07-18T08:38:30.430Z,-30.95,177.483,33,4,mb,,,,1.2,us,usp0004uae,2014-11-07T00:48:55.670Z,"north of New Zealand",earthquake,,,,1,reviewed,us,us
+1991-07-18T17:45:43.540Z,30.362,94.667,33,4.2,mb,,,,1.7,us,usp0004ub0,2014-11-07T00:48:55.876Z,"205 km N of Shi Yomi, India",earthquake,,,,2,reviewed,us,us
+1991-07-19T04:44:40.340Z,42.699,149.761,33,4.4,mb,,,,1.2,us,usp0004ubm,2014-11-07T00:48:55.960Z,"275 km ESE of Shikotan, Russia",earthquake,,,,6,reviewed,us,us
+1991-07-19T04:48:36.620Z,24.613,122.341,33,4.1,mb,,,,1.4,us,usp0004ubn,2014-11-07T00:48:55.962Z,"61 km ESE of Yilan, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-07-19T18:42:14.950Z,23.608,121.54,10,4,mb,,,,1.5,us,usp0004uck,2014-11-07T00:48:56.038Z,"41 km S of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-07-19T19:49:00.380Z,-0.485,119.928,37.5,4.4,mb,,,,1.4,us,usp0004ucm,2014-11-07T00:48:56.042Z,"47 km N of Palu, Indonesia",earthquake,,18.5,,5,reviewed,us,us
+1991-07-20T12:20:10.350Z,-9.802,124.596,33,4.2,mb,,,,1.6,us,usp0004udj,2014-11-07T00:48:56.176Z,"34 km E of Soe, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-07-20T15:43:18.730Z,-6.631,147.245,56.6,4.2,mb,,,,0.4,us,usp0004udr,2014-11-07T00:48:56.187Z,"29 km ENE of Lae, Papua New Guinea",earthquake,,14.6,,2,reviewed,us,us
+1991-07-20T17:42:07.740Z,24.626,120.742,33,4.3,mb,,,,1.6,us,usp0004udt,2014-11-07T00:48:56.190Z,"30 km SW of Hsinchu, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-07-20T20:59:09.030Z,-7.149,129.827,109.4,4.4,mb,,,,1.2,us,usp0004ue2,2014-11-07T00:48:56.214Z,"Kepulauan Babar, Indonesia",earthquake,,20,,3,reviewed,us,us
+1991-07-20T21:25:15.220Z,-5.572,146.136,136.8,4.3,mb,,,,1.1,us,usp0004ue4,2014-11-07T00:48:56.217Z,"54 km SE of Madang, Papua New Guinea",earthquake,,13.8,,3,reviewed,us,us
+1991-07-21T12:27:57.530Z,28.652,66.578,33,4.2,mb,,,,0.8,us,usp0004uek,2014-11-07T00:48:56.254Z,"35 km ENE of Surab, Pakistan",earthquake,,,,3,reviewed,us,us
+1991-07-22T17:31:19.720Z,-4.244,149.223,102.5,4.4,mb,,,,0.2,us,usp0004ugg,2014-11-07T00:48:56.666Z,"176 km NW of Kimbe, Papua New Guinea",earthquake,,24.7,,1,reviewed,us,us
+1991-07-23T21:58:13.480Z,23.82,97.447,51.6,4.1,mb,,,,0.9,us,usp0004uj9,2014-11-07T00:48:57.630Z,"52 km SSE of Bhamo, Myanmar",earthquake,,15.5,,2,reviewed,us,us
+1991-07-24T09:26:58.610Z,21.499,93.719,33,4.3,mb,,,,1.3,us,usp0004uk1,2014-11-07T00:48:57.701Z,"127 km S of Hakha, Myanmar",earthquake,,,,4,reviewed,us,us
+1991-07-24T19:37:47.130Z,-20.882,174.939,33,4.1,mb,,,,0.7,us,usp0004ukq,2014-11-07T00:48:57.804Z,"Vanuatu region",earthquake,,,,1,reviewed,us,us
+1991-07-25T04:13:08.010Z,36.549,70.972,193.5,4,mb,,,,0.9,us,usp0004um2,2014-11-07T00:48:58.261Z,"37 km SSE of Jurm, Afghanistan",earthquake,,18.2,,6,reviewed,us,us
+1991-07-26T05:13:55.270Z,-9.885,124.181,33,4,mb,,,,1.2,us,usp0004un8,2014-11-07T00:48:58.780Z,"11 km WSW of Soe, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-07-27T01:45:48.320Z,-5.69,131.036,76.7,4.2,mb,,,,1.1,us,usp0004up6,2014-11-07T00:48:58.854Z,"190 km W of Tual, Indonesia",earthquake,,18.1,,2,reviewed,us,us
+1991-07-27T05:36:44.290Z,-24.636,179.827,552.9,4.3,mb,,,,0.8,us,usp0004upb,2014-11-07T00:48:58.866Z,"south of the Fiji Islands",earthquake,,33.2,,4,reviewed,us,us
+1991-07-27T15:26:51.930Z,-5.12,143.815,94.7,3.9,mb,,,,0.7,us,usp0004upv,2014-11-07T00:48:58.927Z,"42 km NNE of Wabag, Papua New Guinea",earthquake,,14.5,,2,reviewed,us,us
+1991-07-28T10:59:25.150Z,22.698,146.515,33,4.3,mb,,,,0.9,us,usp0004uqj,2014-11-07T00:48:59.113Z,"Volcano Islands, Japan region",earthquake,,,,1,reviewed,us,us
+1991-07-28T20:34:14.650Z,26.756,102.084,33,3.9,ml,,,,0.9,us,usp0004uqy,2014-11-07T00:48:59.196Z,"44 km ENE of Dadukou, China",earthquake,,,,,reviewed,us,bji
+1991-07-29T11:49:10.740Z,41.557,142.062,78.1,4.2,mb,,,,1.1,us,usp0004urt,2014-11-07T00:48:59.269Z,"76 km ENE of Mutsu, Japan",earthquake,,9.2,,3,reviewed,us,us
+1991-07-29T13:18:28.700Z,41.531,142.768,55.3,4.1,mb,,,,0.9,us,usp0004urz,2014-11-07T00:48:59.283Z,"95 km SSE of Shizunai-furukawach?, Japan",earthquake,,8.5,,4,reviewed,us,us
+1991-07-29T17:39:58.940Z,-9.875,111.738,33,4.3,mb,,,,1.6,us,usp0004us9,2014-11-07T00:48:59.318Z,"195 km S of Boyolangu, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-07-29T17:54:10.390Z,40.174,143.779,35.8,4.2,mb,,,,0.6,us,usp0004usa,2014-11-07T00:48:59.320Z,"167 km ENE of Miyako, Japan",earthquake,,10.2,,3,reviewed,us,us
+1991-07-29T18:15:38.340Z,38.693,133.403,420,3.6,mb,,,,1.3,us,usp0004usb,2014-11-07T00:48:59.322Z,"Sea of Japan",earthquake,,,,1,reviewed,us,us
+1991-07-29T22:43:16.710Z,-3.931,130.988,33,4.2,mb,,,,0.1,us,usp0004ush,2014-11-07T00:48:59.347Z,"238 km ESE of Amahai, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-07-30T19:47:00.710Z,12.074,143.261,33,4.4,mb,,,,0.7,us,usp0004utf,2014-11-07T00:48:59.461Z,"201 km SW of Merizo Village, Guam",earthquake,,,,3,reviewed,us,us
+1991-07-30T21:22:59.460Z,15.097,145.118,33,4.4,mb,,,,0.6,us,usp0004utj,2014-11-07T00:48:59.467Z,"55 km WNW of San Jose Village, Northern Mariana Islands",earthquake,,,,3,reviewed,us,us
+1991-07-31T07:36:23.930Z,-6.439,154.424,36.9,4,mb,,,,1.2,us,usp0004uty,2014-11-07T00:48:59.493Z,"118 km W of Panguna, Papua New Guinea",earthquake,,18,,3,reviewed,us,us
+1991-07-31T12:32:44.040Z,-9.17,112.118,113.8,4.4,mb,,,,0.3,us,usp0004uu6,2014-11-07T00:48:59.521Z,"118 km S of Ngunut, Indonesia",earthquake,,14.2,,2,reviewed,us,us
+1991-07-31T17:34:47.320Z,-8.056,128.32,165.7,3.5,mb,,,,1.2,us,usp0004uue,2014-11-07T00:48:59.544Z,"154 km ENE of Lospalos, Timor Leste",earthquake,,42.1,,1,reviewed,us,us
+1991-07-31T18:19:17.410Z,-21.408,168.719,87.7,4.1,mb,,,,0.7,us,usp0004uuh,2014-11-07T00:48:59.551Z,"88 km E of Tadine, New Caledonia",earthquake,,18,,4,reviewed,us,us
+1991-07-31T22:52:19.470Z,10.428,126.504,50,4.4,mb,,,,1.2,us,usp0004uuu,2014-11-07T00:48:59.577Z,"68 km NE of Santa Monica, Philippines",earthquake,,,,8,reviewed,us,us
+1991-08-01T01:25:16.600Z,24.062,125.838,10,4,mb,,,,0.7,us,usp0004uv0,2014-11-07T00:49:00.905Z,"98 km SSE of Hirara, Japan",earthquake,,,,4,reviewed,us,us
+1991-08-01T04:38:43.770Z,-5.736,146.665,130.7,4.1,mb,,,,1.5,us,usp0004uv6,2014-11-07T00:49:01.082Z,"107 km NE of Kainantu, Papua New Guinea",earthquake,,16.5,,2,reviewed,us,us
+1991-08-01T13:21:54.670Z,36.017,139.977,61.4,4.4,mb,,,,1.2,us,usp0004uvv,2014-11-07T00:49:01.550Z,"0 km W of Mitsukaid?, Japan",earthquake,,10,,2,reviewed,us,us
+1991-08-02T13:02:24.760Z,-8.928,118.219,169.4,4.3,mb,,,,1,us,usp0004uwz,2014-11-07T00:49:02.106Z,"50 km SSW of Dompu, Indonesia",earthquake,,20.6,,4,reviewed,us,us
+1991-08-03T18:47:01.880Z,-10.622,121.344,33,4.3,mb,,,,1.5,us,usp0004uyk,2014-11-07T00:49:02.681Z,"159 km SE of Waingapu, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-08-03T18:50:25.780Z,-10.018,150.773,70.2,4.3,mb,,,,1.1,us,usp0004uym,2014-11-07T00:49:02.685Z,"47 km NE of Alotau, Papua New Guinea",earthquake,,20.2,,4,reviewed,us,us
+1991-08-04T02:08:25.550Z,24.907,122.194,10,4.3,mb,,,,1.3,us,usp0004uz6,2014-11-07T00:49:02.764Z,"41 km ESE of Jiufen, Taiwan",earthquake,,,,8,reviewed,us,us
+1991-08-04T03:02:45.290Z,-15.263,167.241,95.9,4.2,mb,,,,1.2,us,usp0004uz7,2014-11-07T00:49:02.770Z,"29 km NNE of Luganville, Vanuatu",earthquake,,28.1,,4,reviewed,us,us
+1991-08-06T14:11:42.250Z,-17.902,143.217,10,4,mb,,,,1.2,us,usp0004v23,2014-11-07T00:49:03.612Z,"217 km WSW of Dimbulah, Australia",earthquake,,,,1,reviewed,us,us
+1991-08-06T23:15:54.790Z,3.71,95.451,59.8,4.3,mb,,,,1.1,us,usp0004v2e,2014-11-07T00:49:03.789Z,"89 km WSW of Meulaboh, Indonesia",earthquake,,27.1,,6,reviewed,us,us
+1991-08-06T23:27:40.800Z,29.817,131.585,33,4.2,mb,,,,1.4,us,usp0004v2g,2014-11-07T00:49:03.805Z,"110 km SE of Koseda, Japan",earthquake,,,,6,reviewed,us,us
+1991-08-07T01:41:34.380Z,-4.896,133.936,33,4.4,mb,,,,1.2,us,usp0004v2k,2014-11-07T00:49:03.814Z,"154 km ENE of Tual, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-08-07T05:16:28.790Z,33.703,141.402,56.4,4.4,mb,,,,1,us,usp0004v2t,2014-11-07T00:49:03.855Z,"188 km SSE of Katsuura, Japan",earthquake,,22.5,,5,reviewed,us,us
+1991-08-07T20:33:03.060Z,3.526,95.221,33,4.3,mb,,,,1.2,us,usp0004v3e,2014-11-07T00:49:03.952Z,"121 km SW of Meulaboh, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-08-08T16:49:21.900Z,50.609,154.686,197.3,4.3,mb,,,,1,us,usp0004v4b,2014-11-07T00:49:04.199Z,"102 km W of Severo-Kuril’sk, Russia",earthquake,,22.4,,15,reviewed,us,us
+1991-08-09T16:23:29.640Z,-4.512,143.824,112.8,4.2,mb,,,,1.2,us,usp0004v5m,2014-11-07T00:49:04.468Z,"56 km SSW of Angoram, Papua New Guinea",earthquake,,18.1,,4,reviewed,us,us
+1991-08-09T20:57:44.500Z,3.258,126.492,33,4.4,mb,,,,0.8,us,usp0004v5y,2014-11-07T00:49:04.509Z,"238 km NW of Tobelo, Indonesia",earthquake,,,,6,reviewed,us,us
+1991-08-10T04:27:36.000Z,12.085,120.305,10,4.4,mb,,,,1.5,us,usp0004v68,2014-11-07T00:49:04.582Z,"14 km NE of Coron, Philippines",earthquake,,,,3,reviewed,us,us
+1991-08-10T18:08:25.670Z,51.332,176.996,33,4.2,mb,,,,1.4,us,usp0004v6w,2020-09-14T19:08:54.116Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,5,reviewed,us,us
+1991-08-10T18:23:21.690Z,50.163,176.651,33,4.2,mb,,,,0.7,us,usp0004v70,2020-09-14T19:08:53.460Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,1,reviewed,us,us
+1991-08-10T21:41:09.870Z,35.485,140.121,33,4.1,mb,,,,0.6,us,usp0004v74,2014-11-07T00:49:04.650Z,"4 km SE of Ichihara, Japan",earthquake,,,,1,reviewed,us,us
+1991-08-11T03:56:08.430Z,45.269,149.846,96.3,4.3,mb,,,,1.6,us,usp0004v7d,2014-11-07T00:49:04.684Z,"154 km E of Kuril’sk, Russia",earthquake,,33.9,,13,reviewed,us,us
+1991-08-11T04:45:00.170Z,-9.544,117.713,33,4.1,mb,,,,1.5,us,usp0004v7g,2014-11-07T00:49:04.689Z,"120 km SSE of Sumbawa Besar, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-08-11T08:50:02.190Z,39.516,72.623,33,4.2,mb,,,,1.2,us,usp0004v7t,2014-11-07T00:49:04.712Z,"30 km E of Kyzyl-Eshme, Kyrgyzstan",earthquake,,,,7,reviewed,us,us
+1991-08-12T03:48:37.590Z,-9.694,125.378,33,4.2,mb,,,,1.1,us,usp0004v8j,2014-11-07T00:49:04.791Z,"44 km SSE of Suai, Timor Leste",earthquake,,,,1,reviewed,us,us
+1991-08-12T10:23:07.460Z,-6.068,147.107,58.7,4,mb,,,,1,us,usp0004v8r,2014-11-07T00:49:04.835Z,"73 km N of Lae, Papua New Guinea",earthquake,,15.3,,2,reviewed,us,us
+1991-08-12T11:52:01.930Z,-6.588,145.987,122.1,4,mb,,,,0.6,us,usp0004v8s,2014-11-07T00:49:04.837Z,"35 km SSE of Kainantu, Papua New Guinea",earthquake,,29.9,,1,reviewed,us,us
+1991-08-12T16:41:06.100Z,18.387,71.615,33,4.1,mb,,,,1.3,us,usp0004v92,2014-11-07T00:49:04.880Z,"136 km WSW of Al?b?g, India",earthquake,,,,1,reviewed,us,us
+1991-08-14T08:33:58.410Z,-9.739,151.73,33,4.1,mb,,,,1.1,us,usp0004vbb,2014-11-07T00:49:05.105Z,"D'Entrecasteaux Islands region",earthquake,,,,4,reviewed,us,us
+1991-08-14T18:13:52.830Z,-13.711,167.562,33,4.2,mb,,,,1.7,us,usp0004vbt,2014-11-07T00:49:05.246Z,"18 km N of Sola, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-08-14T22:31:16.840Z,-3.575,151.131,33,4.4,mb,,,,1.6,us,usp0004vc2,2014-11-07T00:49:05.401Z,"116 km SSE of Kavieng, Papua New Guinea",earthquake,,,,6,reviewed,us,us
+1991-08-15T00:34:20.270Z,23.786,122.609,33,4,mb,,,,1.6,us,usp0004vc6,2014-11-07T00:49:05.430Z,"85 km SSW of Yonakuni, Japan",earthquake,,,,3,reviewed,us,us
+1991-08-15T02:55:12.590Z,48.463,145.408,497.3,4.1,mb,,,,0.8,us,usp0004vcd,2014-11-07T00:49:05.454Z,"189 km ESE of Poronaysk, Russia",earthquake,,15.7,,13,reviewed,us,us
+1991-08-16T01:23:27.540Z,30.861,78.651,33,4.2,mb,,,,0.2,us,usp0004ve1,2014-11-07T00:49:06.073Z,"24 km NE of Uttark?shi, India",earthquake,,,,2,reviewed,us,us
+1991-08-16T12:02:08.670Z,-13.776,167.664,33,4.4,mb,,,,1.1,us,usp0004vep,2014-11-07T00:49:06.115Z,"16 km NE of Sola, Vanuatu",earthquake,,,,4,reviewed,us,us
+1991-08-16T17:45:41.360Z,-20.999,169.801,32.3,4.4,mb,,,,1.3,us,usp0004vf2,2014-11-07T00:49:06.149Z,"170 km SSE of Isangel, Vanuatu",earthquake,,,,6,reviewed,us,us
+1991-08-17T06:28:55.370Z,-34.198,139.082,33,4.1,mb,,,,1.5,us,usp0004vfv,2014-11-07T00:49:06.279Z,"21 km NE of Kapunda, Australia",earthquake,,,,1,reviewed,us,us
+1991-08-17T15:47:38.390Z,41.262,72.345,33,4.1,mb,,,,0.9,us,usp0004vgm,2014-11-07T00:49:06.419Z,"14 km SE of Tash-Kumyr, Kyrgyzstan",earthquake,,,,4,reviewed,us,us
+1991-08-17T18:19:08.700Z,23.381,121.719,33,4.4,mb,,,,0.6,us,usp0004vgr,2014-11-07T00:49:06.427Z,"67 km S of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-08-18T11:56:53.210Z,-16.773,128.609,10,3.8,mb,,,,0.8,us,usp0004vj3,2014-11-07T00:49:06.645Z,"110 km S of Kununurra, Australia",earthquake,,,,4,reviewed,us,us
+1991-08-18T12:20:15.300Z,24.704,122.652,33,3.6,mb,,,,1.4,us,usp0004vj5,2014-11-07T00:49:06.649Z,"43 km NW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-08-19T08:02:06.320Z,40.734,73.261,33,4.3,mb,,,,1.7,us,usp0004vkb,2014-11-07T00:49:06.798Z,"5 km SW of Uzgen, Kyrgyzstan",earthquake,,,,4,reviewed,us,us
+1991-08-19T14:34:32.470Z,-12.154,118.096,33,4.1,mb,,,,1.6,us,usp0004vkp,2014-11-07T00:49:06.830Z,"south of Sumbawa, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-08-20T05:06:25.860Z,30.63,79.767,33,4.2,mb,,,,1.5,us,usp0004vm7,2014-11-07T00:49:06.888Z,"21 km ENE of Joshīmath, India",earthquake,,,,5,reviewed,us,us
+1991-08-21T03:00:18.140Z,32.202,70.649,33,4.3,mb,,,,0.8,us,usp0004vnm,2014-11-07T00:49:07.023Z,"25 km E of Tank, Pakistan",earthquake,,,,5,reviewed,us,us
+1991-08-21T07:36:08.800Z,-7.733,128.086,139,4.4,mb,,,,1.4,us,usp0004vnz,2014-11-07T00:49:07.040Z,"148 km NE of Lospalos, Timor Leste",earthquake,,42.7,,3,reviewed,us,us
+1991-08-21T18:09:12.840Z,-6.4,154.537,63.8,4.4,mb,,,,1.1,us,usp0004vpe,2014-11-07T00:49:07.069Z,"105 km W of Panguna, Papua New Guinea",earthquake,,12.6,,2,reviewed,us,us
+1991-08-21T20:22:07.060Z,36.334,68.873,33,4.3,mb,,,,1.2,us,usp0004vpg,2014-11-07T00:49:07.078Z,"26 km NNE of Baghl?n, Afghanistan",earthquake,,,,10,reviewed,us,us
+1991-08-22T00:17:52.230Z,-13.388,167.307,42.4,4.4,ms,,,,1.2,us,usp0004vpp,2014-11-07T00:49:07.105Z,"60 km NNW of Sola, Vanuatu",earthquake,,25.6,,1,reviewed,us,us
+1991-08-23T16:12:15.850Z,-9.929,123.113,88.1,4,mb,,,,0.7,us,usp0004vrn,2014-11-07T00:49:07.337Z,"60 km WNW of Kupang, Indonesia",earthquake,,54.7,,2,reviewed,us,us
+1991-08-24T00:56:34.200Z,27.047,68.552,33,4.3,mb,,,,1.2,us,usp0004vsd,2014-11-07T00:49:07.415Z,"14 km NNE of Kandiari, Pakistan",earthquake,,,,5,reviewed,us,us
+1991-08-24T02:51:22.700Z,-12.783,118.926,33,4.3,mb,,,,0.9,us,usp0004vsh,2014-11-07T00:49:07.422Z,"south of Sumbawa, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-08-24T12:41:33.430Z,14.51,119.689,49.7,4.4,mb,,,,1,us,usp0004vt5,2014-11-07T00:49:07.518Z,"63 km WSW of Sabang, Philippines",earthquake,,16.9,,2,reviewed,us,us
+1991-08-24T21:14:55.400Z,-5.289,146.098,44.3,3.7,mb,,,,1.3,us,usp0004vtp,2014-11-07T00:49:07.555Z,"35 km ESE of Madang, Papua New Guinea",earthquake,,25.4,,1,reviewed,us,us
+1991-08-25T05:54:06.120Z,5.751,94.199,52.9,4.1,mb,,,,1.2,us,usp0004vud,2014-11-07T00:49:07.633Z,"124 km W of Sabang, Indonesia",earthquake,,28.6,,3,reviewed,us,us
+1991-08-25T16:14:33.050Z,5.939,94.224,47.7,4.3,mb,,,,1.1,us,usp0004vv3,2014-11-07T00:49:07.716Z,"121 km W of Sabang, Indonesia",earthquake,,17.7,,6,reviewed,us,us
+1991-08-25T18:02:28.210Z,-6.241,148.12,33,4.1,mb,,,,1.3,us,usp0004vv6,2014-11-07T00:49:07.725Z,"46 km NE of Finschhafen, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-08-25T18:43:35.310Z,33.509,71.959,10,4.3,mb,,,,0.6,us,usp0004vv7,2014-11-07T00:49:07.726Z,"10 km NNW of Jand, Pakistan",earthquake,,,,1,reviewed,us,us
+1991-08-26T00:43:58.030Z,37.378,71.181,33,3.9,mb,,,,0.2,us,usp0004vvg,2014-11-07T00:49:07.745Z,"35 km WSW of Khorugh, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-08-26T03:41:20.040Z,38.609,75.839,33,4,mb,,,,0.4,us,usp0004vvp,2014-11-07T00:49:07.758Z,"96 km S of Kashgar, China",earthquake,,,,4,reviewed,us,us
+1991-08-26T12:51:16.030Z,30.439,132.116,33,4,mb,,,,1.3,us,usp0004vwc,2014-11-07T00:49:07.840Z,"111 km ESE of Nishinoomote, Japan",earthquake,,,,1,reviewed,us,us
+1991-08-26T13:39:29.370Z,-6.926,147.76,64.3,4.2,mb,,,,0.6,us,usp0004vwh,2014-11-07T00:49:07.846Z,"41 km SSW of Finschhafen, Papua New Guinea",earthquake,,14.9,,4,reviewed,us,us
+1991-08-26T21:55:10.990Z,6.704,94.806,33,4.3,mb,,,,1.3,us,usp0004vwy,2014-11-07T00:49:07.974Z,"106 km NNW of Sabang, Indonesia",earthquake,,,,8,reviewed,us,us
+1991-08-26T23:57:22.210Z,6.052,94.356,33,4.4,mb,,,,1,us,usp0004vx3,2014-11-07T00:49:08.001Z,"107 km W of Sabang, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-08-28T12:18:05.080Z,14.789,120.382,68.9,4.2,mb,,,,0.2,us,usp0004vz2,2014-11-07T00:49:08.201Z,"8 km SW of San Benito, Philippines",earthquake,,11.3,,2,reviewed,us,us
+1991-08-28T15:17:24.250Z,21.735,143.144,339.6,3.9,mb,,,,1,us,usp0004vz6,2014-11-07T00:49:08.207Z,"Mariana Islands region",earthquake,,36.2,,2,reviewed,us,us
+1991-08-28T20:21:21.540Z,46.461,155.207,33,4.1,mb,,,,1,us,usp0004vzc,2014-11-07T00:49:08.218Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-08-28T21:27:19.140Z,-3.274,152.628,100.7,4,mb,,,,0.8,us,usp0004vzg,2014-11-07T00:49:08.228Z,"114 km NNE of Rabaul, Papua New Guinea",earthquake,,21.3,,2,reviewed,us,us
+1991-08-28T22:24:45.630Z,37.177,70.875,33,4.3,mb,,,,1.3,us,usp0004vzm,2014-11-07T00:49:08.266Z,"27 km ENE of Fayzabad, Afghanistan",earthquake,,,,4,reviewed,us,us
+1991-08-28T23:10:16.400Z,40.251,143.068,33,4,mb,,,,1.2,us,usp0004vzp,2014-11-07T00:49:08.269Z,"117 km NE of Miyako, Japan",earthquake,,,,1,reviewed,us,us
+1991-08-30T14:04:15.980Z,-20.137,119.777,10,4.3,mb,,,,1,us,usp0004w1w,2014-11-07T00:49:09.089Z,"114 km N of Marble Bar, Australia",earthquake,,,,2,reviewed,us,us
+1991-08-30T14:32:12.820Z,34.449,97.309,33,4.3,mb,,,,1,us,usp0004w1x,2014-11-07T00:49:09.091Z,"Southern Qinghai, China",earthquake,,,,1,reviewed,us,us
+1991-08-30T20:45:03.590Z,4.287,126.174,153.6,4.2,mb,,,,0.8,us,usp0004w29,2014-11-07T00:49:09.122Z,"146 km SSE of Sarangani, Philippines",earthquake,,16.2,,3,reviewed,us,us
+1991-08-31T03:54:04.120Z,37.501,69.35,33,4.1,mb,,,,0.6,us,usp0004w2h,2014-11-07T00:49:09.136Z,"4 km WNW of Farkhor, Tajikistan",earthquake,,,,5,reviewed,us,us
+1991-08-31T20:46:25.230Z,46.333,152.13,150.5,4.2,mb,,,,0.9,us,usp0004w3b,2014-11-07T00:49:09.196Z,"Kuril Islands",earthquake,,21.8,,4,reviewed,us,us
+1991-08-31T21:27:59.450Z,-6.59,154.977,95.5,4.3,mb,,,,0.5,us,usp0004w3e,2014-11-07T00:49:09.203Z,"63 km WSW of Panguna, Papua New Guinea",earthquake,,10.9,,5,reviewed,us,us
+1991-08-31T22:25:50.420Z,-22.267,170.226,33,4.2,mb,,,,1.1,us,usp0004w3g,2014-11-07T00:49:09.206Z,"255 km ESE of Tadine, New Caledonia",earthquake,,,,5,reviewed,us,us
+1991-08-31T23:03:47.210Z,5.267,95.465,109.5,4.3,mb,,,,0.4,us,usp0004w3m,2014-11-07T00:49:09.217Z,"33 km SSE of Banda Aceh, Indonesia",earthquake,,26,,4,reviewed,us,us
+1991-09-01T20:17:44.540Z,38.695,119.843,10,3.6,mb,,,,1.4,us,usp0004w4w,2014-11-07T00:49:11.735Z,"123 km NNW of Longgang, China",earthquake,,,,1,reviewed,us,us
+1991-09-02T04:38:38.320Z,42.258,143.118,71.6,4.4,mb,,,,1.2,us,usp0004w56,2014-11-07T00:49:11.910Z,"62 km E of Shizunai-furukawach?, Japan",earthquake,,6.2,,17,reviewed,us,us
+1991-09-02T14:24:54.100Z,6.096,125.54,33,4.4,mb,,,,1.2,us,usp0004w5n,2014-11-07T00:49:12.385Z,"17 km ENE of Suyan, Philippines",earthquake,,,,3,reviewed,us,us
+1991-09-02T16:50:39.570Z,-21.882,169.572,71.8,4,mb,,,,1.2,us,usp0004w5v,2014-11-07T00:49:12.458Z,"178 km ESE of Tadine, New Caledonia",earthquake,,28.9,,4,reviewed,us,us
+1991-09-02T16:55:36.760Z,-21.546,169.803,33,4.2,mb,,,,1.4,us,usp0004w5w,2014-11-07T00:49:12.465Z,"199 km E of Tadine, New Caledonia",earthquake,,,,5,reviewed,us,us
+1991-09-03T01:59:27.320Z,-9.291,157.918,33,4.2,mb,,,,0.8,us,usp0004w6c,2014-11-07T00:49:12.574Z,"176 km SE of Gizo, Solomon Islands",earthquake,,,,5,reviewed,us,us
+1991-09-03T09:08:56.780Z,33.58,138.764,13.2,4.2,mb,,,,1,us,usp0004w6s,2014-11-07T00:49:12.932Z,"122 km S of Shimoda, Japan",earthquake,,5.5,,2,reviewed,us,us
+1991-09-03T10:19:32.470Z,33.611,138.901,11,4,mb,,,,0.6,us,usp0004w6t,2014-11-07T00:49:12.935Z,"118 km S of Shimoda, Japan",earthquake,,4.7,,1,reviewed,us,us
+1991-09-03T13:19:43.740Z,13.663,125.107,46.9,4.3,mb,,,,1,us,usp0004w6y,2014-11-07T00:49:13.041Z,"78 km E of Gigmoto, Philippines",earthquake,,11.2,,4,reviewed,us,us
+1991-09-03T14:59:03.230Z,33.243,138.761,10,3.7,mb,,,,1.2,us,usp0004w71,2014-11-07T00:49:13.060Z,"159 km SSE of ?yama, Japan",earthquake,,,,1,reviewed,us,us
+1991-09-03T19:29:54.420Z,33.768,139.022,10,4.4,mb,,,,1.3,us,usp0004w79,2014-11-07T00:49:13.141Z,"101 km S of Shimoda, Japan",earthquake,,,,6,reviewed,us,us
+1991-09-04T12:59:46.250Z,23.638,121.367,10,4.4,mb,,,,1.2,us,usp0004w88,2014-11-07T00:49:13.327Z,"44 km SSW of Hualien City, Taiwan",earthquake,,,,8,reviewed,us,us
+1991-09-05T23:04:06.540Z,36.382,70.087,33,3.9,mb,,,,0.8,us,usp0004w9v,2014-11-07T00:49:13.771Z,"29 km SE of Farkh?r, Afghanistan",earthquake,,,,1,reviewed,us,us
+1991-09-06T11:21:05.120Z,-2.865,129.698,10,4.4,mb,,,,1.5,us,usp0004waf,2014-11-07T00:49:13.844Z,"101 km ENE of Amahai, Indonesia",earthquake,,,,6,reviewed,us,us
+1991-09-06T12:51:05.090Z,-3.011,129.196,76.1,4.3,mb,,,,1.3,us,usp0004wan,2014-11-07T00:49:13.879Z,"47 km NE of Amahai, Indonesia",earthquake,,23.9,,6,reviewed,us,us
+1991-09-07T07:06:17.560Z,-3.316,138.706,33,4.4,mb,,,,0.7,us,usp0004wby,2014-11-07T00:49:14.052Z,"228 km WSW of Abepura, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-09-07T14:19:19.110Z,36.176,140.173,112.5,4.2,mb,,,,1.3,us,usp0004wcc,2014-11-07T00:49:14.157Z,"near the east coast of Honshu, Japan",earthquake,,6,,5,reviewed,us,us
+1991-09-07T18:56:47.740Z,-6.844,129.999,33,4.1,mb,,,,0.9,us,usp0004wcg,2014-11-07T00:49:14.202Z,"Banda Sea",earthquake,,,,3,reviewed,us,us
+1991-09-08T21:57:01.980Z,53.514,158.127,130,4.2,mb,,,,0.8,us,usp0004wdx,2014-11-07T00:49:14.417Z,"near the east coast of the Kamchatka Peninsula, Russia",earthquake,,,,18,reviewed,us,us
+1991-09-08T22:09:23.670Z,16.579,147.616,84.3,4.3,mb,,,,1.1,us,usp0004wdy,2014-11-07T00:49:14.420Z,"250 km NE of Saipan, Northern Mariana Islands",earthquake,,24.3,,3,reviewed,us,us
+1991-09-09T06:18:43.840Z,-2.198,141.321,33,4.1,mb,,,,0.9,us,usp0004wed,2014-11-07T00:49:14.465Z,"53 km N of Vanimo, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-09-09T15:01:47.160Z,-5.623,149.493,150.6,4.2,mb,,,,0.8,us,usp0004wes,2014-11-07T00:49:14.496Z,"64 km N of Kandrian, Papua New Guinea",earthquake,,19.5,,5,reviewed,us,us
+1991-09-09T18:23:09.930Z,38.967,142.545,62.8,3.8,mb,,,,0.5,us,usp0004wex,2014-11-07T00:49:14.533Z,"67 km ESE of Kamaishi, Japan",earthquake,,12.6,,1,reviewed,us,us
+1991-09-09T20:57:50.420Z,22.552,120.92,10,4.3,mb,,,,1.2,us,usp0004wf1,2014-11-07T00:49:14.539Z,"49 km E of Donggang, Taiwan",earthquake,,,,9,reviewed,us,us
+1991-09-09T23:03:27.310Z,5.742,126.168,33,4.4,mb,,,,1.1,us,usp0004wf6,2014-11-07T00:49:14.556Z,"60 km ESE of Mangili, Philippines",earthquake,,,,2,reviewed,us,us
+1991-09-10T22:58:02.890Z,21.736,143.374,289.4,4.2,mb,,,,1.2,us,usp0004wgk,2014-11-07T00:49:14.694Z,"Mariana Islands region",earthquake,,31,,5,reviewed,us,us
+1991-09-11T07:14:20.020Z,36.719,141.215,58.1,4.4,mb,,,,0.8,us,usp0004wgz,2014-11-07T00:49:14.747Z,"42 km E of Kitaibaraki, Japan",earthquake,,22.8,,2,reviewed,us,us
+1991-09-11T12:16:17.000Z,14.235,145.458,105.8,4.2,mb,,,,1.3,us,usp0004whb,2014-11-07T00:49:14.802Z,"82 km SSW of San Jose Village, Northern Mariana Islands",earthquake,,12.5,,3,reviewed,us,us
+1991-09-11T20:37:33.910Z,-16.154,177.976,33,4.2,mb,,,,1,us,usp0004whq,2014-11-07T00:49:14.852Z,"151 km WNW of Labasa, Fiji",earthquake,,,,1,reviewed,us,us
+1991-09-11T20:52:37.120Z,-16.093,177.423,33,4.3,ml,,,,1.4,us,usp0004whr,2014-11-07T00:49:14.855Z,"161 km N of Ba, Fiji",earthquake,,,,,reviewed,us,sva
+1991-09-12T01:16:13.430Z,-6.32,128.227,367.1,4.3,mb,,,,1.1,us,usp0004whw,2014-11-07T00:49:14.880Z,"278 km NNE of Lospalos, Timor Leste",earthquake,,17.8,,2,reviewed,us,us
+1991-09-12T02:25:23.300Z,-16.278,178.452,10,4,ml,,,,1.3,us,usp0004whx,2014-11-07T00:49:14.882Z,"98 km W of Labasa, Fiji",earthquake,,,,,reviewed,us,sva
+1991-09-12T13:16:48.760Z,-16.09,178.313,33,4.2,ml,,,,0.5,us,usp0004wjd,2014-11-07T00:49:14.920Z,"118 km WNW of Labasa, Fiji",earthquake,,,,,reviewed,us,sva
+1991-09-13T04:27:38.420Z,-7.327,124.033,54.4,4.1,mb,,,,1.2,us,usp0004wk0,2014-11-07T00:49:14.976Z,"192 km NW of Maubara, Timor Leste",earthquake,,28,,4,reviewed,us,us
+1991-09-13T14:43:29.060Z,15.158,147.576,33,4.3,mb,,,,0.6,us,usp0004wke,2014-11-07T00:49:15.007Z,"195 km E of Saipan, Northern Mariana Islands",earthquake,,,,3,reviewed,us,us
+1991-09-15T03:37:08.880Z,2.076,123.345,58.3,4.1,mb,,,,0.8,us,usp0004wnj,2014-11-07T00:49:15.233Z,"173 km N of Gorontalo, Indonesia",earthquake,,15.9,,1,reviewed,us,us
+1991-09-16T11:38:16.480Z,-20.323,168.683,33,4.4,mb,,,,1.6,us,usp0004wpy,2014-11-07T00:49:15.446Z,"106 km SW of Isangel, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-09-16T22:01:57.330Z,19.652,92.994,33,4,mb,,,,1.3,us,usp0004wqb,2014-11-07T00:49:15.495Z,"55 km S of Sittwe, Myanmar",earthquake,,,,2,reviewed,us,us
+1991-09-17T03:06:23.150Z,31.749,131.672,57.8,4.3,mb,,,,1,us,usp0004wqk,2014-11-07T00:49:15.544Z,"30 km SE of Miyazaki, Japan",earthquake,,7.8,,4,reviewed,us,us
+1991-09-17T22:08:01.040Z,-3.086,139.263,33,4.4,mb,,,,0.8,us,usp0004wrd,2014-11-07T00:49:15.697Z,"161 km WSW of Abepura, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-09-18T22:36:33.930Z,-4.921,145.55,33,4.2,mb,,,,1.6,us,usp0004wsm,2014-11-07T00:49:15.815Z,"42 km NW of Madang, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-09-19T20:57:41.610Z,-20.981,169.595,140.1,4.4,mb,,,,1.6,us,usp0004wtj,2014-11-07T00:49:15.930Z,"162 km SSE of Isangel, Vanuatu",earthquake,,25.3,,5,reviewed,us,us
+1991-09-20T09:52:09.690Z,39.31,114.097,10,3.9,ml,,,,1.5,us,usp0004wu1,2014-11-07T00:49:15.970Z,"111 km SE of Datong, China",earthquake,,,,,reviewed,us,bji
+1991-09-20T10:28:05.590Z,28.718,131.393,33,4.3,mb,,,,1.2,us,usp0004wu4,2014-11-07T00:49:15.976Z,"187 km SSE of Koshima, Japan",earthquake,,,,3,reviewed,us,us
+1991-09-20T17:10:08.900Z,0.656,123.777,286.2,4.4,mb,,,,0.7,us,usp0004wuq,2014-11-07T00:49:16.040Z,"80 km E of Gorontalo, Indonesia",earthquake,,11.6,,5,reviewed,us,us
+1991-09-21T06:52:58.180Z,-12.114,117.61,33,4.2,mb,,,,1.4,us,usp0004wvb,2014-11-07T00:49:16.090Z,"south of Sumbawa, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-09-21T13:15:22.890Z,0.977,123.655,33,4.2,mb,,,,0.6,us,usp0004wvu,2014-11-07T00:49:16.127Z,"81 km NE of Gorontalo, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-09-21T15:37:06.480Z,23.849,114.492,33,4.2,mb,,,,1,us,usp0004ww3,2014-11-07T00:49:16.375Z,"23 km WNW of Heyuan, China",earthquake,,,,2,reviewed,us,us
+1991-09-22T03:30:31.400Z,-16.092,177.434,33,4.2,ml,,,,1,us,usp0004www,2014-11-07T00:49:16.814Z,"161 km N of Ba, Fiji",earthquake,,,,,reviewed,us,sva
+1991-09-22T04:07:16.780Z,-16.194,177.526,33,4.3,ml,,,,0.4,us,usp0004wwx,2014-11-07T00:49:16.816Z,"149 km N of Ba, Fiji",earthquake,,,,,reviewed,us,sva
+1991-09-22T20:35:59.790Z,5.81,126.863,54.5,3.9,mb,,,,1.3,us,usp0004wxu,2014-11-07T00:49:16.902Z,"Mindanao, Philippines",earthquake,,34.5,,2,reviewed,us,us
+1991-09-24T04:36:53.380Z,-27.973,148.39,10,3.9,ml,,,,0.9,us,usp0004wzb,2014-11-07T00:49:17.040Z,"21 km W of St George, Australia",earthquake,,,,,reviewed,us,qlp
+1991-09-24T11:30:39.560Z,-17.994,167.421,33,4.1,mb,,,,1,us,usp0004wzu,2014-11-07T00:49:17.092Z,"98 km WSW of Port-Vila, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-09-24T17:01:51.780Z,-10.739,165.054,33,4.4,mb,,,,1.4,us,usp0004x02,2014-11-07T00:49:17.107Z,"81 km W of Lata, Solomon Islands",earthquake,,,,5,reviewed,us,us
+1991-09-24T22:19:00.510Z,37.971,72.104,33,4.2,mb,,,,1,us,usp0004x0a,2014-11-07T00:49:17.137Z,"72 km NE of Khorugh, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-09-25T02:16:53.160Z,-2.588,129.623,33,4.2,mb,,,,1.2,us,usp0004x0h,2014-11-07T00:49:17.303Z,"114 km NE of Amahai, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-09-26T07:40:36.190Z,-10.263,160.305,90.1,4.1,mb,,,,1,us,usp0004x2g,2014-11-07T00:49:17.502Z,"89 km SE of Malango, Solomon Islands",earthquake,,30.1,,5,reviewed,us,us
+1991-09-26T12:43:21.630Z,36.271,140.247,88.3,4.4,mb,,,,1.1,us,usp0004x2t,2014-11-07T00:49:17.530Z,"9 km N of Ishioka, Japan",earthquake,,5.6,,4,reviewed,us,us
+1991-09-26T23:55:53.610Z,23.812,102.475,33,4,mb,,,,1.5,us,usp0004x3h,2014-11-07T00:49:17.600Z,"60 km S of Yuxi, China",earthquake,,,,2,reviewed,us,us
+1991-09-27T06:29:50.210Z,36.589,71.285,221.4,3.9,mb,,,,0.7,us,usp0004x3q,2014-11-07T00:49:17.621Z,"24 km WSW of Ashk?sham, Afghanistan",earthquake,,16.3,,5,reviewed,us,us
+1991-09-27T08:38:18.510Z,22.153,142.108,286.9,4.4,mb,,,,0.8,us,usp0004x3u,2014-11-07T00:49:17.628Z,"Volcano Islands, Japan region",earthquake,,26.5,,11,reviewed,us,us
+1991-09-27T11:56:40.800Z,29.911,90.423,33,3.7,mb,,,,0.5,us,usp0004x3y,2014-11-07T00:49:17.638Z,"29 km W of Dêqên, China",earthquake,,,,1,reviewed,us,us
+1991-09-27T23:31:21.400Z,32.444,93.354,33,4.3,mb,,,,0.3,us,usp0004x4s,2014-11-07T00:49:17.830Z,"162 km NE of Nagqu, China",earthquake,,,,1,reviewed,us,us
+1991-09-28T03:27:10.080Z,39.98,106.338,33,3.8,ml,,,,1.5,us,usp0004x53,2014-11-07T00:49:17.908Z,"52 km NW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1991-09-28T15:05:40.250Z,-27.561,147.717,10,4,ml,,,,1.1,us,usp0004x5t,2014-11-07T00:49:17.966Z,"97 km WNW of St George, Australia",earthquake,,,,,reviewed,us,cnb
+1991-09-28T21:52:09.530Z,-3.016,142.547,33,4.3,mb,,,,1.6,us,usp0004x62,2014-11-07T00:49:18.039Z,"25 km ENE of Aitape, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-09-29T07:50:50.600Z,47.681,152.681,118.6,4.1,mb,,,,1.2,us,usp0004x6p,2014-11-07T00:49:18.096Z,"Kuril Islands",earthquake,,19.9,,6,reviewed,us,us
+1991-09-29T10:55:56.970Z,-12.805,119.833,33,3.7,mb,,,,1.5,us,usp0004x6u,2014-11-07T00:49:18.102Z,"south of Sumba, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-09-29T11:08:05.880Z,-5.256,147.608,223.4,4.4,mb,,,,1.5,us,usp0004x6v,2014-11-07T00:49:18.104Z,"146 km N of Finschhafen, Papua New Guinea",earthquake,,20.2,,2,reviewed,us,us
+1991-09-29T20:29:18.990Z,-6.883,147.437,94.8,4.2,mb,,,,1,us,usp0004x78,2014-11-07T00:49:18.127Z,"51 km ESE of Lae, Papua New Guinea",earthquake,,7.3,,3,reviewed,us,us
+1991-09-29T21:21:55.630Z,36.576,141.701,37.3,4.4,mb,,,,1.2,us,usp0004x7a,2014-11-07T00:49:18.133Z,"88 km ESE of Kitaibaraki, Japan",earthquake,,8.7,,4,reviewed,us,us
+1991-09-30T02:33:16.140Z,-22.181,170.169,53,4.3,mb,,,,1.3,us,usp0004x7m,2014-11-07T00:49:18.248Z,"246 km ESE of Tadine, New Caledonia",earthquake,,35.8,,2,reviewed,us,us
+1991-09-30T14:16:31.870Z,40.803,73.755,33,4.3,mb,,,,1.3,us,usp0004x84,2014-11-07T00:49:18.308Z,"38 km E of Uzgen, Kyrgyzstan",earthquake,,,,6,reviewed,us,us
+1991-09-30T17:31:11.230Z,23.73,121.686,22,4.4,mb,,,,1,us,usp0004x8c,2014-11-07T00:49:18.359Z,"28 km SSE of Hualien City, Taiwan",earthquake,,5.3,,10,reviewed,us,us
+1991-10-01T05:12:07.470Z,-6.207,151.206,54.8,4.4,mb,,,,1.2,us,usp0004x90,2014-11-07T00:49:19.916Z,"New Britain region, Papua New Guinea",earthquake,,26.2,,5,reviewed,us,us
+1991-10-01T07:38:47.230Z,-9.764,111.767,33,4.4,mb,,,,1.5,us,usp0004x93,2014-11-07T00:49:19.968Z,"182 km S of Boyolangu, Indonesia",earthquake,,,,7,reviewed,us,us
+1991-10-01T13:23:44.360Z,23.882,121.84,30.7,4.3,mb,,,,1.4,us,usp0004x9a,2014-11-07T00:49:20.072Z,"26 km ESE of Hualien City, Taiwan",earthquake,,7.7,,5,reviewed,us,us
+1991-10-01T23:05:56.730Z,-5.664,146.025,57.3,4.1,mb,,,,0.3,us,usp0004x9k,2014-11-07T00:49:20.358Z,"55 km SSE of Madang, Papua New Guinea",earthquake,,6.4,,2,reviewed,us,us
+1991-10-02T07:30:37.270Z,-4.519,142.688,77.4,4.4,mb,,,,0.8,us,usp0004x9v,2014-11-07T00:49:20.492Z,"36 km SSW of Ambunti, Papua New Guinea",earthquake,,15.7,,6,reviewed,us,us
+1991-10-02T14:41:22.720Z,36.872,71.981,292.8,3.8,mb,,,,0.6,us,usp0004xa7,2014-11-07T00:49:20.829Z,"31 km WSW of Khand?d, Afghanistan",earthquake,,20.7,,5,reviewed,us,us
+1991-10-03T06:32:23.870Z,-20.077,177.971,110.3,4.4,mb,,,,1,us,usp0004xbg,2014-11-07T00:49:21.221Z,"219 km SSW of Suva, Fiji",earthquake,,40.2,,1,reviewed,us,us
+1991-10-03T13:09:06.970Z,-3.682,149.781,42,4.4,mb,,,,1.2,us,usp0004xbw,2014-11-07T00:49:21.323Z,"166 km SW of Kavieng, Papua New Guinea",earthquake,,13.8,,7,reviewed,us,us
+1991-10-03T23:19:36.080Z,-7.115,129.024,136.9,4.4,mb,,,,1.2,us,usp0004xc9,2014-11-07T00:49:21.520Z,"272 km NE of Lospalos, Timor Leste",earthquake,,35.1,,3,reviewed,us,us
+1991-10-04T08:31:15.340Z,34.279,139.343,31.9,4.3,mb,,,,0.7,us,usp0004xcm,2014-11-07T00:49:21.571Z,"57 km SE of Shimoda, Japan",earthquake,,7.1,,1,reviewed,us,us
+1991-10-04T13:24:02.310Z,-4.336,144.392,33,4.2,mb,,,,1,us,usp0004xcw,2014-11-07T00:49:21.618Z,"47 km SE of Angoram, Papua New Guinea",earthquake,,,,4,reviewed,us,us
+1991-10-04T21:44:39.190Z,39.278,117.996,10,3.7,ml,,,,0.9,us,usp0004xd7,2014-11-07T00:49:21.666Z,"2 km ENE of Gaozhuang, China",earthquake,,,,,reviewed,us,bji
+1991-10-05T12:09:54.670Z,10.144,126.266,33,4.4,mb,,,,0.7,us,usp0004xe5,2014-11-07T00:49:21.923Z,"28 km ENE of Santa Monica, Philippines",earthquake,,,,5,reviewed,us,us
+1991-10-05T17:09:20.610Z,37.531,72.322,177.3,4.4,mb,,,,0.5,us,usp0004xeh,2014-11-07T00:49:22.016Z,"64 km N of Khand?d, Afghanistan",earthquake,,28.1,,5,reviewed,us,us
+1991-10-06T03:34:46.430Z,-8.992,113.301,148.9,4.3,mb,,,,1.3,us,usp0004xf0,2014-11-07T00:49:22.165Z,"78 km S of Kencong, Indonesia",earthquake,,13.9,,5,reviewed,us,us
+1991-10-06T09:48:49.950Z,37.145,101.357,10,4.2,mb,,,,0.7,us,usp0004xfg,2014-11-07T00:49:22.283Z,"67 km NNW of Xining, China",earthquake,,,,8,reviewed,us,us
+1991-10-06T12:18:12.020Z,37.677,101.437,10,4.1,mb,,,,1.3,us,usp0004xfq,2014-11-07T00:49:22.360Z,"108 km WSW of Wuwei, China",earthquake,,,,2,reviewed,us,us
+1991-10-06T18:03:30.290Z,17.68,119.138,33,4.3,mb,,,,1,us,usp0004xg4,2014-11-07T00:49:22.486Z,"129 km W of Puro Pinget, Philippines",earthquake,,,,8,reviewed,us,us
+1991-10-06T19:19:29.110Z,-5.995,151.393,80.7,4.2,mb,,,,0.6,us,usp0004xg7,2014-11-07T00:49:22.497Z,"147 km ESE of Kimbe, Papua New Guinea",earthquake,,20.8,,2,reviewed,us,us
+1991-10-07T21:02:34.750Z,5.18,125.811,77.4,4.4,mb,,,,1.2,us,usp0004xhj,2014-11-07T00:49:22.699Z,"45 km ESE of Sarangani, Philippines",earthquake,,22.8,,8,reviewed,us,us
+1991-10-08T14:48:19.680Z,23.879,121.811,10,3.7,mb,,,,1,us,usp0004xj8,2014-11-07T00:49:22.876Z,"23 km ESE of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-10-08T22:41:37.480Z,-5.353,102.585,33,3.9,mb,,,,0.7,us,usp0004xjp,2014-11-07T00:49:22.945Z,"164 km SSW of Pagar Alam, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-10-10T13:19:27.590Z,33.609,138.542,33,4.2,mb,,,,0.4,us,usp0004xmr,2014-11-07T00:49:23.197Z,"114 km SSE of ?yama, Japan",earthquake,,,,1,reviewed,us,us
+1991-10-11T02:26:29.000Z,21.926,105.213,10,4.1,mb,,,,1.4,us,usp0004xnq,2014-11-07T00:49:23.288Z,"11 km N of Tuyên Quang, Vietnam",earthquake,,,,2,reviewed,us,us
+1991-10-11T02:26:51.090Z,-6.014,147.909,53.6,4,mb,,,,1.5,us,usp0004xnr,2014-11-07T00:49:23.290Z,"60 km N of Finschhafen, Papua New Guinea",earthquake,,24,,4,reviewed,us,us
+1991-10-11T05:42:33.960Z,24.841,122.084,10,4.2,mb,,,,0.3,us,usp0004xp1,2014-11-07T00:49:23.340Z,"34 km ENE of Yilan, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-10-12T09:52:36.390Z,-2.719,152.883,42.5,4,mb,,,,1.1,us,usp0004xqq,2014-11-07T00:49:23.551Z,"182 km NNE of Rabaul, Papua New Guinea",earthquake,,25.6,,4,reviewed,us,us
+1991-10-12T12:23:47.230Z,37.791,101.176,36.2,4.3,mb,,,,1.1,us,usp0004xqu,2014-11-07T00:49:23.558Z,"119 km SW of Jinchang, China",earthquake,,14.5,,3,reviewed,us,us
+1991-10-12T13:07:28.820Z,-5.261,151.956,66.6,4,mb,,,,1.1,us,usp0004xqv,2014-11-07T00:49:23.560Z,"107 km SSW of Kokopo, Papua New Guinea",earthquake,,11.7,,8,reviewed,us,us
+1991-10-12T13:52:12.520Z,21.681,119.7,32.6,4.2,mb,,,,0.6,us,usp0004xqw,2014-11-07T00:49:23.562Z,"113 km WSW of Hengchun, Taiwan",earthquake,,6.5,,3,reviewed,us,us
+1991-10-12T15:24:51.320Z,39.794,113.876,10,3.5,ml,,,,0.3,us,usp0004xr2,2014-11-07T00:49:23.571Z,"60 km SE of Datong, China",earthquake,,,,,reviewed,us,bji
+1991-10-13T19:03:38.110Z,26.244,140.252,188.7,4,mb,,,,1.6,us,usp0004xsp,2014-11-07T00:49:23.778Z,"Bonin Islands, Japan region",earthquake,,32.8,,5,reviewed,us,us
+1991-10-14T08:18:29.790Z,23.977,122.634,45.3,4.3,mb,,,,1.1,us,usp0004xt8,2014-11-07T00:49:23.850Z,"65 km SW of Yonakuni, Japan",earthquake,,16.5,,6,reviewed,us,us
+1991-10-14T14:02:34.730Z,-4.655,144.353,160.3,4,mb,,,,1.4,us,usp0004xth,2014-11-07T00:49:23.871Z,"72 km SSE of Angoram, Papua New Guinea",earthquake,,17.8,,1,reviewed,us,us
+1991-10-14T18:30:39.320Z,-9.113,158.675,33,4.4,mb,,,,1.2,us,usp0004xtx,2014-11-07T00:49:23.994Z,"131 km WNW of Malango, Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-10-14T19:10:06.120Z,-9.133,158.671,33,3.9,mb,,,,0.6,us,usp0004xtz,2014-11-07T00:49:23.996Z,"130 km WNW of Malango, Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-10-14T19:20:44.350Z,-4.611,102.854,83.9,4.3,mb,,,,0.5,us,usp0004xu0,2014-11-07T00:49:23.998Z,"78 km SW of Pagar Alam, Indonesia",earthquake,,10.9,,2,reviewed,us,us
+1991-10-15T04:26:29.810Z,-8.812,158.011,33,4.3,mb,,,,1.7,us,usp0004xur,2014-11-07T00:49:24.094Z,"150 km ESE of Gizo, Solomon Islands",earthquake,,,,3,reviewed,us,us
+1991-10-15T10:34:36.390Z,-9.121,158.48,33,4.3,mb,,,,0.7,us,usp0004xv5,2014-11-07T00:49:24.125Z,"150 km WNW of Malango, Solomon Islands",earthquake,,,,2,reviewed,us,us
+1991-10-15T18:47:57.520Z,-9.271,158.888,33,4.1,mb,,,,0.5,us,usp0004xvg,2014-11-07T00:49:24.191Z,"102 km WNW of Malango, Solomon Islands",earthquake,,,,3,reviewed,us,us
+1991-10-15T20:20:09.270Z,43.91,87.077,29.9,4.3,mb,,,,0.9,us,usp0004xvn,2014-11-07T00:49:24.200Z,"21 km WSW of Changji, China",earthquake,,,,2,reviewed,us,us
+1991-10-15T23:15:28.890Z,40.375,106.11,10,3.7,ml,,,,0.7,us,usp0004xvr,2014-11-07T00:49:24.356Z,"97 km NW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1991-10-16T06:59:59.610Z,-7.283,129.829,130.3,4.4,mb,,,,1.7,us,usp0004xw1,2014-11-07T00:49:24.504Z,"Kepulauan Babar, Indonesia",earthquake,,32.6,,1,reviewed,us,us
+1991-10-16T11:49:55.860Z,-4.388,134.606,33,4.3,mb,,,,1.6,us,usp0004xwe,2014-11-07T00:49:24.553Z,"150 km SW of Nabire, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-10-16T18:19:41.650Z,39.676,118.484,10,3.7,ml,,,,1.7,us,usp0004xx0,2014-11-07T00:49:24.593Z,"4 km SE of Linxi, China",earthquake,,,,,reviewed,us,bji
+1991-10-17T09:16:28.620Z,17.911,119.89,33,4.3,mb,,,,1.1,us,usp0004xxp,2014-11-07T00:49:24.697Z,"55 km WNW of Puro Pinget, Philippines",earthquake,,,,1,reviewed,us,us
+1991-10-17T11:02:57.600Z,-6.21,135.326,33,4.1,mb,,,,1.1,us,usp0004xxr,2014-11-07T00:49:24.700Z,"292 km ESE of Tual, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-10-18T10:57:13.070Z,34.476,139.494,33,4.4,mb,,,,0.9,us,usp0004xzc,2014-11-07T00:49:25.129Z,"55 km ESE of Shimoda, Japan",earthquake,,,,2,reviewed,us,us
+1991-10-19T05:33:34.860Z,44.412,149.714,33,4.2,mb,,,,1.3,us,usp0004y0r,2014-11-07T00:49:25.408Z,"171 km ESE of Kuril’sk, Russia",earthquake,,,,5,reviewed,us,us
+1991-10-19T07:02:11.930Z,16.871,94.641,33,4.4,mb,,,,0.9,us,usp0004y0z,2014-11-07T00:49:25.448Z,"near the south coast of Myanmar",earthquake,,,,3,reviewed,us,us
+1991-10-20T03:15:13.280Z,10.909,141.23,33,4.2,mb,,,,1.5,us,usp0004y26,2014-11-07T00:49:25.813Z,"148 km NNE of Fais, Micronesia",earthquake,,,,1,reviewed,us,us
+1991-10-20T03:34:30.860Z,30.945,78.922,33,4.3,mb,,,,0.7,us,usp0004y27,2014-11-07T00:49:25.815Z,"51 km ENE of Uttark?shi, India",earthquake,,,,2,reviewed,us,us
+1991-10-20T07:56:31.740Z,30.847,78.777,33,4.2,mb,,,,0.6,us,usp0004y2p,2014-11-07T00:49:25.857Z,"34 km ENE of Uttark?shi, India",earthquake,,,,2,reviewed,us,us
+1991-10-20T11:17:30.020Z,20.633,121.964,23.9,4.3,mb,,,,1.2,us,usp0004y2x,2014-11-07T00:49:25.879Z,"20 km N of Basco, Philippines",earthquake,,,,10,reviewed,us,us
+1991-10-20T19:10:36.750Z,-6.693,146.679,55.9,3.6,mb,,,,1.4,us,usp0004y3a,2014-11-07T00:49:25.906Z,"35 km W of Lae, Papua New Guinea",earthquake,,9.6,,2,reviewed,us,us
+1991-10-21T14:02:47.380Z,30.777,78.8,33,4,mb,,,,0.6,us,usp0004y4f,2014-11-07T00:49:25.989Z,"34 km E of Uttark?shi, India",earthquake,,,,1,reviewed,us,us
+1991-10-21T16:03:26.350Z,23.292,125.626,45.3,4.4,mb,,,,1.2,us,usp0004y4n,2014-11-07T00:49:26.069Z,"170 km S of Hirara, Japan",earthquake,,,,14,reviewed,us,us
+1991-10-21T17:28:28.720Z,19.169,121.214,33,4,mb,,,,1.1,us,usp0004y4t,2014-11-07T00:49:26.322Z,"61 km N of Namuac, Philippines",earthquake,,,,2,reviewed,us,us
+1991-10-23T15:50:25.420Z,-4.259,128.378,33,4.3,mb,,,,1.2,us,usp0004y7x,2014-11-07T00:49:26.962Z,"65 km SSE of Ambon, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-10-23T18:11:30.040Z,27.817,103.395,33,3.7,ml,,,,0.6,us,usp0004y81,2014-11-07T00:49:26.968Z,"Sichuan-Yunnan-Guizhou region, China",earthquake,,,,,reviewed,us,bji
+1991-10-23T20:16:28.880Z,20.985,122.682,33,4.4,mb,,,,1.4,us,usp0004y85,2014-11-07T00:49:26.981Z,"94 km NE of Basco, Philippines",earthquake,,,,3,reviewed,us,us
+1991-10-23T20:37:09.110Z,20.836,122.158,29.1,4.4,ms,,,,1.2,us,usp0004y86,2014-11-07T00:49:26.983Z,"47 km NNE of Basco, Philippines",earthquake,,,,2,reviewed,us,us
+1991-10-24T12:06:12.960Z,23.022,121.417,10,4.2,mb,,,,0.4,us,usp0004y9x,2014-11-07T00:49:27.127Z,"98 km E of Yujing, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-10-25T04:08:38.810Z,36.005,69.92,104.1,4.4,mb,,,,0.5,us,usp0004yb0,2014-11-07T00:49:27.373Z,"63 km S of Farkh?r, Afghanistan",earthquake,,20.4,,6,reviewed,us,us
+1991-10-26T10:35:31.510Z,28.988,130.212,33,4,mb,,,,1.2,us,usp0004ydc,2014-11-07T00:49:27.697Z,"99 km NE of Naze, Japan",earthquake,,,,2,reviewed,us,us
+1991-10-26T14:08:36.800Z,-6.97,130.005,177.4,4.4,mb,,,,1.2,us,usp0004ydq,2014-11-07T00:49:27.725Z,"Banda Sea",earthquake,,20.5,,2,reviewed,us,us
+1991-10-26T17:47:48.040Z,-11.968,123.959,33,3.7,mb,,,,1,us,usp0004yeb,2014-11-07T00:49:27.759Z,"202 km S of Kupang, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-10-26T18:18:05.830Z,-5.111,143.634,122.8,3.6,mb,,,,0.1,us,usp0004yef,2014-11-07T00:49:27.766Z,"43 km NNW of Wabag, Papua New Guinea",earthquake,,18.4,,2,reviewed,us,us
+1991-10-26T20:36:39.040Z,-6.115,151.463,58.4,4.3,mb,,,,1.1,us,usp0004yen,2014-11-07T00:49:27.777Z,"159 km ESE of Kimbe, Papua New Guinea",earthquake,,31.1,,2,reviewed,us,us
+1991-10-27T00:40:23.370Z,30.434,78.549,33,4.2,mb,,,,0.7,us,usp0004yey,2014-11-07T00:49:27.801Z,"Uttaranchal, India",earthquake,,,,3,reviewed,us,us
+1991-10-27T05:43:51.550Z,-4.884,151.286,186,4.3,mb,,,,1.2,us,usp0004yfd,2014-11-07T00:49:27.905Z,"123 km SW of Rabaul, Papua New Guinea",earthquake,,15.5,,4,reviewed,us,us
+1991-10-27T13:19:56.150Z,29.5,79.049,33,3.9,ml,,,,0.7,us,usp0004yft,2014-11-07T00:49:27.962Z,"14 km NNW of R?mnagar, India",earthquake,,,,,reviewed,us,ndi
+1991-10-28T10:28:43.300Z,-4.817,143.826,140.4,4.4,mb,,,,0.3,us,usp0004ygz,2014-11-07T00:49:28.096Z,"75 km N of Wabag, Papua New Guinea",earthquake,,21.9,,3,reviewed,us,us
+1991-10-28T14:21:43.940Z,-7.114,129.096,158.1,3.8,mb,,,,1.2,us,usp0004yhd,2014-11-07T00:49:28.122Z,"278 km NE of Lospalos, Timor Leste",earthquake,,35.1,,2,reviewed,us,us
+1991-10-28T14:59:42.830Z,-3.593,141.495,33,4,mb,,,,1.6,us,usp0004yhe,2014-11-07T00:49:28.123Z,"102 km SSE of Vanimo, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-10-28T20:18:14.680Z,29.816,142.306,33,4.3,mb,,,,1.2,us,usp0004yhs,2014-11-07T00:49:28.140Z,"Izu Islands, Japan region",earthquake,,,,8,reviewed,us,us
+1991-10-28T23:12:19.750Z,-7.495,154.36,171.9,4.4,mb,,,,1.3,us,usp0004yj1,2014-11-07T00:49:28.168Z,"180 km SW of Panguna, Papua New Guinea",earthquake,,13.9,,6,reviewed,us,us
+1991-10-30T12:42:06.070Z,36.497,141.558,33,4,mb,,,,0.8,us,usp0004ym8,2014-11-07T00:49:28.420Z,"79 km ESE of Takahagi, Japan",earthquake,,,,2,reviewed,us,us
+1991-10-31T10:29:23.430Z,39.12,99.582,33,4.3,ml,,,,1.2,us,usp0004ynn,2014-11-07T00:49:28.582Z,"78 km WNW of Zhangye, China",earthquake,,,,,reviewed,us,bji
+1991-11-02T01:30:31.340Z,-4.88,128.206,33,4,mb,,,,0.6,us,usp0004yqg,2014-11-07T00:49:31.439Z,"130 km S of Ambon, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-11-02T16:52:14.830Z,-3.013,141.559,33,4.4,mb,,,,1,us,usp0004yqz,2014-11-07T00:49:31.589Z,"46 km SE of Vanimo, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+1991-11-02T22:19:35.700Z,30.229,132.546,33,4.1,mb,,,,0.8,us,usp0004yr5,2014-11-07T00:49:31.663Z,"158 km ESE of Nishinoomote, Japan",earthquake,,,,5,reviewed,us,us
+1991-11-03T04:17:19.110Z,23.451,121.585,58.7,4.3,mb,,,,1.4,us,usp0004yrd,2014-11-07T00:49:31.717Z,"58 km S of Hualien City, Taiwan",earthquake,,8.7,,12,reviewed,us,us
+1991-11-03T10:29:25.580Z,3.872,126.646,33,4.3,mb,,,,0.9,us,usp0004yrp,2014-11-07T00:49:31.787Z,"214 km SE of Sarangani, Philippines",earthquake,,,,6,reviewed,us,us
+1991-11-03T15:12:06.700Z,3.008,129.324,33,4.3,mb,,,,0.9,us,usp0004yrv,2014-11-07T00:49:31.822Z,"199 km W of Tobi Village, Palau",earthquake,,,,5,reviewed,us,us
+1991-11-03T15:23:39.550Z,2.92,129.291,33,4.3,mb,,,,0.8,us,usp0004yrw,2014-11-07T00:49:31.825Z,"194 km NE of Tobelo, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-11-03T18:46:26.680Z,42.824,145.793,45.2,4.1,mb,,,,1.4,us,usp0004ys3,2014-11-07T00:49:31.909Z,"58 km SSE of Nemuro, Japan",earthquake,,14.6,,6,reviewed,us,us
+1991-11-03T23:05:43.260Z,36.47,70.656,164.1,4.4,mb,,,,1.1,us,usp0004ysc,2014-11-07T00:49:31.970Z,"46 km SSW of Jurm, Afghanistan",earthquake,,10.7,,14,reviewed,us,us
+1991-11-04T02:41:50.440Z,-6.003,151.383,32.9,4.3,mb,,,,0.7,us,usp0004ysn,2014-11-07T00:49:32.105Z,"146 km ESE of Kimbe, Papua New Guinea",earthquake,,12.8,,2,reviewed,us,us
+1991-11-04T04:12:39.010Z,-10.062,119.42,10,4.3,mb,,,,1.2,us,usp0004yss,2014-11-07T00:49:32.139Z,"102 km WSW of Waingapu, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-11-04T04:29:26.440Z,-7.357,155.209,82.4,4.4,mb,,,,1.1,us,usp0004ysu,2014-11-07T00:49:32.155Z,"119 km SSW of Panguna, Papua New Guinea",earthquake,,12.6,,6,reviewed,us,us
+1991-11-04T09:43:43.540Z,-11.793,117.521,10,3.8,mb,,,,1.3,us,usp0004yt5,2014-11-07T00:49:32.284Z,"south of Sumbawa, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-11-04T21:12:11.080Z,23.688,121.974,10,4.2,mb,,,,1.2,us,usp0004ytt,2014-11-07T00:49:32.381Z,"49 km SE of Hualien City, Taiwan",earthquake,,,,3,reviewed,us,us
+1991-11-05T01:22:33.520Z,-8.668,127.162,33,4.2,mb,,,,0.9,us,usp0004ytw,2014-11-07T00:49:32.395Z,"24 km SE of Lospalos, Timor Leste",earthquake,,,,3,reviewed,us,us
+1991-11-05T02:11:18.730Z,19.035,97.946,10,3.9,mb,,,,0.7,us,usp0004ytz,2014-11-07T00:49:32.426Z,"29 km S of Mae Hong Son, Thailand",earthquake,,,,1,reviewed,us,us
+1991-11-05T08:47:24.040Z,33.574,119.847,33,4.3,mb,,,,1.5,us,usp0004yuc,2014-11-07T00:49:32.729Z,"36 km N of Qinnan, China",earthquake,,,,7,reviewed,us,us
+1991-11-05T09:26:46.530Z,-32.895,122.305,33,4.2,mb,,,,1.4,us,usp0004yud,2014-11-07T00:49:32.737Z,"110 km NNE of Castletown, Australia",earthquake,,,,1,reviewed,us,us
+1991-11-05T14:07:09.280Z,-0.495,124.201,132.6,4.4,mb,,,,0.8,us,usp0004yuj,2014-11-07T00:49:32.764Z,"165 km ENE of Luwuk, Indonesia",earthquake,,8.6,,5,reviewed,us,us
+1991-11-05T17:17:36.920Z,-13.397,167.044,273.7,4.4,mb,,,,1,us,usp0004yup,2014-11-07T00:49:32.779Z,"76 km NW of Sola, Vanuatu",earthquake,,24.5,,6,reviewed,us,us
+1991-11-06T08:50:39.310Z,-4.829,151.526,141.9,4.3,mb,,,,1.1,us,usp0004yv6,2014-11-07T00:49:32.945Z,"98 km WSW of Kokopo, Papua New Guinea",earthquake,,10,,4,reviewed,us,us
+1991-11-06T10:30:38.590Z,36.229,106.168,10,3.8,ml,,,,1.5,us,usp0004yva,2014-11-07T00:49:32.965Z,"Gansu-Ningxia border region, China",earthquake,,,,,reviewed,us,bji
+1991-11-06T10:32:07.330Z,-9.744,154.269,33,4.2,mb,,,,1.4,us,usp0004yvb,2014-11-07T00:49:32.968Z,"D'Entrecasteaux Islands region",earthquake,,,,5,reviewed,us,us
+1991-11-06T14:57:23.510Z,-10.285,116.707,50.8,4.3,mb,,,,1.4,us,usp0004yvh,2014-11-07T00:49:32.988Z,"181 km SSE of Praya, Indonesia",earthquake,,19.5,,5,reviewed,us,us
+1991-11-06T15:12:51.030Z,29.189,130.202,72.9,4.4,mb,,,,1.3,us,usp0004yvj,2014-11-07T00:49:32.993Z,"Ryukyu Islands, Japan",earthquake,,14.6,,12,reviewed,us,us
+1991-11-06T20:22:15.710Z,15.108,147.484,34.2,4.4,mb,,,,0.7,us,usp0004yvu,2014-11-07T00:49:33.039Z,"186 km E of Saipan, Northern Mariana Islands",earthquake,,17.9,,6,reviewed,us,us
+1991-11-07T03:23:03.690Z,-9.576,124.423,33,4.4,mb,,,,1.5,us,usp0004yw3,2014-11-07T00:49:33.079Z,"15 km SSW of Kefamenanu, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-11-07T12:05:10.870Z,20.836,144.535,171.4,4.4,mb,,,,0.8,us,usp0004ywn,2014-11-07T00:49:33.289Z,"Maug Islands region, Northern Mariana Islands",earthquake,,19.9,,7,reviewed,us,us
+1991-11-07T18:02:35.230Z,20.09,122.729,33,4.2,mb,,,,1.1,us,usp0004ywx,2014-11-07T00:49:33.317Z,"88 km ESE of Basco, Philippines",earthquake,,,,6,reviewed,us,us
+1991-11-08T07:10:30.520Z,38.65,73.65,33,4.1,mb,,,,1.5,us,usp0004yx9,2014-11-07T00:49:33.377Z,"60 km NNW of Murghob, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-11-08T14:36:54.820Z,42.32,142.611,69.4,4.4,mb,,,,1.1,us,usp0004yxq,2014-11-07T00:49:33.450Z,"20 km E of Shizunai-furukawach?, Japan",earthquake,,6.1,,8,reviewed,us,us
+1991-11-08T14:59:44.130Z,27.025,70.725,205.3,3.8,mb,,,,0.9,us,usp0004yxs,2014-11-07T00:49:33.456Z,"21 km NW of Jaisalmer, India",earthquake,,14.8,,1,reviewed,us,us
+1991-11-08T16:50:27.440Z,30.056,142.992,33,4.2,mb,,,,1,us,usp0004yxx,2014-11-07T00:49:33.524Z,"Izu Islands, Japan region",earthquake,,,,5,reviewed,us,us
+1991-11-08T19:02:28.170Z,-29.795,75.415,22.1,4.4,mb,,,,1,us,usp0004yy0,2014-11-07T00:49:33.564Z,"Mid-Indian Ridge",earthquake,,,,8,reviewed,us,us
+1991-11-08T22:01:17.570Z,-4.012,130.976,33,4,mb,,,,1.4,us,usp0004yy8,2014-11-07T00:49:33.592Z,"240 km ESE of Amahai, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-11-09T05:14:57.150Z,37.527,112.522,10,4.4,mb,,,,1,us,usp0004yyn,2014-11-07T00:49:33.627Z,"25 km SW of Yuci, China",earthquake,,,,3,reviewed,us,us
+1991-11-09T05:48:36.010Z,36.374,71.053,169.1,4.4,mb,,,,1,us,usp0004yyq,2014-11-07T00:49:33.631Z,"55 km SW of Ashk?sham, Afghanistan",earthquake,,10.7,,9,reviewed,us,us
+1991-11-09T10:26:16.080Z,-13.054,175.668,33,4.4,mb,,,,0.5,us,usp0004yyx,2014-11-07T00:49:33.645Z,"Fiji region",earthquake,,,,6,reviewed,us,us
+1991-11-09T11:17:04.750Z,43.513,84.18,10,4.3,mb,,,,0.5,us,usp0004yz0,2014-11-07T00:49:33.649Z,"75 km E of Xinyuan, China",earthquake,,,,7,reviewed,us,us
+1991-11-09T11:28:23.010Z,22.552,94.144,101.6,4.2,mb,,,,0.4,us,usp0004yz1,2014-11-07T00:49:33.651Z,"Myanmar",earthquake,,14.4,,3,reviewed,us,us
+1991-11-09T19:24:23.790Z,-15.159,177.497,31.9,3.5,mb,,,,1,us,usp0004yzg,2014-11-07T00:49:33.685Z,"244 km NW of Labasa, Fiji",earthquake,,11.1,,1,reviewed,us,us
+1991-11-09T21:35:38.340Z,-3.54,132.184,33,4.4,mb,,,,1,us,usp0004yzm,2014-11-07T00:49:33.695Z,"239 km NNW of Tual, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-11-10T05:02:59.230Z,50.073,153.772,33,4.4,mb,,,,1.1,us,usp0004yzy,2014-11-07T00:49:33.718Z,"180 km WSW of Severo-Kuril’sk, Russia",earthquake,,,,13,reviewed,us,us
+1991-11-10T13:54:19.480Z,-32.92,179.784,310.6,4.1,mb,,,,1,us,usp0004z0e,2014-11-07T00:49:33.780Z,"south of the Kermadec Islands",earthquake,,26.3,,3,reviewed,us,us
+1991-11-10T21:12:08.110Z,30.115,139.104,392.7,4.3,mb,,,,0.4,us,usp0004z0u,2014-11-07T00:49:33.825Z,"Izu Islands, Japan region",earthquake,,11,,10,reviewed,us,us
+1991-11-11T11:42:49.890Z,42.015,142.29,79.4,4,mb,,,,0.8,us,usp0004z1n,2014-11-07T00:49:33.914Z,"35 km S of Shizunai-furukawach?, Japan",earthquake,,12.3,,1,reviewed,us,us
+1991-11-11T13:42:45.050Z,26.377,93.005,33,4.4,mb,,,,0.7,us,usp0004z1s,2014-11-07T00:49:33.926Z,"34 km SE of Tezpur, India",earthquake,,,,4,reviewed,us,us
+1991-11-12T21:10:52.400Z,36.056,70.31,59.9,4.4,mb,,,,1.1,us,usp0004z2w,2014-11-07T00:49:34.362Z,"70 km SE of Farkh?r, Afghanistan",earthquake,,25.5,,5,reviewed,us,us
+1991-11-12T23:53:07.400Z,36.101,70.804,130,4.2,mb,,,,1.6,us,usp0004z34,2014-11-07T00:49:34.380Z,"76 km N of P?r?n, Afghanistan",earthquake,,17.3,,8,reviewed,us,us
+1991-11-13T00:43:43.590Z,24.251,123.566,56.2,4.4,mb,,,,0.8,us,usp0004z35,2014-11-07T00:49:34.383Z,"60 km W of Ishigaki, Japan",earthquake,,12.8,,9,reviewed,us,us
+1991-11-13T20:21:48.270Z,49.079,150.676,291.9,4.4,mb,,,,0.8,us,usp0004z44,2014-11-07T00:49:34.608Z,"northwest of the Kuril Islands",earthquake,,11.7,,11,reviewed,us,us
+1991-11-13T23:47:08.110Z,37.273,141.714,80.1,3.8,mb,,,,1,us,usp0004z4d,2014-11-07T00:49:34.666Z,"67 km ESE of Namie, Japan",earthquake,,20.4,,1,reviewed,us,us
+1991-11-14T04:20:34.870Z,35.903,81.084,33,4.2,mb,,,,1.6,us,usp0004z4p,2014-11-07T00:49:34.711Z,"168 km SE of Hotan, China",earthquake,,,,4,reviewed,us,us
+1991-11-14T18:46:28.760Z,43.737,147.854,33,3.6,mb,,,,1.3,us,usp0004z5c,2014-11-07T00:49:34.761Z,"91 km E of Shikotan, Russia",earthquake,,,,1,reviewed,us,us
+1991-11-14T23:17:16.820Z,-32.569,179.688,424.6,4.3,mb,,,,1,us,usp0004z5m,2014-11-07T00:49:34.782Z,"south of the Kermadec Islands",earthquake,,15.1,,4,reviewed,us,us
+1991-11-15T06:22:53.450Z,-8.588,117.79,33,4.4,mb,,,,1.4,us,usp0004z61,2014-11-07T00:49:34.810Z,"39 km ESE of Pototano, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-11-16T01:03:52.840Z,23.994,122.874,33,4.2,mb,,,,1.2,us,usp0004z6v,2014-11-07T00:49:34.880Z,"53 km SSW of Yonakuni, Japan",earthquake,,,,5,reviewed,us,us
+1991-11-16T10:27:19.450Z,-6.86,148.165,66.5,3.9,mb,,,,1.3,us,usp0004z78,2014-11-07T00:49:34.903Z,"48 km SE of Finschhafen, Papua New Guinea",earthquake,,19.7,,4,reviewed,us,us
+1991-11-16T17:35:02.010Z,-7.278,147.456,33,3.6,mb,,,,1.2,us,usp0004z7q,2014-11-07T00:49:34.972Z,"79 km SE of Lae, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-11-16T17:55:18.840Z,53.922,170.32,33,4.3,mb,,,,0.4,us,usp0004z7r,2020-09-14T19:16:19.239Z,"225 km WNW of Attu Station, Alaska",earthquake,,,,2,reviewed,us,us
+1991-11-17T03:39:31.030Z,23.604,94.848,33,4.3,mb,,,,1.5,us,usp0004z89,2014-11-07T00:49:35.019Z,"45 km E of Mawlaik, Myanmar",earthquake,,,,2,reviewed,us,us
+1991-11-18T06:25:40.680Z,-5.04,145.02,33,4.3,mb,,,,0.7,us,usp0004z9s,2014-11-07T00:49:35.171Z,"87 km WNW of Madang, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-11-18T20:07:49.680Z,43.875,145.599,127.7,4.4,mb,,,,0.8,us,usp0004zaj,2014-11-07T00:49:35.248Z,"27 km SW of Yuzhno-Kurilsk, Russia",earthquake,,27.8,,7,reviewed,us,us
+1991-11-18T20:53:47.100Z,-6.385,147.598,103.1,4.4,mb,,,,1.3,us,usp0004zak,2014-11-07T00:49:35.250Z,"eastern New Guinea region, Papua New Guinea",earthquake,,12.9,,2,reviewed,us,us
+1991-11-20T03:19:16.560Z,23.762,121.775,10,4,mb,,,,0.9,us,usp0004zc6,2014-11-07T00:49:35.462Z,"29 km SE of Hualien City, Taiwan",earthquake,,,,2,reviewed,us,us
+1991-11-21T00:16:49.670Z,-10.438,123.774,33,4.4,mb,,,,1.1,us,usp0004zde,2014-11-07T00:49:35.613Z,"34 km SSE of Kupang, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-11-21T09:19:47.100Z,24.145,123.846,10,4.2,mb,,,,0.6,us,usp0004zdv,2014-11-07T00:49:35.646Z,"38 km SW of Ishigaki, Japan",earthquake,,,,2,reviewed,us,us
+1991-11-21T10:23:32.330Z,-6.006,147.225,117.2,4,mb,,,,1,us,usp0004zdy,2014-11-07T00:49:35.650Z,"83 km NNE of Lae, Papua New Guinea",earthquake,,18.6,,2,reviewed,us,us
+1991-11-21T10:39:30.360Z,41.964,142.464,75.6,4.2,mb,,,,0.8,us,usp0004ze0,2014-11-07T00:49:35.654Z,"41 km S of Shizunai-furukawach?, Japan",earthquake,,5.1,,6,reviewed,us,us
+1991-11-21T13:37:42.190Z,33.714,90.337,33,4.3,mb,,,,0.9,us,usp0004ze7,2014-11-07T00:49:35.705Z,"296 km NNW of Nagqu, China",earthquake,,,,6,reviewed,us,us
+1991-11-22T12:36:11.480Z,-9.996,124.016,104,4.3,mb,,,,1.3,us,usp0004zff,2014-11-07T00:49:35.810Z,"32 km WSW of Soe, Indonesia",earthquake,,25,,1,reviewed,us,us
+1991-11-22T16:04:10.210Z,17.016,141.175,33,4.4,mb,,,,1.1,us,usp0004zfj,2014-11-07T00:49:35.815Z,"West of the Mariana Islands",earthquake,,,,4,reviewed,us,us
+1991-11-22T20:32:10.440Z,-11.612,116.242,33,4.2,mb,,,,0.8,us,usp0004zg2,2014-11-07T00:49:35.859Z,"South of Lombok, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-11-22T21:11:36.650Z,-22.267,174.148,33,4.1,mb,,,,1.5,us,usp0004zg5,2014-11-07T00:49:35.863Z,"southeast of the Loyalty Islands",earthquake,,,,5,reviewed,us,us
+1991-11-23T06:39:07.230Z,-8.658,106.499,33,4.2,mb,,,,0.6,us,usp0004zgq,2014-11-07T00:49:35.914Z,"184 km S of Pelabuhanratu, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-11-23T16:51:06.000Z,36.71,71.243,33,3.7,mb,,,,0.7,us,usp0004zhc,2014-11-07T00:49:35.967Z,"26 km W of Ashk?sham, Afghanistan",earthquake,,,,3,reviewed,us,us
+1991-11-23T21:26:33.870Z,-4.563,104.986,114.8,4.1,mb,,,,0.6,us,usp0004zhs,2014-11-07T00:49:35.997Z,"31 km NNE of Kotabumi, Indonesia",earthquake,,24.4,,3,reviewed,us,us
+1991-11-24T01:08:49.560Z,-6.205,154.299,108.1,3.9,mb,,,,1.1,us,usp0004zj0,2014-11-07T00:49:36.030Z,"131 km W of Panguna, Papua New Guinea",earthquake,,22.5,,1,reviewed,us,us
+1991-11-24T08:53:35.070Z,-18.694,169.291,237.5,4.1,mb,,,,1.3,us,usp0004zjr,2014-11-07T00:49:36.080Z,"93 km N of Isangel, Vanuatu",earthquake,,27.6,,3,reviewed,us,us
+1991-11-24T10:29:34.840Z,-7.476,154.635,33,4.3,mb,,,,1.5,us,usp0004zju,2014-11-07T00:49:36.085Z,"158 km SW of Panguna, Papua New Guinea",earthquake,,,,4,reviewed,us,us
+1991-11-24T12:06:59.960Z,36.096,139.322,27.3,4,mb,,,,1.5,us,usp0004zjz,2014-11-07T00:49:36.101Z,"6 km NE of Ogawa, Japan",earthquake,,6.6,,3,reviewed,us,us
+1991-11-24T21:26:13.530Z,40.088,139.359,214.5,4.2,mb,,,,0.3,us,usp0004zkq,2014-11-07T00:49:36.161Z,"55 km WNW of Tenn?, Japan",earthquake,,16.1,,7,reviewed,us,us
+1991-11-25T03:50:18.970Z,-5.952,146.938,104.3,4.3,mb,,,,0.5,us,usp0004zma,2014-11-07T00:49:36.216Z,"85 km N of Lae, Papua New Guinea",earthquake,,8.1,,2,reviewed,us,us
+1991-11-25T10:08:39.000Z,34.017,88.832,33,4.4,mb,,,,1,us,usp0004zmn,2014-11-07T00:49:36.238Z,"western Xizang",earthquake,,,,7,reviewed,us,us
+1991-11-25T10:29:10.900Z,23.116,121.527,62.6,4.2,mb,,,,1.2,us,usp0004zmq,2014-11-07T00:49:36.242Z,"95 km S of Hualien City, Taiwan",earthquake,,6.1,,7,reviewed,us,us
+1991-11-25T13:43:53.100Z,-10.426,110.182,33,4.3,mb,,,,0.9,us,usp0004zmv,2014-11-07T00:49:36.332Z,"274 km S of Bambanglipuro, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-11-25T14:45:00.470Z,26.467,70.808,33,4.2,mb,,,,1.2,us,usp0004zmz,2014-11-07T00:49:36.429Z,"50 km S of Jaisalmer, India",earthquake,,,,7,reviewed,us,us
+1991-11-26T15:31:14.740Z,33.919,88.746,33,4.1,mb,,,,1.1,us,usp0004zpq,2014-11-07T00:49:37.221Z,"western Xizang",earthquake,,,,4,reviewed,us,us
+1991-11-26T16:27:02.230Z,-7.027,132.865,33,4.1,mb,,,,0.6,us,usp0004zpt,2014-11-07T00:49:37.226Z,"155 km S of Tual, Indonesia",earthquake,,,,1,reviewed,us,us
+1991-11-26T21:15:59.960Z,34.073,94.247,33,4.3,mb,,,,1.3,us,usp0004zqa,2014-11-07T00:49:37.316Z,"Southern Qinghai, China",earthquake,,,,7,reviewed,us,us
+1991-11-27T01:11:33.380Z,47.269,147.318,337.4,4.2,mb,,,,1,us,usp0004zqp,2014-11-07T00:49:37.341Z,"231 km N of Kuril’sk, Russia",earthquake,,11.2,,15,reviewed,us,us
+1991-11-27T08:25:23.190Z,19.115,145.832,160,4.4,mb,,,,1.1,us,usp0004zr1,2014-11-07T00:49:37.429Z,"Maug Islands region, Northern Mariana Islands",earthquake,,,,8,reviewed,us,us
+1991-11-27T20:45:39.320Z,-6.042,152.53,42.4,4.2,mb,,,,0.2,us,usp0004zrs,2014-11-07T00:49:37.486Z,"190 km S of Kokopo, Papua New Guinea",earthquake,,19.3,,2,reviewed,us,us
+1991-11-27T23:25:43.020Z,-8.252,129.005,33,4.4,mb,,,,1.3,us,usp0004zru,2014-11-07T00:49:37.498Z,"223 km E of Lospalos, Timor Leste",earthquake,,,,4,reviewed,us,us
+1991-11-28T10:41:58.950Z,4.359,127.113,33,4.1,mb,,,,1.1,us,usp0004zsc,2014-11-07T00:49:37.545Z,"216 km ESE of Sarangani, Philippines",earthquake,,,,3,reviewed,us,us
+1991-11-28T11:04:00.840Z,-3.833,147.75,33,3.8,mb,,,,0.9,us,usp0004zse,2014-11-07T00:49:37.548Z,"205 km SSE of Lorengau, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-11-28T19:33:36.600Z,36.519,70.99,282.5,4.3,mb,,,,0.2,us,usp0004zt2,2014-11-07T00:49:37.650Z,"40 km SSE of Jurm, Afghanistan",earthquake,,22.7,,6,reviewed,us,us
+1991-11-29T00:01:22.140Z,10.844,126.076,50,4.3,mb,,,,0.8,us,usp0004zt9,2014-11-07T00:49:37.662Z,"29 km ESE of Sulangan, Philippines",earthquake,,,,5,reviewed,us,us
+1991-11-29T04:28:02.580Z,-14.995,171.454,33,4.3,mb,,,,1.4,us,usp0004ztg,2014-11-07T00:49:37.687Z,"Vanuatu region",earthquake,,,,5,reviewed,us,us
+1991-11-29T05:34:48.630Z,46.771,150.197,146.5,3.6,mb,,,,1.5,us,usp0004zth,2014-11-07T00:49:37.689Z,"248 km NE of Kuril’sk, Russia",earthquake,,25.7,,2,reviewed,us,us
+1991-11-29T09:45:42.730Z,-31.668,138.152,10,3.7,ml,,,,1,us,usp0004ztq,2014-11-07T00:49:37.705Z,"75 km N of Quorn, Australia",earthquake,,,,,reviewed,us,bfd
+1991-11-29T15:37:14.560Z,-5.555,144.227,33,3.6,mb,,,,0.1,us,usp0004ztz,2014-11-07T00:49:37.722Z,"33 km N of Mount Hagen, Papua New Guinea",earthquake,,,,1,reviewed,us,us
+1991-11-29T23:51:59.010Z,2.404,128.363,33,4.2,mb,,,,1.5,us,usp0004zuc,2014-11-07T00:49:37.771Z,"84 km NNE of Tobelo, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-11-30T17:31:43.520Z,2.594,127.961,33,4.2,mb,,,,1.3,us,usp0004zvc,2014-11-07T00:49:37.868Z,"95 km N of Tobelo, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-11-30T19:52:24.450Z,-6.409,144.838,33,4.1,mb,,,,1.4,us,usp0004zvg,2014-11-07T00:49:37.877Z,"45 km SSW of Kundiawa, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-11-30T22:34:56.520Z,25.078,123.991,110.1,3.7,mb,,,,0.9,us,usp0004zvm,2014-11-07T00:49:37.883Z,"82 km NNW of Ishigaki, Japan",earthquake,,29,,2,reviewed,us,us
+1991-12-01T10:00:04.260Z,-6.13,146.9,84.9,3.9,mb,,,,0.5,us,usp0004zwa,2014-11-07T00:49:39.845Z,"66 km N of Lae, Papua New Guinea",earthquake,,23.8,,2,reviewed,us,us
+1991-12-01T15:22:58.570Z,51.774,176.791,33,3.8,mb,,,,1.2,us,usp0004zwp,2020-09-14T19:20:18.026Z,"273 km ESE of Attu Station, Alaska",earthquake,,,,1,reviewed,us,us
+1991-12-01T17:16:41.350Z,5.789,125.612,222.9,4.4,mb,,,,0.8,us,usp0004zws,2014-11-07T00:49:40.010Z,"14 km ENE of Kalbay, Philippines",earthquake,,13.8,,9,reviewed,us,us
+1991-12-01T18:07:45.360Z,20.215,146.39,33,4.4,mb,,,,1.3,us,usp0004zwv,2014-11-07T00:49:40.096Z,"Mariana Islands region",earthquake,,,,3,reviewed,us,us
+1991-12-02T19:45:36.620Z,32.09,94.694,46.3,4.4,mb,,,,1.3,us,usp0004zym,2014-11-07T00:49:40.947Z,"Xizang-Qinghai border region",earthquake,,15.8,,10,reviewed,us,us
+1991-12-03T01:24:39.540Z,23.926,123.137,10,4.4,mb,,,,0.7,us,usp0004zyr,2014-11-07T00:49:40.980Z,"61 km SSE of Yonakuni, Japan",earthquake,,,,2,reviewed,us,us
+1991-12-03T02:01:49.120Z,-17.378,176.265,33,4.3,mb,,,,1,us,usp0004zyt,2014-11-07T00:49:40.989Z,"128 km WNW of Lautoka, Fiji",earthquake,,,,2,reviewed,us,us
+1991-12-03T02:54:04.690Z,-13.273,175.801,130,4.3,mb,,,,1.1,us,usp0004zyv,2014-11-07T00:49:40.997Z,"Fiji region",earthquake,,,,7,reviewed,us,us
+1991-12-03T11:25:59.000Z,-6.866,147.627,65.8,4.1,mb,,,,1.4,us,usp0004zz5,2014-11-07T00:49:41.310Z,"41 km SW of Finschhafen, Papua New Guinea",earthquake,,22,,2,reviewed,us,us
+1991-12-03T11:31:35.460Z,22.244,142.758,33,4.3,mb,,,,1.3,us,usp0004zz8,2014-11-07T00:49:41.321Z,"Volcano Islands, Japan region",earthquake,,,,8,reviewed,us,us
+1991-12-03T21:03:09.660Z,-6.772,147.561,56.1,4.1,mb,,,,1.1,us,usp0004zzt,2014-11-07T00:49:41.472Z,"39 km SW of Finschhafen, Papua New Guinea",earthquake,,16.9,,3,reviewed,us,us
+1991-12-04T03:24:37.360Z,-5.771,146.504,122.2,3.7,mb,,,,1.9,us,usp000500a,2014-11-07T00:49:41.584Z,"90 km NE of Kainantu, Papua New Guinea",earthquake,,12.6,,1,reviewed,us,us
+1991-12-04T03:41:43.520Z,-16.161,178.01,33,4.2,ml,,,,0.6,us,usp000500c,2014-11-07T00:49:41.661Z,"147 km WNW of Labasa, Fiji",earthquake,,,,,reviewed,us,sva
+1991-12-04T15:56:43.340Z,-19.091,168.388,33,4.2,ms,,,,1.3,us,usp000501b,2014-11-07T00:49:41.851Z,"106 km WNW of Isangel, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-12-05T03:17:24.560Z,50.974,149.391,410.8,3.9,mb,,,,0.5,us,usp0005020,2014-11-07T00:49:42.028Z,"Sea of Okhotsk",earthquake,,15.6,,6,reviewed,us,us
+1991-12-05T10:37:28.210Z,-22.116,170.283,33,4.4,mb,,,,1.2,us,usp000502h,2014-11-07T00:49:42.169Z,"256 km ESE of Tadine, New Caledonia",earthquake,,,,4,reviewed,us,us
+1991-12-05T12:09:39.920Z,30.345,138.409,439.7,4.4,mb,,,,0.8,us,usp000502m,2014-11-07T00:49:42.182Z,"Izu Islands, Japan region",earthquake,,12.2,,26,reviewed,us,us
+1991-12-05T18:31:42.160Z,-2.323,140.415,33,4.4,mb,,,,0.9,us,usp000502w,2014-11-07T00:49:42.269Z,"38 km NW of Abepura, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-12-05T22:52:49.300Z,24.299,125.372,33,4.3,mb,,,,0.4,us,usp0005035,2014-11-07T00:49:42.381Z,"56 km S of Hirara, Japan",earthquake,,,,4,reviewed,us,us
+1991-12-06T07:32:11.350Z,-5.42,144.478,98.6,4.2,mb,,,,1.1,us,usp000503m,2014-11-07T00:49:42.432Z,"55 km NNE of Mount Hagen, Papua New Guinea",earthquake,,16.2,,2,reviewed,us,us
+1991-12-06T14:58:40.130Z,-26.685,112.531,10,3.8,mb,,,,1.5,us,usp000503u,2014-11-07T00:49:42.461Z,"130 km SW of Denham, Australia",earthquake,,,,2,reviewed,us,us
+1991-12-06T18:36:24.990Z,39.329,144.568,33,4,mb,,,,0.9,us,usp0005040,2014-11-07T00:49:42.478Z,"226 km E of Yamada, Japan",earthquake,,,,1,reviewed,us,us
+1991-12-06T21:45:54.030Z,40.283,63.096,10,3.9,mb,,,,0.7,us,usp0005046,2014-11-07T00:49:42.513Z,"35 km WNW of Gazli, Uzbekistan",earthquake,,,,4,reviewed,us,us
+1991-12-07T12:31:08.930Z,46.177,150.157,33,3.9,mb,,,,0.7,us,usp000504q,2014-11-07T00:49:42.655Z,"206 km ENE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-12-07T12:32:49.620Z,45.105,151.845,33,4.4,mb,,,,1.6,us,usp000504r,2014-11-07T00:49:42.657Z,"Kuril Islands",earthquake,,,,6,reviewed,us,us
+1991-12-07T13:04:09.960Z,45.479,151.401,33,4,mb,,,,1.1,us,usp000504u,2014-11-07T00:49:42.672Z,"277 km E of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+1991-12-07T17:28:30.810Z,45.602,151.412,33,3.8,mb,,,,0.6,us,usp0005057,2014-11-07T00:49:42.826Z,"279 km E of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-12-07T18:09:39.760Z,0.112,124.73,33,4.3,mb,,,,1.3,us,usp0005058,2014-11-07T00:49:42.828Z,"133 km S of Tomohon, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-12-07T18:23:55.290Z,45.558,151.389,33,4.2,mb,,,,1.1,us,usp0005059,2014-11-07T00:49:42.829Z,"277 km E of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+1991-12-07T19:42:49.060Z,1.683,126.317,81.9,4.4,mb,,,,0.5,us,usp000505e,2014-11-07T00:49:42.846Z,"150 km E of Laikit, Laikit II (Dimembe), Indonesia",earthquake,,8.4,,4,reviewed,us,us
+1991-12-08T01:32:55.460Z,45.915,150.88,33,4,mb,,,,1.2,us,usp000505r,2014-11-07T00:49:42.894Z,"246 km ENE of Kuril’sk, Russia",earthquake,,,,2,reviewed,us,us
+1991-12-08T02:43:09.460Z,46.674,149.768,33,4.1,mb,,,,1.1,us,usp000505s,2014-11-07T00:49:42.895Z,"217 km NE of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+1991-12-08T07:23:23.150Z,44.231,148.452,51.5,4.1,mb,,,,1.5,us,usp0005064,2014-11-07T00:49:42.970Z,"119 km SSE of Kuril’sk, Russia",earthquake,,28.7,,5,reviewed,us,us
+1991-12-08T15:16:06.440Z,45.645,151.269,33,4.1,mb,,,,1.5,us,usp000506g,2014-11-07T00:49:43.055Z,"269 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-08T16:14:28.940Z,-4.609,152.133,54.3,4.1,mb,,,,1.2,us,usp000506h,2014-11-07T00:49:43.057Z,"33 km SSW of Kokopo, Papua New Guinea",earthquake,,10.4,,3,reviewed,us,us
+1991-12-08T17:30:36.350Z,44.296,152.45,33,4,mb,,,,0.7,us,usp000506m,2014-11-07T00:49:43.065Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-08T23:23:50.130Z,18.698,121.365,33,4,mb,,,,0.9,us,usp000506x,2014-11-07T00:49:43.098Z,"20 km NNE of Santa Cruz, Philippines",earthquake,,,,3,reviewed,us,us
+1991-12-10T08:12:28.000Z,23.984,122.498,10,3.8,mb,,,,1.2,us,usp000508p,2014-11-07T00:49:43.345Z,"73 km SW of Yonakuni, Japan",earthquake,,,,2,reviewed,us,us
+1991-12-10T11:11:28.340Z,0.413,125.953,106.2,4,mb,,,,1,us,usp000508t,2014-11-07T00:49:43.352Z,"152 km SE of Tondano, Indonesia",earthquake,,15.3,,4,reviewed,us,us
+1991-12-11T17:45:32.470Z,38.196,72.82,33,4,mb,,,,1,us,usp000509w,2014-11-07T00:49:43.486Z,"100 km W of Murghob, Tajikistan",earthquake,,,,3,reviewed,us,us
+1991-12-12T02:25:34.650Z,43.336,141.866,33,4.4,mb,,,,0.2,us,usp00050ad,2014-11-07T00:49:43.570Z,"1 km NNE of Bibai, Japan",earthquake,,,,3,reviewed,us,us
+1991-12-13T03:51:37.060Z,45.786,151.664,33,4.4,mb,,,,0.9,us,usp00050bw,2014-11-07T00:49:43.828Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-13T04:48:17.460Z,-34.216,117.691,10,4.4,mb,,,,1.4,us,usp00050c2,2014-11-07T00:49:43.846Z,"46 km N of Mount Barker, Australia",earthquake,,,,4,reviewed,us,us
+1991-12-13T05:08:49.160Z,53.388,152.618,400,3.5,mb,,,,0.7,us,usp00050c3,2014-11-07T00:49:43.848Z,"Sea of Okhotsk",earthquake,,,,4,reviewed,us,us
+1991-12-13T12:40:59.400Z,44.936,152.01,33,4.2,mb,,,,1.4,us,usp00050cn,2014-11-07T00:49:43.994Z,"east of the Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-13T14:20:25.640Z,44.782,151.889,33,4.1,mb,,,,1.2,us,usp00050cr,2014-11-07T00:49:44.019Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-13T14:38:07.330Z,45.728,151.396,33,4.1,mb,,,,1.7,us,usp00050cs,2014-11-07T00:49:44.021Z,"280 km E of Kuril’sk, Russia",earthquake,,,,2,reviewed,us,us
+1991-12-14T07:04:57.100Z,23.768,94.601,96.9,4.4,mb,,,,0.8,us,usp00050e8,2014-11-07T00:49:44.405Z,"24 km NE of Mawlaik, Myanmar",earthquake,,5.7,,18,reviewed,us,us
+1991-12-14T14:12:02.040Z,23.942,122.978,23.8,3.8,mb,,,,1,us,usp00050ew,2014-11-07T00:49:44.481Z,"58 km S of Yonakuni, Japan",earthquake,,8.7,,1,reviewed,us,us
+1991-12-14T14:59:31.070Z,44.554,152.525,33,4.4,mb,,,,0.9,us,usp00050f0,2014-11-07T00:49:44.524Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-14T16:32:46.650Z,45.253,152,33,4.3,mb,,,,1.2,us,usp00050f3,2014-11-07T00:49:44.530Z,"Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-14T21:57:50.230Z,44.566,152.493,33,3.6,mb,,,,1.6,us,usp00050fc,2014-11-07T00:49:44.558Z,"east of the Kuril Islands",earthquake,,,,1,reviewed,us,us
+1991-12-15T00:22:27.240Z,37.528,71.939,33,4,mb,,,,0.6,us,usp00050fh,2014-11-07T00:49:44.573Z,"34 km E of Khorugh, Tajikistan",earthquake,,,,2,reviewed,us,us
+1991-12-15T07:13:25.300Z,29.652,131.469,33,4.4,mb,,,,1.4,us,usp00050fy,2014-11-07T00:49:44.635Z,"110 km SE of Koshima, Japan",earthquake,,,,7,reviewed,us,us
+1991-12-15T09:03:44.450Z,44.234,152.467,33,4.4,mb,,,,1.5,us,usp00050g2,2014-11-07T00:49:44.648Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-15T09:08:28.850Z,44.667,152.101,33,4.2,mb,,,,1.6,us,usp00050g3,2014-11-07T00:49:44.650Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-15T13:02:54.380Z,24.003,123.53,64.5,4.3,mb,,,,0.9,us,usp00050gb,2014-11-07T00:49:44.712Z,"74 km WSW of Ishigaki, Japan",earthquake,,13.8,,7,reviewed,us,us
+1991-12-15T17:21:14.150Z,45.613,151.052,33,4.4,mb,,,,1.4,us,usp00050gh,2014-11-07T00:49:44.724Z,"252 km E of Kuril’sk, Russia",earthquake,,,,7,reviewed,us,us
+1991-12-15T18:17:38.430Z,45.89,151.248,33,4.1,mb,,,,1.3,us,usp00050gn,2014-11-07T00:49:44.732Z,"273 km ENE of Kuril’sk, Russia",earthquake,,,,2,reviewed,us,us
+1991-12-16T18:51:15.820Z,45.786,151.219,33,4.2,mb,,,,1.3,us,usp00050jb,2014-11-07T00:49:44.963Z,"268 km ENE of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-16T19:48:38.130Z,-11.339,118,33,4.1,mb,,,,1.4,us,usp00050jd,2014-11-07T00:49:44.966Z,"south of Sumbawa, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-12-17T01:33:37.370Z,24.288,122.317,33,3.9,mb,,,,1.6,us,usp00050ju,2014-11-07T00:49:44.998Z,"72 km WSW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+1991-12-17T08:36:33.100Z,46.631,150.992,33,4.2,mb,,,,0.6,us,usp00050k8,2014-11-07T00:49:45.122Z,"287 km ENE of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+1991-12-17T09:03:04.000Z,-12.515,166.979,286,4.3,mb,,,,1.2,us,usp00050ka,2014-11-07T00:49:45.132Z,"162 km NNW of Sola, Vanuatu",earthquake,,27.9,,4,reviewed,us,us
+1991-12-18T05:08:24.510Z,42.26,143.057,68.1,3.7,mb,,,,0.8,us,usp00050ky,2014-11-07T00:49:45.201Z,"57 km E of Shizunai-furukawach?, Japan",earthquake,,6.2,,3,reviewed,us,us
+1991-12-18T13:44:04.110Z,41.39,87.809,33,4.4,mb,,,,0.8,us,usp00050mg,2014-11-07T00:49:45.263Z,"127 km ESE of Sishilichengzi, China",earthquake,,,,6,reviewed,us,us
+1991-12-18T16:12:38.650Z,-2.614,139.042,33,4.4,mb,,,,1.4,us,usp00050mk,2014-11-07T00:49:45.274Z,"176 km W of Abepura, Indonesia",earthquake,,,,5,reviewed,us,us
+1991-12-19T00:51:41.430Z,45.369,151.61,33,4.4,mb,,,,1.4,us,usp00050mt,2014-11-07T00:49:45.299Z,"293 km E of Kuril’sk, Russia",earthquake,,,,7,reviewed,us,us
+1991-12-19T01:53:01.700Z,45.231,151.236,33,3.9,mb,,,,1.1,us,usp00050mw,2014-11-07T00:49:45.365Z,"263 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-19T02:43:29.880Z,45.382,151.006,33,4.4,mb,,,,1.2,us,usp00050mx,2014-11-07T00:49:45.366Z,"245 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-19T04:51:18.840Z,45.156,151.029,33,4.2,mb,,,,1.5,us,usp00050n8,2014-11-07T00:49:45.439Z,"247 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-19T06:17:50.140Z,45.35,150.894,33,4,mb,,,,1.7,us,usp00050nc,2014-11-07T00:49:45.631Z,"237 km E of Kuril’sk, Russia",earthquake,,,,2,reviewed,us,us
+1991-12-19T18:28:36.480Z,-8.476,116.78,33,4.2,mb,,,,1.6,us,usp00050p8,2014-11-07T00:49:45.799Z,"12 km ENE of Labuan Lombok, Indonesia",earthquake,,,,3,reviewed,us,us
+1991-12-19T21:53:39.530Z,45.056,151.925,33,3.6,mb,,,,1.1,us,usp00050pf,2014-11-07T00:49:45.935Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-19T22:03:40.480Z,45.494,151.203,33,4,mb,,,,0.9,us,usp00050pg,2014-11-07T00:49:45.937Z,"262 km E of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+1991-12-20T04:25:56.180Z,45.217,151.198,33,4.4,mb,,,,1.2,us,usp00050pu,2014-11-07T00:49:46.069Z,"260 km E of Kuril’sk, Russia",earthquake,,,,9,reviewed,us,us
+1991-12-20T18:00:26.820Z,-36.988,176.893,288.9,3.7,mb,,,,0.8,us,usp00050qn,2014-11-07T00:49:46.169Z,"off the east coast of the North Island of New Zealand",earthquake,,8.2,,2,reviewed,us,us
+1991-12-21T03:33:17.830Z,44.633,151.697,33,4,mb,,,,1.9,us,usp00050qx,2014-11-07T00:49:46.191Z,"east of the Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-21T21:08:46.200Z,-4.45,134.182,33,4.3,mb,,,,1.1,us,usp00050rv,2014-11-07T00:49:46.286Z,"189 km SW of Nabire, Indonesia",earthquake,,,,2,reviewed,us,us
+1991-12-21T22:09:15.360Z,23.482,121.668,10,4,mb,,,,0.3,us,usp00050rx,2014-11-07T00:49:46.297Z,"55 km S of Hualien City, Taiwan",earthquake,,,,1,reviewed,us,us
+1991-12-21T23:37:01.510Z,-6.649,146.195,10,4.2,mb,,,,1.6,us,usp00050ry,2014-11-07T00:49:46.299Z,"54 km SE of Kainantu, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-12-21T23:49:29.390Z,-7.018,146.482,33,4.3,mb,,,,0.2,us,usp00050rz,2014-11-07T00:49:46.301Z,"26 km NW of Bulolo, Papua New Guinea",earthquake,,,,2,reviewed,us,us
+1991-12-22T03:25:04.470Z,44.632,151.904,33,4.3,mb,,,,1.4,us,usp00050s6,2014-11-07T00:49:46.316Z,"east of the Kuril Islands",earthquake,,,,4,reviewed,us,us
+1991-12-22T10:54:52.440Z,44.855,151.498,46.9,4.4,mb,,,,1,us,usp00050t6,2014-11-07T00:49:46.512Z,"288 km E of Kuril’sk, Russia",earthquake,,,,9,reviewed,us,us
+1991-12-22T11:41:56.760Z,45.064,152.275,33,3.9,mb,,,,1.6,us,usp00050t8,2014-11-07T00:49:46.517Z,"east of the Kuril Islands",earthquake,,,,4,reviewed,us,us
+1991-12-22T12:27:14.660Z,52.169,101.537,33,4.2,mb,,,,1.5,us,usp00050tb,2014-11-07T00:49:46.544Z,"68 km NW of Kyren, Russia",earthquake,,,,7,reviewed,us,us
+1991-12-22T12:54:06.980Z,45.267,152.006,33,4.2,mb,,,,1.3,us,usp00050tj,2014-11-07T00:49:46.562Z,"east of the Kuril Islands",earthquake,,,,5,reviewed,us,us
+1991-12-22T13:22:43.900Z,45.229,152.065,33,3.5,mb,,,,1.1,us,usp00050tm,2014-11-07T00:49:46.567Z,"east of the Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-22T13:53:30.400Z,45.926,151.736,33,3.9,mb,,,,1.1,us,usp00050tp,2014-11-07T00:49:46.570Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-22T15:08:27.770Z,45.266,152.434,33,4.4,mb,,,,1.3,us,usp00050tu,2014-11-07T00:49:46.580Z,"east of the Kuril Islands",earthquake,,,,11,reviewed,us,us
+1991-12-22T15:34:58.390Z,45.239,152.073,33,4.4,mb,,,,1.2,us,usp00050tw,2014-11-07T00:49:46.585Z,"east of the Kuril Islands",earthquake,,,,6,reviewed,us,us
+1991-12-22T17:20:59.670Z,44.853,152.103,33,3.9,mb,,,,1.6,us,usp00050u8,2014-11-07T00:49:46.626Z,"east of the Kuril Islands",earthquake,,,,5,reviewed,us,us
+1991-12-22T17:49:17.600Z,-36.489,179.484,33,3.5,mb,,,,0.5,us,usp00050ua,2014-11-07T00:49:46.628Z,"257 km NE of Opotiki, New Zealand",earthquake,,,,1,reviewed,us,us
+1991-12-22T18:38:21.220Z,45.329,152.501,33,3.8,mb,,,,1.2,us,usp00050ue,2014-11-07T00:49:46.634Z,"east of the Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-22T20:40:48.170Z,-16.727,167.576,10,4,mb,,,,1.2,us,usp00050uh,2014-11-07T00:49:46.638Z,"71 km SSE of Lakatoro, Vanuatu",earthquake,,,,3,reviewed,us,us
+1991-12-22T20:57:44.810Z,45.178,151.653,33,4,mb,,,,1.3,us,usp00050uk,2014-11-07T00:49:46.647Z,"296 km E of Kuril’sk, Russia",earthquake,,,,5,reviewed,us,us
+1991-12-22T21:41:04.390Z,45.546,151.579,33,4.4,mb,,,,1.1,us,usp00050ur,2014-11-07T00:49:46.691Z,"292 km E of Kuril’sk, Russia",earthquake,,,,12,reviewed,us,us
+1991-12-23T00:00:56.730Z,46.298,150.163,33,3.9,mb,,,,1,us,usp00050ux,2014-11-07T00:49:46.718Z,"213 km ENE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-12-23T04:17:07.130Z,45.518,151.295,33,4.2,mb,,,,0.9,us,usp00050v7,2014-11-07T00:49:46.766Z,"269 km E of Kuril’sk, Russia",earthquake,,,,8,reviewed,us,us
+1991-12-23T04:33:14.950Z,45.43,151.994,33,4.2,mb,,,,1.3,us,usp00050v9,2014-11-07T00:49:46.769Z,"Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-23T07:55:52.880Z,24.452,141.49,120,4.4,mb,,,,0.8,us,usp00050vh,2014-11-07T00:49:46.794Z,"Volcano Islands, Japan region",earthquake,,,,2,reviewed,us,us
+1991-12-23T11:50:59.880Z,44.591,151.994,33,4.1,mb,,,,1.1,us,usp00050vt,2014-11-07T00:49:46.811Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-23T23:42:47.420Z,45.499,151.762,33,3.7,mb,,,,1.3,us,usp00050wb,2014-11-07T00:49:46.912Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-24T02:51:42.410Z,23.041,120.657,29,4.3,mb,,,,1.1,us,usp00050wh,2014-11-07T00:49:46.921Z,"22 km ESE of Yujing, Taiwan",earthquake,,4.9,,14,reviewed,us,us
+1991-12-24T10:33:37.200Z,45.304,151.646,33,4,mb,,,,1.6,us,usp00050x0,2014-11-07T00:49:46.971Z,"295 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-24T21:27:52.130Z,30.003,92.544,33,4.4,mb,,,,0.7,us,usp00050xr,2014-11-07T00:49:47.071Z,"144 km ENE of Lhasa, China",earthquake,,,,7,reviewed,us,us
+1991-12-25T12:57:27.330Z,45.341,151.094,33,3.9,mb,,,,1,us,usp00050y9,2014-11-07T00:49:47.123Z,"252 km E of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-25T15:37:15.490Z,45.566,152.102,33,3.7,mb,,,,1,us,usp00050yb,2014-11-07T00:49:47.126Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-25T23:43:49.710Z,21.703,143.03,328.9,4.4,mb,,,,1,us,usp00050yt,2014-11-07T00:49:47.189Z,"Mariana Islands region",earthquake,,9.1,,19,reviewed,us,us
+1991-12-26T00:28:05.990Z,-1.925,134.42,33,4.3,mb,,,,0.9,us,usp00050yy,2014-11-07T00:49:47.220Z,"123 km SSE of Manokwari, Indonesia",earthquake,,,,4,reviewed,us,us
+1991-12-26T07:10:46.170Z,45.839,151.307,33,4,mb,,,,1.1,us,usp00050zf,2014-11-07T00:49:47.260Z,"276 km ENE of Kuril’sk, Russia",earthquake,,,,3,reviewed,us,us
+1991-12-26T12:20:11.470Z,49.309,151.135,289.6,4.3,mb,,,,0.9,us,usp00050zy,2014-11-07T00:49:47.338Z,"northwest of the Kuril Islands",earthquake,,12.1,,28,reviewed,us,us
+1991-12-26T13:24:17.790Z,30.837,99.532,33,4.1,mb,,,,1.3,us,usp0005102,2014-11-07T00:49:47.354Z,"227 km E of Qamdo, China",earthquake,,,,3,reviewed,us,us
+1991-12-26T17:05:20.910Z,15.939,96.548,33,3.6,mb,,,,1.2,us,usp0005104,2014-11-07T00:49:47.358Z,"90 km S of Thongwa, Myanmar",earthquake,,,,1,reviewed,us,us
+1991-12-26T17:28:38.610Z,-38.713,178.245,62.9,4.2,mb,,,,1.3,us,usp0005105,2014-11-07T00:49:47.359Z,"21 km ESE of Gisborne, New Zealand",earthquake,,8.3,,3,reviewed,us,us
+1991-12-26T18:29:18.350Z,44.972,151.709,33,4.4,mb,,,,1.3,us,usp0005107,2014-11-07T00:49:47.367Z,"east of the Kuril Islands",earthquake,,,,13,reviewed,us,us
+1991-12-26T19:07:21.640Z,46.959,152.757,33,4.3,mb,,,,1.1,us,usp0005108,2014-11-07T00:49:47.371Z,"Kuril Islands",earthquake,,,,3,reviewed,us,us
+1991-12-26T21:02:19.570Z,32.996,136.264,445.2,4.4,mb,,,,0.5,us,usp000510c,2014-11-07T00:49:47.382Z,"85 km SSE of Shing?, Japan",earthquake,,9.2,,6,reviewed,us,us
+1991-12-27T00:20:18.830Z,4.567,127.032,33,4.2,mb,,,,0.3,us,usp000510g,2014-11-07T00:49:47.400Z,"196 km ESE of Sarangani, Philippines",earthquake,,,,3,reviewed,us,us
+1991-12-27T13:34:24.850Z,24.429,122.774,33,4.3,mb,,,,0.5,us,usp000511k,2014-11-07T00:49:48.115Z,"23 km W of Yonakuni, Japan",earthquake,,,,4,reviewed,us,us
+1991-12-27T17:25:04.690Z,51.282,98.263,33,4.1,mb,,,,1.3,us,usp000511r,2014-11-07T00:49:48.130Z,"92 km NE of Kungurtug, Russia",earthquake,,,,2,reviewed,us,us
+1991-12-28T02:40:40.040Z,-6.382,150.327,52.3,4.2,mb,,,,1.4,us,usp0005126,2014-11-07T00:49:48.199Z,"88 km ESE of Kandrian, Papua New Guinea",earthquake,,28,,3,reviewed,us,us
+1991-12-28T02:59:15.260Z,45.23,151.03,33,3.6,mb,,,,1.2,us,usp0005127,2014-11-07T00:49:48.305Z,"Kuril Islands",earthquake,,,,2,reviewed,us,us
+1991-12-28T03:34:44.410Z,-8.125,149.544,114.5,4.1,mb,,,,1.2,us,usp000512a,2014-11-07T00:49:48.320Z,"160 km ENE of Popondetta, Papua New Guinea",earthquake,,26.3,,5,reviewed,us,us
+1991-12-28T10:18:25.880Z,51.116,98.133,31.8,4,mb,,,,0.8,us,usp0005132,2014-11-07T00:49:48.422Z,"71 km NE of Kungurtug, Russia",earthquake,,20.6,,8,reviewed,us,us
+1991-12-28T13:21:30.280Z,48.04,153.927,33,4.1,mb,,,,0.8,us,usp000513e,2014-11-07T00:49:48.487Z,"Kuril Islands",earthquake,,,,6,reviewed,us,us
+1991-12-28T19:15:11.980Z,-19.368,169.17,167.8,4.2,mb,,,,1.4,us,usp000513r,2014-11-07T00:49:48.654Z,"22 km NNW of Isangel, Vanuatu",earthquake,,11.3,,3,reviewed,us,us
+1991-12-28T21:34:02.710Z,23.76,121.891,10,4.3,mb,,,,1,us,usp000513x,2014-11-07T00:49:48.678Z,"37 km SE of Hualien City, Taiwan",earthquake,,,,6,reviewed,us,us
+1991-12-28T21:43:06.760Z,23.891,121.639,10,3.6,mb,,,,0.7,us,usp000513y,2014-11-07T00:49:48.681Z,"Taiwan",earthquake,,,,2,reviewed,us,us
+1991-12-29T06:35:51.920Z,-6.383,150.191,50,4.3,mb,,,,0.4,us,usp000514a,2014-11-07T00:49:48.720Z,"73 km ESE of Kandrian, Papua New Guinea",earthquake,,9.8,,6,reviewed,us,us
+1991-12-30T04:35:18.450Z,33.317,60.115,33,4.4,mb,,,,0.3,us,usp0005157,2014-11-07T00:49:48.832Z,"97 km ENE of B?rjand, Iran",earthquake,,,,23,reviewed,us,us
+1991-12-30T15:22:09.440Z,-8.766,159.431,172.9,4.4,mb,,,,0.7,us,usp000515r,2014-11-07T00:49:48.879Z,"70 km SSW of Buala, Solomon Islands",earthquake,,56.1,,4,reviewed,us,us
+1991-12-30T15:36:22.490Z,45.232,151.806,44.8,4.4,mb,,,,1.3,us,usp000515s,2014-11-07T00:49:48.881Z,"Kuril Islands",earthquake,,,,17,reviewed,us,us
+1991-12-30T23:38:17.920Z,36.691,140.58,87.6,4.3,mb,,,,1,us,usp000516a,2014-11-07T00:49:48.939Z,"11 km NNW of Hitachi, Japan",earthquake,,7.5,,6,reviewed,us,us
+1991-12-31T00:31:37.870Z,36.506,70.839,212.2,4.1,mb,,,,0.8,us,usp000516c,2014-11-07T00:49:48.945Z,"39 km S of Jurm, Afghanistan",earthquake,,18.3,,4,reviewed,us,us
+1991-12-31T04:47:34.340Z,24.097,121.718,41.2,4.3,mb,,,,1.1,us,usp000516f,2014-11-07T00:49:48.949Z,"17 km NE of Hualien City, Taiwan",earthquake,,6.8,,5,reviewed,us,us
+1991-12-31T07:22:53.130Z,45.88,151.132,33,4,mb,,,,0.8,us,usp000516n,2014-11-07T00:49:48.964Z,"264 km ENE of Kuril’sk, Russia",earthquake,,,,4,reviewed,us,us
+1991-12-31T16:13:24.460Z,-8.008,117.622,70.5,4.3,mb,,,,1.3,us,usp000516u,2014-11-07T00:49:48.980Z,"47 km NNE of Pototano, Indonesia",earthquake,,25,,1,reviewed,us,us
+1991-12-31T16:32:54.570Z,15.545,147.669,33,4.4,mb,,,,0.9,us,usp000516v,2014-11-07T00:49:48.981Z,"208 km E of Saipan, Northern Mariana Islands",earthquake,,,,4,reviewed,us,us
+1991-12-31T17:24:47.260Z,27.751,66.579,19.5,4.3,mb,,,,0.9,us,usp000516w,2014-11-07T00:49:48.982Z,"7 km SSW of Khuzdar, Pakistan",earthquake,,8.4,,17,reviewed,us,us
+1991-12-31T20:55:59.880Z,44.665,152.402,33,4,mb,,,,1,us,usp0005172,2014-11-07T00:49:48.999Z,"east of the Kuril Islands",earthquake,,,,2,reviewed,us,us

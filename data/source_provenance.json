@@ -1,0 +1,38 @@
+[
+  {
+    "file": "data\\raw\\CA_earthquake_1990_1994.csv",
+    "sha256": "93d9ac383a10495cd9c5531d9d339d081ae9b97f5321d6bc7cd370924be78fc0",
+    "original_path": "C:\\Users\\Administrator\\CA_earthquake_1990_1994.csv",
+    "snapshot_download_date": "unknown"
+  },
+  {
+    "file": "data\\raw\\CA_earthquake_1995_2000.csv",
+    "sha256": "2da01ede1392457ebe569f5716838a7048c52ee8bbbc054c5b81670eaa9b8dcc",
+    "original_path": "C:\\Users\\Administrator\\CA_earthquake_1995_2000.csv",
+    "snapshot_download_date": "unknown"
+  },
+  {
+    "file": "data\\raw\\CA_earthquake_2001_2010.csv",
+    "sha256": "86bb250b47e1bec9ca475f70c6e6bab6be8ef443c6217b70868e14a1a625b5cb",
+    "original_path": "C:\\Users\\Administrator\\CA_earthquake_2001_2010.csv",
+    "snapshot_download_date": "unknown"
+  },
+  {
+    "file": "data\\raw\\CA_earthquake_2011_2017.csv",
+    "sha256": "0f6f61c9d21a9eb9cb427cf03c3d1c12f85563437484f5c800736ccc16908716",
+    "original_path": "C:\\Users\\Administrator\\CA_earthquake_2011_2017.csv",
+    "snapshot_download_date": "unknown"
+  },
+  {
+    "file": "data\\raw\\CA_earthquake_2018_2023.csv",
+    "sha256": "5848a4bcebd1ad9541d8c52882f21bed45f4568a5192c27a24f3c0fa07be065d",
+    "original_path": "C:\\Users\\Administrator\\CA_earthquake_2018_2023.csv",
+    "snapshot_download_date": "unknown"
+  },
+  {
+    "file": "data\\reference\\legacy_CA_earthquake_1990_2023.csv",
+    "original_path": "C:\\Users\\Administrator\\CISC3015\\Assessment2\\CA_earthquake_1990_2023.csv",
+    "sha256": "5ca29549e050f697b7f5b9eec919a64ff3e28cfde67a226e546b5e7fce764dee",
+    "snapshot_download_date": "unknown"
+  }
+]

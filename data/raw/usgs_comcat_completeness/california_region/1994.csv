@@ -1,0 +1,274 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1994-01-02T13:19:17.630Z,33.701,-117.024,11.001,3.88,mc,0,141.5,0.0688,0.07,ci,ci3138869,2016-02-12T09:34:46.041Z,"6km E of Winchester, California",earthquake,,1.287,,1,reviewed,ci,ci
+1994-01-07T03:53:17.550Z,35.9888333,-120.1313333,15.958,3.52,md,55,118,0.07387,0.11,nc,nc390522,2016-12-21T19:47:35.520Z,"1 km S of Avenal, California",earthquake,0.18,0.34,0.08,51,reviewed,nc,nc
+1994-01-07T09:39:37.770Z,42.271,-121.92,-0.119,4,md,12,176,,0.2,uw,uw10319973,2016-07-23T23:59:47.000Z,"12 km WNW of Klamath Falls, Oregon",earthquake,1.057,0.81,0.06,5,reviewed,uw,uw
+1994-01-08T02:55:29.770Z,42.2538333,-121.912,1.001,3.8,md,11,176,,0.17,uw,uw10322083,2016-07-24T00:00:07.370Z,"11 km WNW of Klamath Falls, Oregon",earthquake,0.89,1.02,0.08,3,reviewed,uw,uw
+1994-01-08T07:06:54.370Z,34.672,-116.7,2.831,3.69,ml,0,69.8,,0.187,ci,ci3139468,2016-02-12T14:46:49.778Z,"35km NE of Lucerne Valley, California",earthquake,,0.462,,54,reviewed,ci,ci
+1994-01-09T19:03:13.570Z,42.2618333,-121.9208333,0.981,4.3,md,11,173,,0.04,uw,uw10323733,2016-07-24T00:00:28.720Z,"12 km WNW of Klamath Falls, Oregon",earthquake,0.21,0.26,0.08,6,reviewed,uw,uw
+1994-01-09T23:00:59.180Z,33.987,-118.505,5.719,3.71,ml,0,61.6,,0.301,ci,ci3139684,2016-02-12T19:56:51.058Z,"4km SSW of Santa Monica, California",earthquake,,,,54,reviewed,ci,ci
+1994-01-11T10:53:52.340Z,36.9885,-121.7333333,13.339,4.1,mw,84,31,0.06577,0.07,nc,nc390824,2021-07-09T21:50:03.153Z,"4 km N of Interlaken, California",earthquake,0.16,0.38,,3,reviewed,nc,nc
+1994-01-12T07:27:34.980Z,33.984,-118.504,10.764,3.57,ml,0,43.6,,0.297,ci,ci3139979,2016-02-12T09:35:27.041Z,"4km SSW of Santa Monica, California",earthquake,,0.532,,59,reviewed,ci,ci
+1994-01-17T12:30:55.850Z,34.24,-118.541,20.322,3.55,md,0,93,,0.341,ci,ci3145042,2021-02-18T19:18:10.350Z,"1km NW of Northridge, California",earthquake,,2.151,,48,reviewed,ci,ci
+1994-01-17T12:33:50.830Z,34.377,-118.467,5.285,3.56,mc,0,147,0.2862,0.323,ci,ci2153163,2016-02-12T07:09:06.703Z,"6km SE of Santa Clarita, California",earthquake,,,,5,reviewed,ci,ci
+1994-01-17T12:34:18.420Z,34.308,-118.475,5.487,4.44,ml,0,244,0.2867,0.243,ci,ci3144599,2016-02-13T08:34:40.610Z,"4km NW of Pacoima, California",earthquake,,,,15,reviewed,ci,ci
+1994-01-17T12:36:22.630Z,34.34,-118.494,5.344,3.75,ml,0,170.3,0.32,0.352,ci,ci3144620,2016-02-15T18:32:59.274Z,"8km N of Granada Hills, California",earthquake,,,,12,reviewed,ci,ci
+1994-01-17T12:37:00.670Z,34.345,-118.449,5.169,3.84,ml,0,50.8,0.312,0.283,ci,ci3144631,2016-02-12T04:46:13.809Z,"7km N of Pacoima, California",earthquake,,,,20,reviewed,ci,ci
+1994-01-17T12:42:16.800Z,34.362,-118.46,5.333,3.76,ml,0,92.7,0.3098,0.394,ci,ci3144736,2016-02-11T23:46:10.317Z,"7km SE of Santa Clarita, California",earthquake,,,,9,reviewed,ci,ci
+1994-01-17T12:43:35.720Z,34.353,-118.628,5.33,3.65,ml,0,68.5,0.3631,0.646,ci,ci3144757,2016-02-12T17:22:14.046Z,"11km NNW of Chatsworth, California",earthquake,,,,6,reviewed,ci,ci
+1994-01-17T12:44:16.500Z,34.282,-118.473,5.344,3.61,ml,0,104,0.2607,0.347,ci,ci3159141,2016-02-12T09:35:49.005Z,"3km ENE of Granada Hills, California",earthquake,,,,6,reviewed,ci,ci
+1994-01-17T12:45:57.200Z,34.296,-118.443,5.475,3.59,mc,0,95.1,0.2333,0.221,ci,ci3157609,2016-02-11T18:26:36.605Z,"2km NNW of Pacoima, California",earthquake,,,,80,reviewed,ci,ci
+1994-01-17T12:46:02.050Z,34.325,-118.451,5.475,3.61,ml,0,127.9,0.2628,0.289,ci,ci3144768,2016-02-13T03:32:38.961Z,"5km NNW of Pacoima, California",earthquake,,,,24,reviewed,ci,ci
+1994-01-17T12:49:38.330Z,34.309,-118.447,5.88,3.76,ml,0,95,,0.282,ci,ci3140672,2016-02-11T21:12:09.344Z,"3km NNW of Pacoima, California",earthquake,,,,49,reviewed,ci,ci
+1994-01-17T12:51:05.330Z,34.314,-118.483,5.88,3.79,ml,0,55.6,,0.315,ci,ci3141055,2016-02-12T19:57:48.889Z,"5km NNE of Granada Hills, California",earthquake,,,,18,reviewed,ci,ci
+1994-01-17T12:54:07.730Z,34.349,-118.637,5.269,3.65,ml,0,155.4,,0.216,ci,ci2150625,2016-02-12T07:09:07.997Z,"11km NNW of Chatsworth, California",earthquake,,,,14,reviewed,ci,ci
+1994-01-17T12:54:33.740Z,34.307,-118.459,5.864,3.99,ml,0,130.8,,0.283,ci,ci2150608,2016-02-13T05:59:26.646Z,"3km NW of Pacoima, California",earthquake,,,,48,reviewed,ci,ci
+1994-01-17T12:55:46.830Z,34.277,-118.578,5.926,4.07,ml,0,44.5,0.1989,0.392,ci,ci3140674,2016-02-12T14:47:32.537Z,"3km NE of Chatsworth, California",earthquake,,,,22,reviewed,ci,ci
+1994-01-17T12:57:56.740Z,34.355,-118.425,5.791,3.74,ml,0,78,,0.408,ci,ci3140675,2016-02-13T08:34:42.053Z,"8km N of Pacoima, California",earthquake,,,,22,reviewed,ci,ci
+1994-01-17T12:59:29.500Z,34.326,-118.484,5.459,3.78,ml,0,137.4,0.2643,0.219,ci,ci3140722,2016-02-13T05:59:28.111Z,"6km NNE of Granada Hills, California",earthquake,,,,19,reviewed,ci,ci
+1994-01-17T13:01:01.200Z,34.355,-118.622,5.526,3.64,ml,0,93.2,,0.283,ci,ci3140677,2016-02-12T22:26:48.291Z,"11km N of Chatsworth, California",earthquake,,,,8,reviewed,ci,ci
+1994-01-17T13:08:35.280Z,34.295,-118.457,5.88,3.62,ml,0,55.8,0.1883,0.256,ci,ci3140780,2016-02-12T04:46:16.562Z,"2km NW of Pacoima, California",earthquake,,,,16,reviewed,ci,ci
+1994-01-17T13:15:42.280Z,34.26,-118.494,10,3.7,ml,,,,1,us,usp00066kn,2014-11-07T00:54:47.408Z,"2 km NNW of North Hills, California",earthquake,,,,,reviewed,us,gs$
+1994-01-17T13:17:42.650Z,34.389,-118.546,5.906,3.66,ml,0,235,,0.419,ci,ci3140679,2016-02-12T07:09:11.747Z,"5km SW of Santa Clarita, California",earthquake,,,,10,reviewed,ci,ci
+1994-01-17T13:22:49.640Z,34.364,-118.618,5.727,3.94,ml,0,67,0.2908,0.352,ci,ci3140681,2016-02-11T21:12:12.377Z,"11km SSW of Valencia, California",earthquake,,,,31,reviewed,ci,ci
+1994-01-17T13:25:10.830Z,34.333,-118.51,5.711,3.61,ml,0,56.2,,0.298,ci,ci3140726,2016-02-12T04:46:17.931Z,"7km N of Granada Hills, California",earthquake,,,,18,reviewed,ci,ci
+1994-01-17T13:28:13.570Z,34.267,-118.579,5.926,3.99,ml,0,63.4,0.1909,0.32,ci,ci2148104,2016-02-12T02:18:07.256Z,"2km ENE of Chatsworth, California",earthquake,,,,25,reviewed,ci,ci
+1994-01-17T13:29:15.880Z,34.351,-118.454,5.475,3.92,ml,0,40.5,0.2772,0.44,ci,ci2148666,2016-02-12T14:47:34.491Z,"8km N of Pacoima, California",earthquake,,,,20,reviewed,ci,ci
+1994-01-17T13:32:20.720Z,34.313,-118.438,5.668,3.75,ml,0,151,,0.233,ci,ci3140685,2016-02-11T23:46:16.130Z,"3km N of Pacoima, California",earthquake,,,,35,reviewed,ci,ci
+1994-01-17T13:37:48.160Z,34.351,-118.606,5.683,3.86,ml,0,95.3,,0.292,ci,ci3140756,2016-02-12T07:09:13.087Z,"10km N of Chatsworth, California",earthquake,,,,5,reviewed,ci,ci
+1994-01-17T13:42:22.870Z,34.323,-118.691,10,3.5,ml,,,,1.1,us,usp00066ky,2014-11-07T00:54:47.430Z,"5 km NNE of Santa Susana, California",earthquake,,,,,reviewed,us,gs$
+1994-01-17T13:44:33.960Z,34.345,-118.546,5.473,3.84,ml,0,59.6,,0.362,ci,ci3140689,2016-02-12T07:09:14.492Z,"9km SSW of Santa Clarita, California",earthquake,,,,21,reviewed,ci,ci
+1994-01-17T13:45:13.460Z,34.393,-118.618,5.486,3.94,ml,0,109,0.3166,0.369,ci,ci3140765,2016-02-13T00:59:25.450Z,"8km SSW of Valencia, California",earthquake,,,,31,reviewed,ci,ci
+1994-01-17T13:46:49.310Z,34.318,-118.405,5.582,3.63,ml,0,87.3,,0.28,ci,ci3140771,2016-02-12T14:47:36.454Z,"5km NE of Pacoima, California",earthquake,,,,9,reviewed,ci,ci
+1994-01-17T13:56:02.480Z,34.293,-118.621,5.926,4.44,ml,0,44.9,,0.47,ci,ci3140691,2016-02-12T09:35:52.191Z,"4km NNW of Chatsworth, California",earthquake,,,,50,reviewed,ci,ci
+1994-01-17T14:03:59.770Z,34.364,-118.631,5.727,3.66,ml,0,92.6,,0.333,ci,ci3140695,2016-02-12T02:18:09.322Z,"12km SSW of Valencia, California",earthquake,,,,49,reviewed,ci,ci
+1994-01-17T14:06:56.160Z,34.314,-118.532,6.382,3.53,ml,0,108.2,,0.287,ci,ci3140697,2016-02-11T18:26:40.809Z,"6km NNW of Granada Hills, California",earthquake,,3.011,,27,reviewed,ci,ci
+1994-01-17T14:08:07.940Z,34.326,-118.414,5.625,3.77,ml,0,52.9,,0.274,ci,ci3140862,2021-03-10T00:00:07.090Z,"5km NNE of Pacoima, California",earthquake,,,,53,reviewed,ci,ci
+1994-01-17T14:14:30.630Z,34.331,-118.445,5.864,4.45,ml,0,103.2,,0.267,ci,ci3140870,2016-02-12T22:26:53.765Z,"5km N of Pacoima, California",earthquake,,,,45,reviewed,ci,ci
+1994-01-17T14:26:52.190Z,34.38,-118.467,5.219,3.83,ml,0,80.9,,0.334,ci,ci3140704,2016-02-12T22:26:55.890Z,"5km SE of Santa Clarita, California",earthquake,,,,15,reviewed,ci,ci
+1994-01-17T14:28:03.780Z,34.193,-118.529,16.729,3.92,ml,0,53.8,,0.309,ci,ci3140892,2016-02-12T19:57:54.253Z,"1km SSE of Reseda, California",earthquake,,1.395,,19,reviewed,ci,ci
+1994-01-17T14:46:12.000Z,38.8068333,-122.4466667,10.672,4.16,md,78,101,0.0009009,0.18,nc,nc391405,2016-12-21T21:25:01.310Z,"9 km E of Hidden Valley Lake, California",earthquake,0.27,0.3,0.12,208,reviewed,nc,nc
+1994-01-17T14:50:38.290Z,34.309,-118.474,2.329,3.82,ml,0,99.5,,0.254,ci,ci3140719,2016-02-13T03:32:43.083Z,"4km NW of Pacoima, California",earthquake,,2.191,,21,reviewed,ci,ci
+1994-01-17T15:07:03.170Z,34.304,-118.474,2.439,4.2,ml,0,38,,0.335,ci,ci3140728,2016-02-13T05:59:32.554Z,"4km NW of Pacoima, California",earthquake,,0.509,,33,reviewed,ci,ci
+1994-01-17T15:07:35.460Z,34.307,-118.467,1.509,4.14,ml,0,41.2,,0.315,ci,ci2138698,2016-02-12T09:35:57.119Z,"4km NW of Pacoima, California",earthquake,,0.575,,17,reviewed,ci,ci
+1994-01-17T15:10:11.620Z,34.312,-118.463,1.409,3.94,ml,0,64.9,,0.227,ci,ci2138723,2016-02-11T18:26:43.630Z,"4km NW of Pacoima, California",earthquake,,0.665,,24,reviewed,ci,ci
+1994-01-17T15:14:27.100Z,34.351,-118.46,5.796,3.87,ml,0,69.2,,0.255,ci,ci3140736,2016-02-12T14:47:40.942Z,"8km NNW of Pacoima, California",earthquake,,,,51,reviewed,ci,ci
+1994-01-17T15:42:12.420Z,34.313,-118.42,1.93,3.89,ml,0,62.8,,0.245,ci,ci3140749,2016-02-12T07:09:21.562Z,"4km NNE of Pacoima, California",earthquake,,0.488,,28,reviewed,ci,ci
+1994-01-17T15:45:11.750Z,34.369,-118.619,5.663,3.84,ml,0,75,,0.302,ci,ci2138815,2016-02-13T03:32:47.271Z,"10km SSW of Valencia, California",earthquake,,,,8,reviewed,ci,ci
+1994-01-17T15:45:58.080Z,34.422,-118.62,5.122,3.85,ml,0,64.7,,0.322,ci,ci2138827,2016-02-12T02:18:13.644Z,"6km SW of Valencia, California",earthquake,,,,21,reviewed,ci,ci
+1994-01-17T15:57:26.540Z,34.298,-118.489,9.919,3.73,ml,0,38.9,,0.322,ci,ci2177255,2016-02-12T14:47:42.252Z,"3km NNE of Granada Hills, California",earthquake,,0.99,,26,reviewed,ci,ci
+1994-01-17T16:16:01.710Z,34.286,-118.482,2.849,3.81,ml,0,39.8,,0.332,ci,ci3140775,2016-02-11T18:26:45.193Z,"2km NE of Granada Hills, California",earthquake,,0.476,,43,reviewed,ci,ci
+1994-01-17T16:19:24.480Z,34.345,-118.451,5.8,3.63,ml,0,86.6,,0.272,ci,ci3140777,2016-02-13T08:34:50.806Z,"7km N of Pacoima, California",earthquake,,,,51,reviewed,ci,ci
+1994-01-17T18:20:23.690Z,34.279,-118.466,11.279,3.5,ml,0,35.7,,0.282,ci,ci3140861,2016-02-12T19:58:01.602Z,"2km W of San Fernando, California",earthquake,,0.624,,43,reviewed,ci,ci
+1994-01-17T18:32:08.470Z,34.285,-118.505,2.809,3.78,ml,0,55.1,,0.269,ci,ci3140868,2016-02-12T07:09:27.709Z,"2km NNW of Granada Hills, California",earthquake,,0.74,,47,reviewed,ci,ci
+1994-01-17T18:51:08.230Z,34.337,-118.426,-0.4,3.51,ml,0,85.7,,0.248,ci,ci3140876,2016-02-13T05:59:40.026Z,"6km N of Pacoima, California",earthquake,,0.949,,45,reviewed,ci,ci
+1994-01-17T19:23:53.720Z,34.286,-118.58,5.859,3.58,ml,0,63.7,,0.378,ci,ci3141202,2016-02-12T17:22:31.754Z,"4km NNE of Chatsworth, California",earthquake,,,,30,reviewed,ci,ci
+1994-01-17T19:35:34.300Z,34.311,-118.456,2.14,3.97,ml,0,89.3,,0.29,ci,ci3140898,2016-02-12T07:09:29.284Z,"4km NNW of Pacoima, California",earthquake,,0.676,,50,reviewed,ci,ci
+1994-01-17T19:43:53.380Z,34.368,-118.637,13.341,4.05,ml,0,69,,0.279,ci,ci3141205,2016-02-12T14:47:49.528Z,"11km SSW of Valencia, California",earthquake,,0.328,,51,reviewed,ci,ci
+1994-01-17T19:58:48.800Z,34.37,-118.633,5.468,3.61,ml,0,68.4,,0.284,ci,ci3140915,2016-02-12T22:27:21.263Z,"11km SSW of Valencia, California",earthquake,,,,42,reviewed,ci,ci
+1994-01-17T20:02:05.890Z,34.409,-118.559,5.426,3.92,ml,0,87,,0.265,ci,ci3140926,2016-02-11T18:26:50.852Z,"5km W of Santa Clarita, California",earthquake,,,,50,reviewed,ci,ci
+1994-01-17T20:05:27.790Z,34.328,-118.518,5.811,3.79,ml,0,57,,0.282,ci,ci3140929,2016-02-13T00:59:37.867Z,"6km NNW of Granada Hills, California",earthquake,,,,51,reviewed,ci,ci
+1994-01-17T20:11:49.350Z,34.318,-118.499,2.001,3.74,ml,0,59.8,,0.309,ci,ci3140938,2016-02-13T08:35:06.583Z,"5km N of Granada Hills, California",earthquake,,1.619,,49,reviewed,ci,ci
+1994-01-17T20:17:50.020Z,34.294,-118.428,1.871,3.56,ml,0,67.3,,0.269,ci,ci2156602,2016-02-12T07:09:30.748Z,"2km NE of Pacoima, California",earthquake,,1.395,,48,reviewed,ci,ci
+1994-01-17T20:38:24.340Z,34.31,-118.458,2.281,3.6,ml,0,100.7,,0.201,ci,ci3141214,2016-02-11T23:46:28.587Z,"4km NNW of Pacoima, California",earthquake,,0.477,,21,reviewed,ci,ci
+1994-01-17T20:39:38.690Z,34.291,-118.482,2.681,3.72,ml,0,53,,0.327,ci,ci3141216,2016-02-13T00:59:39.351Z,"3km NE of Granada Hills, California",earthquake,,0.791,,47,reviewed,ci,ci
+1994-01-17T20:50:23.420Z,34.346,-118.492,5.811,3.68,ml,0,61.2,,0.3,ci,ci3141226,2016-02-13T08:35:08.179Z,"8km S of Santa Clarita, California",earthquake,,,,23,reviewed,ci,ci
+1994-01-17T22:07:42.470Z,34.345,-118.478,0.151,3.51,ml,0,53.3,,0.293,ci,ci3141230,2016-02-11T23:46:35.948Z,"8km NNW of Pacoima, California",earthquake,,0.378,,44,reviewed,ci,ci
+1994-01-17T22:11:05.950Z,34.259,-118.603,-0.281,3.52,ml,0,66.6,,0.285,ci,ci3141007,2016-02-13T05:59:48.254Z,"0km N of Chatsworth, California",earthquake,,0.795,,47,reviewed,ci,ci
+1994-01-17T22:19:23.950Z,34.365,-118.62,11.161,3.93,ml,0,67.2,,0.3,ci,ci3141233,2016-02-12T22:27:27.193Z,"11km SSW of Valencia, California",earthquake,,0.577,,44,reviewed,ci,ci
+1994-01-17T22:21:44.850Z,34.339,-118.463,-0.369,3.57,ml,0,51.9,,0.282,ci,ci3141238,2021-03-09T23:59:58.380Z,"7km NNW of Pacoima, California",earthquake,,0.649,,46,reviewed,ci,ci
+1994-01-17T22:24:33.000Z,34.339,-118.541,0.351,3.52,ml,0,92.2,,0.264,ci,ci3141012,2016-02-12T02:18:25.234Z,"8km NNW of Granada Hills, California",earthquake,,0.3,,47,reviewed,ci,ci
+1994-01-17T22:31:36.580Z,34.312,-118.461,5.861,3.73,mc,0,51.4,,0.258,ci,ci3186668,2016-02-11T18:26:55.060Z,"4km NNW of Pacoima, California",earthquake,,2.047,,126,reviewed,ci,ci
+1994-01-17T22:31:53.730Z,34.339,-118.442,5.733,4.12,ml,0,50.2,,0.329,ci,ci3141242,2016-02-12T19:58:08.289Z,"6km N of Pacoima, California",earthquake,,,,45,reviewed,ci,ci
+1994-01-17T23:36:55.840Z,34.346,-118.663,2.727,3.74,ml,0,126.7,,0.368,ci,ci3141350,2016-02-11T18:26:59.700Z,"11km NE of Simi Valley, California",earthquake,,1.534,,8,reviewed,ci,ci
+1994-01-17T23:49:25.370Z,34.343,-118.666,7.709,3.99,ml,0,45.3,,0.328,ci,ci3141062,2016-02-12T07:09:40.184Z,"10km NE of Simi Valley, California",earthquake,,1.467,,49,reviewed,ci,ci
+1994-01-18T00:01:27.820Z,34.339,-118.683,-0.698,3.54,ml,0,61.1,,0.315,ci,ci3141072,2016-02-11T18:27:03.331Z,"9km NE of Simi Valley, California",earthquake,,0.528,,34,reviewed,ci,ci
+1994-01-18T00:36:20.720Z,34.268,-118.482,12.413,3.94,ml,0,44.6,,0.282,ci,ci3141107,2016-02-12T07:09:43.030Z,"2km ESE of Granada Hills, California",earthquake,,0.349,,26,reviewed,ci,ci
+1994-01-18T00:39:35.030Z,34.379,-118.564,6.509,4.4,ml,0,49.1,,0.282,ci,ci3141108,2016-02-12T12:06:44.263Z,"7km SW of Santa Clarita, California",earthquake,,1.743,,21,reviewed,ci,ci
+1994-01-18T00:40:04.090Z,34.394,-118.543,-0.844,4.21,ml,0,96.8,,0.332,ci,ci2150850,2016-02-13T03:33:03.979Z,"4km SW of Santa Clarita, California",earthquake,,0.837,,24,reviewed,ci,ci
+1994-01-18T00:44:17.660Z,34.397,-118.695,13.723,3.56,mc,0,56.5,,0.331,ci,ci2152199,2016-02-12T09:36:10.345Z,"9km ESE of Piru, California",earthquake,,1.096,,5,reviewed,ci,ci
+1994-01-18T01:17:51.430Z,34.381,-118.705,11.454,3.57,ml,0,45.6,,0.299,ci,ci3141112,2016-02-12T12:06:46.224Z,"9km ESE of Piru, California",earthquake,,0.579,,23,reviewed,ci,ci
+1994-01-18T03:34:11.630Z,34.369,-118.646,10.654,3.5,ml,0,57.3,,0.309,ci,ci3141161,2016-02-13T00:59:57.644Z,"12km SW of Valencia, California",earthquake,,0.949,,43,reviewed,ci,ci
+1994-01-18T04:01:26.720Z,34.358,-118.623,0.146,4.26,ml,0,44.7,,0.323,ci,ci3141180,2016-02-11T21:12:40.582Z,"11km N of Chatsworth, California",earthquake,,0.584,,50,reviewed,ci,ci
+1994-01-18T04:31:19.720Z,34.364,-118.45,4.334,3.75,ml,0,50.9,,0.271,ci,ci3141207,2016-02-13T01:00:00.327Z,"8km SE of Santa Clarita, California",earthquake,,0.229,,52,reviewed,ci,ci
+1994-01-18T04:31:45.740Z,34.38,-118.438,5.417,3.61,mc,0,121.4,,0.335,ci,ci3162645,2016-02-13T08:35:29.285Z,"8km ESE of Santa Clarita, California",earthquake,,,,10,reviewed,ci,ci
+1994-01-18T04:43:27.600Z,34.301,-118.474,9.328,3.59,ml,0,37.8,,0.312,ci,ci3141208,2016-02-12T07:09:55.355Z,"4km WNW of Pacoima, California",earthquake,,0.52,,43,reviewed,ci,ci
+1994-01-18T05:19:02.550Z,34.352,-118.669,8.62,3.8,ml,0,98.2,,0.272,ci,ci3141258,2016-02-11T21:12:45.362Z,"11km NE of Simi Valley, California",earthquake,,0.936,,33,reviewed,ci,ci
+1994-01-18T05:49:43.440Z,34.3,-118.447,6.288,3.91,ml,0,89.5,,0.19,ci,ci2158412,2016-02-11T21:12:48.563Z,"2km NNW of Pacoima, California",earthquake,,2.7,,32,reviewed,ci,ci
+1994-01-18T06:29:02.200Z,34.298,-118.447,7.618,3.74,ml,0,50,,0.295,ci,ci3141294,2016-02-12T12:06:58.453Z,"2km NNW of Pacoima, California",earthquake,,1.103,,46,reviewed,ci,ci
+1994-01-18T07:23:56.020Z,34.333,-118.623,14.635,4.04,ml,0,44.4,,0.273,ci,ci3141341,2016-02-12T12:07:00.533Z,"9km NNW of Chatsworth, California",earthquake,,0.188,,47,reviewed,ci,ci
+1994-01-18T09:41:48.640Z,34.224,-118.505,18.076,3.71,ml,0,71.3,,0.232,ci,ci3141408,2016-02-11T21:12:58.598Z,"3km ESE of Northridge, California",earthquake,,0.432,,36,reviewed,ci,ci
+1994-01-18T11:35:09.900Z,34.218,-118.607,11.912,4.19,ml,0,65.9,,0.371,ci,ci3141570,2016-02-12T02:18:54.306Z,"2km N of Canoga Park, California",earthquake,,0.568,,41,reviewed,ci,ci
+1994-01-18T13:24:44.130Z,34.319,-118.558,1.542,4.32,ml,0,94.9,,0.256,ci,ci3141584,2016-02-13T06:00:23.127Z,"7km NW of Granada Hills, California",earthquake,,0.379,,42,reviewed,ci,ci
+1994-01-18T14:17:29.870Z,34.295,-118.491,11.465,3.52,ml,0,36.7,,0.363,ci,ci3141616,2016-02-13T01:00:23.469Z,"3km NNE of Granada Hills, California",earthquake,,0.363,,40,reviewed,ci,ci
+1994-01-18T15:01:52.270Z,34.369,-118.442,4.744,3.55,ml,0,66.4,,0.249,ci,ci3141587,2016-02-12T02:19:11.398Z,"8km SE of Santa Clarita, California",earthquake,,0.325,,44,reviewed,ci,ci
+1994-01-18T15:19:54.290Z,34.208,-118.605,8.522,3.91,ml,0,65.2,,0.345,ci,ci3141594,2016-02-12T17:23:13.899Z,"1km N of Canoga Park, California",earthquake,,1.21,,39,reviewed,ci,ci
+1994-01-18T15:51:44.870Z,34.245,-118.471,12.406,3.95,ml,0,50.6,,0.302,ci,ci3141615,2016-02-13T08:35:39.778Z,"3km NW of Panorama City, California",earthquake,,0.324,,45,reviewed,ci,ci
+1994-01-18T16:23:34.670Z,34.366,-118.573,0.737,3.87,ml,0,62.1,,0.31,ci,ci3141640,2016-02-12T07:10:14.528Z,"8km SW of Santa Clarita, California",earthquake,,0.333,,38,reviewed,ci,ci
+1994-01-18T18:03:55.670Z,34.334,-118.447,5.781,3.55,ml,0,66.9,,0.272,ci,ci3141679,2016-02-12T12:07:26.916Z,"6km N of Pacoima, California",earthquake,,1.003,,26,reviewed,ci,ci
+1994-01-19T01:26:54.110Z,34.307,-118.387,2.471,3.54,ml,0,45.5,,0.228,ci,ci3141906,2016-02-12T02:19:30.704Z,"4km NNW of Lake View Terrace, California",earthquake,,0.332,,51,reviewed,ci,ci
+1994-01-19T04:40:48.000Z,34.361,-118.571,2.258,4.34,ml,0,42.9,,0.338,ci,ci3142081,2016-02-13T08:35:51.746Z,"9km SW of Santa Clarita, California",earthquake,,0.234,,54,reviewed,ci,ci
+1994-01-19T04:43:14.570Z,34.366,-118.709,5.444,4.04,ml,0,46,,0.363,ci,ci3142082,2016-02-12T02:19:35.893Z,"10km SE of Piru, California",earthquake,,,,26,reviewed,ci,ci
+1994-01-19T05:14:58.570Z,34.293,-118.459,9.146,3.52,ml,0,56.2,,0.286,ci,ci3142007,2016-02-13T01:00:53.887Z,"2km WNW of Pacoima, California",earthquake,,0.646,,44,reviewed,ci,ci
+1994-01-19T07:14:06.190Z,34.287,-118.466,11.319,3.95,ml,0,36.2,,0.3,ci,ci3142074,2016-02-12T22:28:25.394Z,"2km WNW of San Fernando, California",earthquake,,0.308,,51,reviewed,ci,ci
+1994-01-19T09:13:10.900Z,34.304,-118.737,12.635,4.05,ml,0,47.7,,0.277,ci,ci3142087,2016-02-13T03:34:13.933Z,"4km N of Simi Valley, California",earthquake,,0.31,,50,reviewed,ci,ci
+1994-01-19T14:46:35.200Z,34.292,-118.466,5.809,3.88,ml,0,51.5,,0.26,ci,ci3142230,2016-02-11T21:13:37.204Z,"3km WNW of San Fernando, California",earthquake,,2.512,,48,reviewed,ci,ci
+1994-01-19T15:03:47.550Z,34.295,-118.46,8.138,3.63,ml,0,51.1,,0.3,ci,ci3142210,2016-02-12T22:28:33.918Z,"2km WNW of Pacoima, California",earthquake,,0.673,,48,reviewed,ci,ci
+1994-01-19T19:50:08.960Z,34.281,-118.45,9.655,3.7,ml,0,54.8,,0.212,ci,ci3142322,2016-02-13T06:01:38.480Z,"1km W of San Fernando, California",earthquake,,0.674,,47,reviewed,ci,ci
+1994-01-19T22:27:31.230Z,42.2861667,-121.9476667,-0.723,4.3,md,13,159,,0.12,uw,uw10334318,2016-07-24T00:01:45.910Z,"15 km WNW of Klamath Falls, Oregon",earthquake,0.38,0.52,0.05,3,reviewed,uw,uw
+1994-01-20T05:58:24.590Z,34.383,-118.699,10.272,3.56,ml,0,75.3,,0.263,ci,ci3142819,2016-02-12T02:20:22.199Z,"9km ESE of Piru, California",earthquake,,0.761,,22,reviewed,ci,ci
+1994-01-20T06:58:27.140Z,34.36,-118.708,12.73,3.85,ml,0,46.1,,0.289,ci,ci3142821,2016-02-11T23:48:05.697Z,"10km SE of Piru, California",earthquake,,0.255,,21,reviewed,ci,ci
+1994-01-20T07:22:40.480Z,34.328,-118.528,0.853,3.81,ml,0,26.8,,0.304,ci,ci3142823,2016-02-12T12:08:18.782Z,"7km NNW of Granada Hills, California",earthquake,,0.256,,18,reviewed,ci,ci
+1994-01-20T15:41:33.200Z,40.496,-124.828,21.712,4.2,ml,0,0,,0,ci,ci3142868,2016-02-12T07:11:16.020Z,"48km W of Ferndale, California",earthquake,,,,0,reviewed,ci,ci
+1994-01-20T15:42:33.130Z,40.5131667,-124.774,15.684,4.4,mw,97,244,0.3351,0.1,nc,nc392028,2016-12-21T21:48:52.180Z,"43 km W of Ferndale, California",earthquake,0.53,0.92,,3,reviewed,nc,nc
+1994-01-21T18:39:47.080Z,34.297,-118.479,11.53,4,ml,0,76.4,,0.284,ci,ci3159009,2016-02-13T06:02:37.152Z,"4km NE of Granada Hills, California",earthquake,,1.61,,4,reviewed,ci,ci
+1994-01-21T18:42:28.770Z,34.31,-118.474,7.529,4.25,ml,0,47.1,,0.343,ci,ci3143541,2016-02-13T08:37:11.593Z,"4km NW of Pacoima, California",earthquake,,0.761,,17,reviewed,ci,ci
+1994-01-21T18:52:44.240Z,34.302,-118.452,7.303,4.31,ml,0,36.2,,0.354,ci,ci3143546,2016-02-12T14:50:01.045Z,"2km NNW of Pacoima, California",earthquake,,0.474,,15,reviewed,ci,ci
+1994-01-21T18:53:44.570Z,34.298,-118.458,7.363,4.32,ml,0,36.4,,0.287,ci,ci3143547,2016-02-13T06:02:38.699Z,"2km NW of Pacoima, California",earthquake,,0.549,,38,reviewed,ci,ci
+1994-01-21T18:57:19.350Z,34.292,-118.474,8.637,3.54,ml,0,57.6,,0.265,ci,ci3143556,2016-02-12T09:37:57.009Z,"3km NE of Granada Hills, California",earthquake,,0.39,,44,reviewed,ci,ci
+1994-01-23T08:41:41.780Z,34.293,-118.46,7.91,3.74,ml,0,26.7,,0.306,ci,ci3144539,2016-02-13T08:37:52.771Z,"2km WNW of Pacoima, California",earthquake,,0.515,,45,reviewed,ci,ci
+1994-01-23T08:55:08.660Z,34.3,-118.428,5.693,4.07,ml,0,25.7,,0.338,ci,ci3144303,2016-02-12T02:22:13.120Z,"2km NNE of Pacoima, California",earthquake,,0.636,,47,reviewed,ci,ci
+1994-01-24T02:41:02.680Z,34.253,-118.474,12.86,3.56,ml,0,31.1,,0.339,ci,ci3145129,2016-02-12T14:51:35.250Z,"3km SE of Granada Hills, California",earthquake,,0.14,,46,reviewed,ci,ci
+1994-01-24T05:50:24.340Z,34.361,-118.628,11.573,4.3,ml,0,38.6,,0.314,ci,ci3145168,2016-02-12T09:39:03.703Z,"12km SSW of Valencia, California",earthquake,,0.117,,46,reviewed,ci,ci
+1994-01-24T05:54:21.070Z,34.364,-118.627,10.333,4.2,ml,0,38.9,,0.292,ci,ci3145171,2016-02-12T07:12:41.493Z,"11km SSW of Valencia, California",earthquake,,0.152,,48,reviewed,ci,ci
+1994-01-25T03:36:30.450Z,34.326,-118.588,11.349,3.51,mc,0,66.9,,0.296,ci,ci3187660,2016-02-11T21:16:03.936Z,"8km N of Chatsworth, California",earthquake,,1.256,,1,reviewed,ci,ci
+1994-01-26T12:28:47.230Z,34.303,-118.47,9.73,3.74,ml,0,25.5,,0.367,ci,ci3146149,2016-02-13T01:04:38.636Z,"4km NW of Pacoima, California",earthquake,,0.219,,48,reviewed,ci,ci
+1994-01-26T17:09:22.840Z,34.373,-118.517,0.56,3.51,ml,0,27.6,,0.298,ci,ci3146233,2016-02-12T07:13:25.780Z,"5km SSW of Santa Clarita, California",earthquake,,0.192,,51,reviewed,ci,ci
+1994-01-28T20:09:53.430Z,34.375,-118.494,0.19,4.21,ml,0,26.5,,0.322,ci,ci3146983,2016-02-13T08:39:39.515Z,"5km SSE of Santa Clarita, California",earthquake,,0.184,,27,reviewed,ci,ci
+1994-01-28T20:11:05.150Z,34.374,-118.501,-0.37,3.88,ml,0,20.2,,0.345,ci,ci3147036,2016-02-11T23:52:04.995Z,"5km S of Santa Clarita, California",earthquake,,0.243,,18,reviewed,ci,ci
+1994-01-29T12:16:56.350Z,34.278,-118.611,2.326,4.33,ml,0,32.6,,0.292,ci,ci3147259,2016-02-12T07:14:19.009Z,"2km NNW of Chatsworth, California",earthquake,,0.082,,25,reviewed,ci,ci
+1994-01-30T10:54:41.370Z,34.322,-118.542,7.019,3.72,mc,0,126.6,,0.292,ci,ci3182276,2016-02-12T12:13:08.525Z,"7km NNW of Granada Hills, California",earthquake,,2.11,,2,reviewed,ci,ci
+1994-02-01T07:40:19.990Z,34.234,-118.616,3.404,3.62,ml,0,36.9,,0.303,ci,ci3148411,2016-02-12T07:14:53.643Z,"3km SSW of Chatsworth, California",earthquake,,0.101,,59,reviewed,ci,ci
+1994-02-01T08:01:51.290Z,37.2848333,-118.345,7.369,3.9,mw,32,143,0.09369,0.04,nc,nc393208,2016-12-21T23:08:31.170Z,"3 km E of Wilkerson, California",earthquake,0.36,0.79,,4,reviewed,nc,nc
+1994-02-02T11:24:37.880Z,34.293,-118.61,0.397,3.75,ml,0,67.7,,0.257,ci,ci3148720,2016-02-13T01:06:16.075Z,"4km N of Chatsworth, California",earthquake,,0.154,,54,reviewed,ci,ci
+1994-02-03T16:23:35.370Z,34.3,-118.44,8.59,3.95,ml,0,39.3,,0.268,ci,ci3149105,2016-02-13T03:39:42.108Z,"2km N of Pacoima, California",earthquake,,0.328,,47,reviewed,ci,ci
+1994-02-04T00:10:08.560Z,36.486,-116.903,4.912,4.04,ml,0,183.7,,0.342,ci,ci3149235,2016-02-12T12:14:09.934Z,"6km NW of Furnace Creek, California",earthquake,,,,71,reviewed,ci,ci
+1994-02-05T08:51:39.250Z,34.413,-118.68,11.05,3.69,ml,0,73.9,,0.538,ci,ci3149924,2016-02-11T18:33:55.769Z,"10km SSW of Castaic, California",earthquake,,0.668,,49,reviewed,ci,ci
+1994-02-06T13:19:27.020Z,34.292,-118.476,9.004,4.09,ml,0,25.9,,0.354,ci,ci3150210,2016-02-13T06:07:26.066Z,"3km NE of Granada Hills, California",earthquake,,0.211,,51,reviewed,ci,ci
+1994-02-06T13:21:45.790Z,34.291,-118.476,7.86,3.57,ml,0,25.9,,0.372,ci,ci3150211,2016-02-12T17:29:35.692Z,"3km NE of Granada Hills, California",earthquake,,0.336,,24,reviewed,ci,ci
+1994-02-11T14:07:53.070Z,34.335,-118.484,4.404,3.69,ml,0,19.5,,0.299,ci,ci3151277,2016-02-12T07:16:58.214Z,"7km NW of Pacoima, California",earthquake,,0.069,,53,reviewed,ci,ci
+1994-02-18T09:13:28.370Z,34.236,-118.576,16.031,3.72,ml,0,33.1,,0.313,ci,ci3153233,2016-02-13T01:09:46.566Z,"3km SE of Chatsworth, California",earthquake,,0.144,,57,reviewed,ci,ci
+1994-02-23T06:58:08.790Z,36.2931667,-120.3503333,13.558,3.5,mw,85,63,0.04414,0.1,nc,nc395417,2016-12-22T01:01:25.460Z,"17 km N of Coalinga, California",earthquake,0.16,0.32,,2,reviewed,nc,nc
+1994-02-25T12:59:12.590Z,34.357,-118.48,0.527,4.03,ml,0,21.5,,0.315,ci,ci3155150,2016-02-12T20:07:43.481Z,"7km SSE of Santa Clarita, California",earthquake,,0.11,,60,reviewed,ci,ci
+1994-02-25T13:56:13.770Z,34.321,-118.422,2.858,3.7,ml,0,28.4,,0.285,ci,ci3155156,2016-02-11T21:23:34.512Z,"4km NNE of Pacoima, California",earthquake,,0.09,,62,reviewed,ci,ci
+1994-03-01T02:45:59.190Z,36.6398333,-121.2535,6.21,3.7,mw,79,40,0.03153,0.05,nc,nc395840,2016-12-22T01:27:11.610Z,"17 km SSE of Tres Pinos, California",earthquake,0.1,0.26,,3,reviewed,nc,nc
+1994-03-03T17:27:58.440Z,32.303,-115.251,5.987,3.55,ml,0,250.1,0.3935,0.273,ci,ci3156224,2016-02-11T18:38:21.006Z,"8km SW of Delta, B.C., MX",earthquake,,,,8,reviewed,ci,ci
+1994-03-07T09:11:36.390Z,34.622,-116.606,4.484,3.69,ml,0,90.8,,0.211,ci,ci3157117,2016-02-12T14:59:51.377Z,"39km ENE of Lucerne Valley, California",earthquake,,,,66,reviewed,ci,ci
+1994-03-07T16:49:12.900Z,38.838,-119.701,3,4,ml,,,,,us,usp00069ch,2016-02-12T04:57:49.051Z,"5 km WSW of Carter Springs, Nevada",earthquake,,,,,reviewed,brk,brk
+1994-03-24T06:32:57.700Z,36.652,-116.188,5,3.9,ml,,,,0.9,us,usp0006a37,2016-02-12T17:37:06.989Z,"47 km W of Indian Springs, Nevada",earthquake,,,,,reviewed,us,gs$
+1994-03-31T19:59:59.750Z,36.1838333,-120.3068333,11.367,4.2,mw,57,110,0.07207,0.05,nc,nc399369,2016-12-22T03:31:24.070Z,"6 km NE of Coalinga, California",earthquake,0.16,0.3,,4,reviewed,nc,nc
+1994-03-31T20:02:29.660Z,36.1781667,-120.2968333,10.927,4.2,mw,52,60,0.08018,0.05,nc,nc399484,2016-12-22T03:31:41.590Z,"7 km NE of Coalinga, California",earthquake,0.15,0.26,,4,reviewed,nc,nc
+1994-04-01T07:36:38.280Z,36.1883333,-120.2838333,10.357,3.76,md,64,62,0.07748,0.06,nc,nc399423,2016-12-22T03:33:48.470Z,"8 km NE of Coalinga, California",earthquake,0.14,0.3,0.08,189,reviewed,nc,nc
+1994-04-06T07:26:01.230Z,34.477,-116.515,7.38,3.71,ml,0,82.3,,0.185,ci,ci3162056,2016-02-12T12:22:12.078Z,"39km NE of Big Bear City, California",earthquake,,1.37,,63,reviewed,ci,ci
+1994-04-07T04:19:28.630Z,34.333,-118.466,3.769,3.5,ml,0,25.9,,0.291,ci,ci3162175,2016-02-12T17:39:00.445Z,"6km NNW of Pacoima, California",earthquake,,0.076,,52,reviewed,ci,ci
+1994-04-08T17:53:31.620Z,34.465,-118.955,2.968,3.57,ml,0,45,,0.344,ci,ci3162465,2016-02-13T03:48:21.776Z,"8km NNW of Fillmore, California",earthquake,,0.177,,65,reviewed,ci,ci
+1994-04-13T20:41:36.510Z,42.2455,-121.9646667,5.925,3.5,md,13,84,,0.09,uw,uw10344188,2016-07-24T00:13:44.810Z,"15 km W of Klamath Falls, Oregon",earthquake,0.347,0.52,0.04,3,reviewed,uw,uw
+1994-04-21T16:37:15.360Z,36.2968333,-120.4305,9.428,4.2,mw,60,80,0.06306,0.1,nc,nc400865,2016-12-22T04:35:20.230Z,"18 km NNW of Coalinga, California",earthquake,0.16,0.29,,3,reviewed,nc,nc
+1994-04-24T19:06:39.230Z,36.5195,-121.0218333,9.135,3.79,md,90,45,0.04414,0.13,nc,nc400986,2016-12-22T04:43:37.330Z,"29 km ENE of Soledad, California",earthquake,0.18,0.29,0.09,198,reviewed,nc,nc
+1994-04-27T12:33:10.100Z,34.248,-118.745,15.099,3.55,ml,0,30,,0.254,ci,ci3165177,2016-02-13T08:52:02.161Z,"3km SSW of Simi Valley, California",earthquake,,0.17,,44,reviewed,ci,ci
+1994-05-04T04:09:12.440Z,34.326,-118.462,4.659,3.74,ml,0,22.9,,0.291,ci,ci3166049,2016-02-12T15:06:06.418Z,"5km NNW of Pacoima, California",earthquake,,0.069,,46,reviewed,ci,ci
+1994-05-16T08:40:46.790Z,34.33,-118.618,13.905,3.83,ml,0,19.6,,0.262,ci,ci3167759,2016-02-12T15:07:23.802Z,"8km N of Chatsworth, California",earthquake,,0.084,,59,reviewed,ci,ci
+1994-05-19T06:12:44.470Z,34.323,-118.437,7.447,3.65,ml,0,23.4,,0.319,ci,ci3168172,2016-02-12T00:06:44.388Z,"4km N of Pacoima, California",earthquake,,0.282,,58,reviewed,ci,ci
+1994-05-19T16:45:15.490Z,36.5985,-121.1975,7.143,4,mw,84,35,0.02432,0.07,nc,nc402450,2016-12-22T05:56:55.480Z,"22 km NNE of Soledad, California",earthquake,0.12,0.29,,3,reviewed,nc,nc
+1994-05-25T12:56:57.050Z,34.312,-118.393,6.228,4.4,ml,0,23.8,,0.285,ci,ci3169078,2016-02-12T07:28:34.992Z,"5km NNW of Lake View Terrace, California",earthquake,,0.348,,52,reviewed,ci,ci
+1994-05-28T17:15:12.330Z,34.355,-118.682,11.86,3.58,ml,0,26.1,,0.268,ci,ci3169586,2016-02-11T21:33:59.734Z,"11km NNE of Simi Valley, California",earthquake,,0.256,,50,reviewed,ci,ci
+1994-06-02T03:27:14.450Z,34.277,-118.457,10.608,3.75,ml,0,25,,0.301,ci,ci3170087,2016-02-13T03:53:20.240Z,"2km WSW of San Fernando, California",earthquake,,0.181,,57,reviewed,ci,ci
+1994-06-11T14:23:00.040Z,36.5696667,-121.0561667,8.822,3.58,md,84,43,0.01622,0.13,nc,nc404001,2016-12-22T07:06:53.030Z,"29 km ENE of Soledad, California",earthquake,0.16,0.26,0.09,131,reviewed,nc,nc
+1994-06-15T05:59:48.630Z,34.311,-118.398,6.618,4.13,ml,0,27.3,,0.347,ci,ci3172383,2016-02-12T02:41:17.345Z,"5km NE of Pacoima, California",earthquake,,0.337,,55,reviewed,ci,ci
+1994-06-19T09:36:28.290Z,40.2075,-121.3453333,1.982,3.56,md,26,151,0.07928,0.06,nc,nc30051261,2016-12-22T07:29:32.780Z,"12 km WSW of Lake Almanor West, California",earthquake,0.25,1.12,0.13,52,reviewed,nc,nc
+1994-06-22T04:10:04.680Z,39.147,-119.589,5,3.6,ml,,,,1,us,usp0006ent,2016-02-13T06:22:58.105Z,"10 km S of Dayton, Nevada",earthquake,,,,,reviewed,us,brk
+1994-06-26T08:42:50.310Z,37.9151667,-122.2851667,6.101,4,mw,86,24,0.04685,0.07,nc,nc30051723,2016-12-22T07:54:23.920Z,"0 km NW of Kensington, California",earthquake,0.1,0.28,,4,reviewed,nc,nc
+1994-06-29T07:34:35.210Z,34.273,-116.411,0.07,3.53,ml,0,44.9,,0.199,ci,ci3174154,2016-02-11T18:52:12.201Z,"18km N of Yucca Valley, California",earthquake,,0.321,,70,reviewed,ci,ci
+1994-07-01T17:57:51.510Z,36.663,-116.317,5,3.6,ml,,,,0.6,us,usp0006f1v,2016-04-01T19:42:02.578Z,"47 km SE of Beatty, Nevada",earthquake,,,,,reviewed,us,gs$
+1994-07-02T13:43:27.510Z,40.3001667,-124.4041667,8.586,3.9,mw,20,234,0.09009,0.08,nc,nc30052095,2016-12-22T08:14:16.730Z,"32 km SW of Scotia, California",earthquake,0.51,0.3,,4,reviewed,nc,nc
+1994-07-03T23:42:38.460Z,37.905,-118.206,5,3.6,ml,,,,0.8,us,usp0006f51,2016-02-12T00:10:33.257Z,"25 km ENE of Benton, California",earthquake,,,,,reviewed,us,brk
+1994-07-11T06:49:15.580Z,34.256,-118.692,15.058,3.79,ml,0,34.1,,0.281,ci,ci3175511,2016-02-13T08:58:33.696Z,"5km ESE of Simi Valley, California",earthquake,,0.071,,36,reviewed,ci,ci
+1994-07-11T06:50:49.690Z,34.26,-118.692,15.198,3.75,ml,0,27,,0.29,ci,ci3175686,2016-02-11T18:53:25.693Z,"4km ESE of Simi Valley, California",earthquake,,0.064,,41,reviewed,ci,ci
+1994-07-25T23:18:21.330Z,35.742,-117.053,5.173,3.55,ml,0,187.7,0.3346,0.222,ci,ci3177642,2016-02-12T15:13:38.746Z,"30km E of Trona, California",earthquake,,,,64,reviewed,ci,ci
+1994-07-30T23:19:53.490Z,40.541,-124.0541667,22.006,3.53,md,17,127,0.1333,0.08,nc,nc30053897,2016-12-22T09:47:46.280Z,"3 km ESE of Hydesville, California",earthquake,0.32,0.5,0.1,68,reviewed,nc,nc
+1994-08-07T15:10:25.960Z,33.992,-116.274,6.225,3.95,ml,0,25,,0.163,ci,ci3179522,2016-02-12T02:46:12.623Z,"16km SSE of Joshua Tree, California",earthquake,,0.986,,64,reviewed,ci,ci
+1994-08-07T23:43:32.880Z,33.992,-116.274,6.865,3.6,ml,0,25,,0.197,ci,ci3179575,2016-02-12T07:34:30.042Z,"16km SSE of Joshua Tree, California",earthquake,,0.641,,65,reviewed,ci,ci
+1994-08-09T12:47:54.250Z,40.3298333,-124.7036667,13.996,4.16,md,49,235,0.3135,0.06,nc,nc30054657,2016-12-22T10:38:43.580Z,"46 km SW of Ferndale, California",earthquake,0.69,0.54,0.15,85,reviewed,nc,nc
+1994-08-13T19:51:03.490Z,32.792,-118.408,5.842,3.65,ml,0,202.5,,0.447,ci,ci3180400,2016-02-11T18:56:38.755Z,"7km WSW of San Clemente Is. (SE tip), California",earthquake,,,,57,reviewed,ci,ci
+1994-08-15T08:07:32.860Z,33.812,-116.201,6.315,3.82,ml,0,24,,0.213,ci,ci3180612,2016-02-12T05:11:55.415Z,"10km N of Indio, California",earthquake,,0.404,,65,reviewed,ci,ci
+1994-08-21T12:52:40.730Z,34.592,-116.617,2.75,3.58,ml,0,56.6,,0.169,ci,ci3181488,2016-02-13T09:02:21.962Z,"36km ENE of Lucerne Valley, California",earthquake,,0.368,,63,reviewed,ci,ci
+1994-08-28T01:22:36.640Z,36.8125,-121.2018333,7.041,3.9,mw,92,59,0.07748,0.07,nc,nc30056040,2016-12-22T12:02:08.410Z,"10 km ENE of Tres Pinos, California",earthquake,0.15,0.3,,4,reviewed,nc,nc
+1994-08-28T12:20:44.230Z,34.791,-116.296,3.416,3.64,ml,0,127.6,,0.184,ci,ci3182414,2016-02-12T15:16:23.722Z,"15km WNW of Ludlow, California",earthquake,,0.481,,65,reviewed,ci,ci
+1994-08-29T05:09:24.740Z,38.8191667,-122.8225,0.93,3.83,mw,57,31,0.02432,0.06,nc,nc30056092,2016-12-22T12:06:50.970Z,"8 km W of Cobb, California",earthquake,0.11,0.28,,9,reviewed,nc,nc
+1994-09-07T19:09:59.660Z,37.5241667,-121.2566667,1.492,3.9,mw,114,63,0.0955,0.13,nc,nc30056792,2016-12-22T13:05:23.450Z,"5 km WSW of Westley, California",earthquake,0.17,1.61,,3,reviewed,nc,nc
+1994-09-12T00:16:59.620Z,33.764,-116.952,14.09,3.52,ml,0,18.6,,0.239,ci,ci3184085,2016-02-12T00:16:41.295Z,"2km SSE of San Jacinto, California",earthquake,,0.104,,60,reviewed,ci,ci
+1994-09-12T12:37:24.280Z,38.755,-119.683,0.8,3.9,ml,,,,,us,usp0006j9d,2016-02-12T02:49:19.962Z,"10 km NE of Markleeville, California",earthquake,,,,,reviewed,nc,gs$
+1994-09-12T12:40:35.770Z,38.796,-119.695,5.5,3.9,ml,,,,,us,usp0006j9e,2016-02-12T22:57:20.718Z,"8 km SSW of Carter Springs, Nevada",earthquake,,,,,reviewed,nc,gs$
+1994-09-12T12:45:42.450Z,38.863,-119.642,5,3.5,md,,,,1,us,usp0006j9f,2014-11-07T00:56:15.491Z,"0 km NNW of Carter Springs, Nevada",earthquake,,,,,reviewed,us,gm$
+1994-09-12T12:57:37.870Z,38.7415,-119.722,1.002,3.78,md,51,189,0.7586,0.08,nc,nc30057109,2016-12-22T13:33:43.690Z,"California-Nevada border region",earthquake,0.27,0.53,0.14,74,reviewed,nc,nc
+1994-09-12T13:15:15.380Z,38.7608333,-119.7375,-1.228,3.59,md,50,189,0.7441,0.11,nc,nc30057112,2016-12-22T13:34:09.340Z,"7 km E of Alpine Village, California",earthquake,0.33,0.62,0.17,77,reviewed,nc,nc
+1994-09-12T13:15:25.610Z,38.7131667,-119.7896667,3.148,3.61,md,8,267,0.7099,0.21,nc,nc30057543,2016-12-22T13:34:18.055Z,"2 km NNW of Markleeville, California",earthquake,4.78,16.1,0.29,5,reviewed,nc,nc
+1994-09-12T14:24:22.420Z,38.741,-119.679,0,4,md,,,,,us,usp0006j9z,2016-02-12T12:37:11.496Z,"10 km ENE of Markleeville, California",earthquake,,,,,reviewed,nc,gm/
+1994-09-12T15:00:31.420Z,38.801,-119.712,12.9,3.5,ml,,,,,us,usp0006ja5,2016-02-13T09:04:05.280Z,"7 km E of Mesa Vista, California",earthquake,,,,,reviewed,nc,gs$
+1994-09-12T15:03:07.650Z,38.7651667,-119.7228333,-1.009,3.5,mw,63,189,0.755,0.07,nc,nc30057135,2016-12-22T13:36:12.540Z,"7 km SE of Mesa Vista, California",earthquake,0.27,0.45,,2,reviewed,nc,nc
+1994-09-12T16:09:51.460Z,38.6568333,-120.0906667,34.095,3.85,md,8,295,0.5036,0.5,nc,nc1216171,2016-12-22T13:37:10.267Z,"5 km SSW of Kirkwood, California",earthquake,20.74,2.69,,1,reviewed,nc,nc
+1994-09-12T16:13:58.520Z,38.7675,-119.725,-1.258,3.5,mw,32,179,0.7532,0.14,nc,nc30057140,2016-12-22T13:37:33.250Z,"7 km SE of Mesa Vista, California",earthquake,0.6,0.88,,2,reviewed,nc,nc
+1994-09-12T16:30:22.780Z,38.805,-119.7521667,-0.902,3.62,md,10,293,0.7297,0.1,nc,nc1216174,2016-12-22T13:38:04.785Z,"3 km E of Mesa Vista, California",earthquake,5.82,2.62,0.39,15,reviewed,nc,nc
+1994-09-12T17:14:02.750Z,38.805,-119.701,8,4,ml,,,,,us,usp0006jah,2016-02-11T21:43:55.311Z,"8 km SW of Carter Springs, Nevada",earthquake,,,,,reviewed,nc,gs$
+1994-09-12T19:03:06.290Z,38.798,-119.708,0,3.5,ml,,,,,us,usp0006jas,2016-02-11T21:43:56.560Z,"7 km E of Mesa Vista, California",earthquake,,,,,reviewed,nc,gs$
+1994-09-12T23:29:51.530Z,38.7265,-119.7575,-1.119,3.55,md,95,166,0.7324,0.5,nc,nc30057213,2016-12-22T13:43:09.360Z,"4 km NNE of Markleeville, California",earthquake,0.81,1.26,0.1,93,reviewed,nc,nc
+1994-09-13T00:03:31.670Z,38.7695,-119.7208333,-1.248,3.65,md,45,198,0.7568,0.04,nc,nc30057224,2016-12-22T13:44:15.840Z,"7 km ESE of Mesa Vista, California",earthquake,0.3,0.48,0.11,92,reviewed,nc,nc
+1994-09-13T00:12:29.800Z,38.7711667,-119.7178333,3.562,3.81,md,65,188,0.7586,0.08,nc,nc30058518,2016-12-22T13:44:58.000Z,"7 km ESE of Mesa Vista, California",earthquake,0.24,0.56,0.14,122,reviewed,nc,nc
+1994-09-13T01:37:00.200Z,38.7598333,-119.7356667,-0.083,3.8,mw,68,189,0.7459,0.07,nc,nc30057236,2016-12-22T13:45:46.640Z,"7 km ESE of Alpine Village, California",earthquake,0.26,0.65,,2,reviewed,nc,nc
+1994-09-13T03:43:43.110Z,38.76,-119.747,9.4,3.6,md,,,,,us,usp0006jc1,2016-02-12T20:27:25.126Z,"6 km ESE of Alpine Village, California",earthquake,,,,,reviewed,nc,gm/
+1994-09-13T05:30:23.820Z,38.7673333,-119.7168333,5.321,3.52,md,53,193,0.7604,0.05,nc,nc30057270,2016-12-22T13:48:24.500Z,"8 km ESE of Mesa Vista, California",earthquake,0.27,0.68,0.1,97,reviewed,nc,nc
+1994-09-13T06:15:44.400Z,38.7695,-119.7146667,-1.099,4.2,mw,226,172,0.7613,0.3,nc,nc30057278,2016-12-22T13:49:10.790Z,"8 km ESE of Mesa Vista, California",earthquake,0.31,0.42,,2,reviewed,nc,nc
+1994-09-13T07:05:47.270Z,38.804,-119.709,0,3.5,ml,,,,,us,usp0006jce,2016-02-12T12:37:17.731Z,"7 km E of Mesa Vista, California",earthquake,,,,,reviewed,nc,gs$
+1994-09-13T07:33:41.710Z,38.7968333,-119.7323333,2.647,3.5,mw,23,203,0.7459,0.11,nc,nc30058631,2016-12-22T13:50:02.310Z,"5 km ESE of Mesa Vista, California",earthquake,0.62,5.02,,2,reviewed,nc,nc
+1994-09-13T11:49:58.690Z,38.762,-119.677,0,3.9,ml,,,,,us,usp0006jd2,2016-02-12T02:49:28.302Z,"11 km ESE of Mesa Vista, California",earthquake,,,,,reviewed,nc,gs$
+1994-09-13T13:51:55.270Z,38.7775,-119.7636667,-1.099,3.52,md,76,175,0.7225,0.4,nc,nc30057319,2016-12-22T13:52:08.440Z,"4 km SE of Mesa Vista, California",earthquake,0.71,1.03,0.12,79,reviewed,nc,nc
+1994-09-13T21:22:38.210Z,38.772,-119.803,0,3.9,mb,,,,,us,usp0006je1,2016-02-12T12:37:22.688Z,"1 km E of Alpine Village, California",earthquake,,,,1,reviewed,nc,us
+1994-09-14T06:16:16.030Z,38.763,-119.6745,-1.13,3.5,mw,27,251,0.7937,0.13,nc,nc30057482,2016-12-22T13:57:41.330Z,"11 km SSW of Carter Springs, Nevada",earthquake,1.38,0.95,,2,reviewed,nc,nc
+1994-09-15T00:45:27.120Z,38.7588333,-119.7216667,0.168,3.77,md,36,189,0.7568,0.08,nc,nc1216255,2016-12-22T14:03:19.700Z,"8 km SE of Mesa Vista, California",earthquake,0.49,4.53,0.1,135,reviewed,nc,nc
+1994-09-15T07:54:52.510Z,38.746,-119.643,5.9,3.9,ml,,,,,us,usp0006jg2,2016-02-11T18:59:58.903Z,"10 km WNW of Topaz Lake, Nevada",earthquake,,,,,reviewed,nc,gs$
+1994-09-16T09:54:45.970Z,38.7733333,-119.7243333,-0.881,3.65,md,91,192,0.7541,0.15,nc,nc30057732,2016-12-22T14:14:13.150Z,"7 km ESE of Mesa Vista, California",earthquake,0.31,0.4,0.1,126,reviewed,nc,nc
+1994-09-17T02:59:13.350Z,38.7425,-119.7353333,-0.489,3.5,mw,82,187,0.7477,0.1,nc,nc30057808,2016-12-22T14:17:25.860Z,"6 km NE of Markleeville, California",earthquake,0.28,0.56,,2,reviewed,nc,nc
+1994-09-17T12:36:18.090Z,38.7366667,-119.7241667,-1.441,3.7,mw,98,185,0.7577,0.14,nc,nc30057861,2016-12-22T14:18:57.980Z,"6 km NE of Markleeville, California",earthquake,0.28,0.43,,2,reviewed,nc,nc
+1994-09-19T07:25:26.780Z,38.826,-119.567,5,4,ml,,,,0.9,us,usp0006jpa,2016-02-13T09:04:46.737Z,"7 km ESE of Carter Springs, Nevada",earthquake,,,,,reviewed,us,brk
+1994-09-19T14:06:06.540Z,38.7488333,-119.7431667,-1.441,3.86,md,135,170,0.7414,0.18,nc,nc30058119,2016-12-22T14:29:21.940Z,"6 km NNE of Markleeville, California",earthquake,0.26,0.38,0.08,174,reviewed,nc,nc
+1994-09-20T03:17:47.830Z,38.775,-119.558,0,4.2,ml,,,,,us,usp0006jqu,2016-02-12T07:37:55.457Z,"6 km NW of Topaz Ranch Estates, Nevada",earthquake,,,,,reviewed,nc,brk
+1994-09-20T03:37:21.090Z,38.739,-119.669,0,4.1,ml,,,,,us,usp0006jqv,2016-02-13T04:04:22.188Z,"11 km ENE of Markleeville, California",earthquake,,,,,reviewed,nc,brk
+1994-09-20T03:45:13.360Z,38.748,-119.651,0.4,3.9,ml,,,,,us,usp0006jqx,2016-02-11T21:44:35.585Z,"10 km WNW of Topaz Lake, Nevada",earthquake,,,,,reviewed,nc,brk
+1994-09-20T05:17:19.080Z,38.755,-119.633,1.3,4.2,mb,,,,,us,usp0006jr0,2016-02-12T17:54:55.752Z,"10 km NW of Topaz Lake, Nevada",earthquake,,,,1,reviewed,nc,us
+1994-09-20T05:19:43.500Z,38.74,-119.6313333,-1.042,3.58,md,37,196,0.7739,0.05,nc,nc30058273,2016-12-22T14:32:28.510Z,"9 km WNW of Topaz Lake, Nevada",earthquake,0.52,0.78,0.17,40,reviewed,nc,nc
+1994-09-20T15:38:36.550Z,38.739,-119.646,2,4.2,mb,,,,,us,usp0006js0,2016-02-12T05:14:50.933Z,"10 km WNW of Topaz Lake, Nevada",earthquake,,,,1,reviewed,nc,us
+1994-09-20T15:46:34.070Z,38.734,-119.6308333,0.186,3.72,md,54,199,0.7685,0.06,nc,nc30058257,2016-12-22T14:37:27.160Z,"8 km WNW of Topaz Lake, Nevada",earthquake,0.27,0.56,0.16,92,reviewed,nc,nc
+1994-09-21T06:51:42.800Z,38.759,-119.726,-1.121,3.6,mw,92,186,0.7505,0.13,nc,nc30058323,2016-12-22T14:41:00.010Z,"California-Nevada border region",earthquake,0.32,0.4,,2,reviewed,nc,nc
+1994-09-21T08:58:53.900Z,38.7125,-119.765,-1.161,3.64,md,108,164,0.6955,0.44,nc,nc1216389,2016-12-22T14:41:45.790Z,"2 km NE of Markleeville, California",earthquake,0.74,1,0.08,95,reviewed,nc,nc
+1994-09-21T18:47:06.220Z,38.754,-119.668,0.4,4,ml,,,,,us,usp0006ju0,2016-02-12T10:05:51.557Z,"11 km NE of Markleeville, California",earthquake,,,,,reviewed,nc,brk
+1994-09-23T22:03:15.000Z,38.901,-119.693,5,3.8,ml,,,,1.1,us,usp0006jx6,2016-02-12T00:17:51.001Z,"4 km ENE of Gardnerville Ranchos, Nevada",earthquake,,,,,reviewed,us,gs/
+1994-09-24T11:17:07.070Z,38.812,-119.644,7.4,3.7,ml,,,,,us,usp0006jy0,2016-02-12T15:19:17.675Z,"5 km S of Carter Springs, Nevada",earthquake,,,,,reviewed,nc,brk
+1994-09-25T22:30:29.670Z,38.759,-119.645,0.4,3.8,ml,,,,,us,usp0006k03,2016-02-12T07:38:25.869Z,"11 km NW of Topaz Lake, Nevada",earthquake,,,,,reviewed,nc,brk
+1994-09-27T11:25:29.540Z,40.6396667,-124.0386667,25.824,3.7,mw,41,126,0.1099,0.08,nc,nc30058956,2016-12-22T15:06:19.110Z,"11 km ENE of Fortuna, California",earthquake,0.25,0.64,,2,reviewed,nc,nc
+1994-10-03T11:30:11.980Z,32.012,-114.845,9.5,3.8,md,,,,,us,usp0006kbu,2014-11-07T00:56:26.101Z,"13 km E of Ejido Doctor Alberto Oviedo Mota (El Indiviso), Mexico",earthquake,,,,,reviewed,ecx,ecx
+1994-10-06T00:15:31.370Z,38.7355,-119.7483333,-1.161,3.63,md,90,184,0.7216,0.22,nc,nc30059879,2016-12-22T16:00:39.910Z,"5 km NNE of Markleeville, California",earthquake,0.39,0.59,0.07,98,reviewed,nc,nc
+1994-10-07T05:41:12.000Z,32.1135,-114.91,15.95,3.77,md,8,290,0.6271,0.23,ci,ci3187403,2016-04-02T08:37:27.570Z,"12km SE of Estacion Coahuila, B.C., MX",earthquake,3.59,31.61,,4,reviewed,ci,ci
+1994-10-09T04:10:07.450Z,33.231,-116.1,11.363,3.88,ml,0,27.6,0.08635,0.251,ci,ci3187666,2016-02-12T15:20:12.799Z,"10km NNE of Ocotillo Wells, California",earthquake,,0.47,,38,reviewed,ci,ci
+1994-10-10T03:07:07.340Z,38.7438333,-119.6465,-1.161,4.3,mw,138,171,0.7685,0.2,nc,nc30060180,2016-12-22T16:28:46.450Z,"10 km WNW of Topaz Lake, Nevada",earthquake,0.39,0.51,,2,reviewed,nc,nc
+1994-10-11T23:13:50.620Z,36.8645,-121.5975,6.985,3.6,mw,83,51,0.02072,0.09,nc,nc30060329,2016-12-22T16:41:08.770Z,"4 km ESE of Aromas, California",earthquake,0.14,0.26,,3,reviewed,nc,nc
+1994-10-19T00:49:58.800Z,35.512,-117.494,2.464,4.18,ml,0,83.6,,0.159,ci,ci3188805,2016-02-12T15:20:54.038Z,"20km NE of Johannesburg, California",earthquake,,0.187,,64,reviewed,ci,ci
+1994-10-29T22:27:52.190Z,36.081,-114.119,5,3.6,ml,,,,0.4,us,usp0006mwd,2014-11-07T00:56:34.477Z,"9 km NNW of Meadview, Arizona",earthquake,,,,,reviewed,us,gs$
+1994-10-30T14:34:44.170Z,32.174,-115.376,9.962,3.58,ml,15,247,0.5296,0.72,ci,ci3190762,2016-02-13T06:35:04.903Z,"20km WSW of Alberto Oviedo Mota, B.C., MX",earthquake,76.99,31.61,0.145,15,reviewed,ci,ci
+1994-11-07T18:32:20.610Z,33.701,-116.764,14.406,3.76,ml,0,20.2,,0.199,ci,ci3191683,2016-02-13T01:36:03.111Z,"6km SW of Idyllwild, California",earthquake,,0.142,,62,reviewed,ci,ci
+1994-11-09T02:29:04.320Z,33.68,-116.797,16.596,3.72,ml,0,17.7,,0.242,ci,ci3191862,2016-02-12T15:22:50.828Z,"10km SW of Idyllwild, California",earthquake,,0.447,,63,reviewed,ci,ci
+1994-11-12T11:50:28.530Z,34.361,-116.459,0.096,3.56,ml,0,61.2,,0.129,ci,ci3192274,2016-02-12T12:42:19.180Z,"28km N of Yucca Valley, California",earthquake,,0.309,,67,reviewed,ci,ci
+1994-11-16T00:04:20.540Z,40.3073333,-124.6766667,21.286,3.67,md,22,272,0.2883,0.07,nc,nc30062680,2016-12-22T20:16:39.881Z,"46 km SW of Ferndale, California",earthquake,1.71,0.66,0.18,47,reviewed,nc,nc
+1994-11-17T20:29:49.020Z,42.3943333,-122.0388333,-1.725,3.9,md,9,165,0.08435,0.14,uw,uw10359448,2016-07-24T00:35:00.390Z,"24 km SW of Chiloquin, Oregon",earthquake,0.058,0.15,0.06,5,reviewed,uw,uw
+1994-11-18T20:50:59.150Z,39.168,-119.733,6.4,4.4,ml,,,,,us,usp0006nwa,2016-02-12T18:00:38.290Z,"3 km E of Carson City, Nevada",earthquake,,,,,reviewed,nc,brk
+1994-11-20T04:31:43.450Z,34.012,-116.319,5.495,4.21,ml,0,36.4,,0.24,ci,ci3193347,2016-02-13T06:37:08.484Z,"14km S of Joshua Tree, California",earthquake,,1.106,,66,reviewed,ci,ci
+1994-11-24T06:43:32.130Z,35.381,-119.387,19.095,3.62,ml,0,56.2,,0.328,ci,ci3194399,2016-02-13T09:10:13.483Z,"8km ESE of Buttonwillow, California",earthquake,,,,41,reviewed,ci,ci
+1994-11-27T11:11:02.140Z,36.8848333,-113.3308333,9.05,3.65,md,8,305,0.9058,0.32,uu,uu50107230,2021-05-13T21:56:16.222Z,"29 km SW of Apple Valley, Utah",earthquake,17.1,3.4,,3,reviewed,uu,uu
+1994-12-04T00:38:28.580Z,40.2051667,-123.1166667,37.102,4.02,md,95,26,0.2117,0.16,nc,nc30063770,2016-12-22T21:40:12.150Z,"18 km ESE of Ruth, California",earthquake,0.2,0.73,0.07,110,reviewed,nc,nc
+1994-12-04T10:35:14.400Z,37.3411667,-121.7055,7.858,3.7,mw,102,36,0.04505,0.04,nc,nc30063796,2016-12-22T21:42:37.260Z,"10 km ESE of East Foothills, California",earthquake,0.09,0.27,,2,reviewed,nc,nc
+1994-12-06T03:36:24.340Z,34.293,-118.39,7.518,3.65,ml,0,29.6,,0.292,ci,ci3195726,2016-02-12T12:44:10.392Z,"3km NW of Lake View Terrace, California",earthquake,,0.32,,61,reviewed,ci,ci
+1994-12-07T03:21:40.740Z,37.3461667,-121.7105,7.258,3.9,mw,99,35,0.03964,0.04,nc,nc30063933,2016-12-22T21:58:20.370Z,"10 km ESE of East Foothills, California",earthquake,0.09,0.27,,2,reviewed,nc,nc
+1994-12-10T02:34:22.700Z,34.444,-119.343,13.34,3.55,ml,0,35.9,,0.446,ci,ci3196147,2016-02-12T20:34:49.146Z,"9km W of Ojai, California",earthquake,,0.405,,62,reviewed,ci,ci
+1994-12-12T13:05:31.040Z,33.194,-115.577,4.688,3.8,ml,0,37.7,,0.329,ci,ci3196439,2016-02-12T05:21:48.874Z,"7km SW of Niland, California",earthquake,,0.197,,60,reviewed,ci,ci
+1994-12-12T19:48:30.800Z,35.699,-117.659,11.078,3.66,ml,0,96.4,,0.18,ci,ci3196479,2016-02-12T20:35:07.096Z,"9km N of Ridgecrest, California",earthquake,,0.317,,62,reviewed,ci,ci
+1994-12-20T22:14:10.920Z,38.7341667,-119.7221667,0.649,3.82,md,63,189,0.7306,0.09,nc,nc30064727,2016-12-22T23:11:40.510Z,"6 km NE of Markleeville, California",earthquake,0.3,0.58,0.13,129,reviewed,nc,nc
+1994-12-21T05:50:11.860Z,38.737,-119.7186667,0.679,4,mw,73,191,0.7342,0.1,nc,nc30064750,2016-12-22T23:14:44.910Z,"7 km NE of Markleeville, California",earthquake,0.26,0.47,,2,reviewed,nc,nc
+1994-12-31T00:07:23.090Z,32.365,-115.361,6.007,3.65,ml,0,211.7,0.3404,0.435,ci,ci3198651,2016-02-12T20:36:20.339Z,"16km W of Delta, B.C., MX",earthquake,,,,41,reviewed,ci,ci

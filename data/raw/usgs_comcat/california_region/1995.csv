@@ -1,0 +1,12 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1995-04-23T08:41:36.650Z,36.602,-121.201,6.605,4.9,mw,81,33,0.02883,0.07,nc,nc30071966,2016-12-23T08:32:22.910Z,"22 km NNE of Soledad, California",earthquake,0.14,0.3,,5,reviewed,nc,nc
+1995-05-07T11:03:33.040Z,33.905,-116.288,10.123,4.77,ml,0,35.1,,0.239,ci,ci3212249,2016-02-13T09:22:40.282Z,"13km NE of Thousand Palms, California",earthquake,,0.244,,64,reviewed,ci,ci
+1995-06-26T08:40:28.940Z,34.394,-118.669,12.76,5.02,ml,0,17.7,,0.285,ci,ci3217586,2016-02-13T04:24:33.495Z,"11km SW of Valencia, California",earthquake,,0.107,,59,reviewed,ci,ci
+1995-08-17T22:39:58.100Z,35.776,-117.662,4.784,5.36,ml,0,66.5,,0.166,ci,ci3225143,2022-04-29T19:59:28.772Z,"17km N of Ridgecrest, California",earthquake,,1.116,,68,reviewed,ci,ci
+1995-09-04T14:16:17.670Z,38.683,-122.7435,6.576,4.8,mw,60,42,0.02973,0.08,nc,nc30082729,2016-12-23T19:02:32.790Z,"13 km SW of Middletown, California",earthquake,0.14,0.32,,4,reviewed,nc,nc
+1995-09-20T23:27:36.270Z,35.761,-117.638,4.688,5.75,ml,0,88.2,,0.195,ci,ci3231786,2022-04-29T19:57:03.583Z,"16km NNE of Ridgecrest, California",earthquake,,0.469,,37,reviewed,ci,ci
+1995-09-25T04:47:29.180Z,35.809,-117.616,8.508,4.9,ml,0,75.5,,0.174,ci,ci3233618,2016-02-12T00:49:53.291Z,"20km WNW of Searles Valley, California",earthquake,,0.394,,77,reviewed,ci,ci
+1995-11-15T20:33:59.720Z,39.6221667,-120.0603333,-0.605,4.5,mw,250,164,0.518,0.17,nc,nc30089843,2016-12-24T00:42:52.410Z,"9 km SW of Cold Springs, Nevada",earthquake,0.17,0.43,,4,reviewed,nc,nc
+1995-12-22T09:00:34.560Z,38.7215,-119.635,3.659,4.86,mw,51,154,0.755,0.06,nc,nc30092506,2016-12-24T03:35:37.180Z,"California-Nevada border region",earthquake,0.29,0.78,,7,reviewed,nc,nc
+1995-12-23T05:39:56.650Z,38.7305,-119.633,-1.081,4.7,mw,165,164,0,0.2,nc,nc30092581,2016-12-24T03:40:47.580Z,"8 km WNW of Topaz Lake, Nevada",earthquake,0.29,0.39,,2,reviewed,nc,nc
+1995-12-28T18:28:01.230Z,38.7145,-119.6545,-1.011,4.8,mw,305,157,0,0.19,nc,nc30092964,2020-04-16T18:41:23.271Z,"9 km WNW of Topaz Lake, Nevada",earthquake,0.19,0.29,,3,reviewed,nc,nc

@@ -1,0 +1,296 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1999-01-05T10:57:28.000Z,36.84,-116.01,0,3.5,ml,,,,,us,usp00090nj,2016-02-16T06:24:15.839Z,"42 km NW of Indian Springs, Nevada",earthquake,,,,,reviewed,ren,us
+1999-01-05T11:55:34.090Z,39.7368333,-120.6533333,-0.164,3.5,md,134,113,0.4649,0.19,nc,nc30212515,2016-12-29T16:36:06.350Z,"4 km SW of Graeagle, California",earthquake,0.23,0.49,0.1,154,reviewed,nc,nc
+1999-01-09T02:48:34.000Z,38.48,-118.4,10.3,3.5,ml,,,,,us,usp00090u8,2016-02-17T04:08:24.010Z,"20 km ESE of Hawthorne, Nevada",earthquake,,,,,reviewed,ren,us
+1999-01-13T10:02:05.390Z,32.718,-115.919,9.769,3.75,ml,0,70.3,,0.278,ci,ci9075784,2016-02-16T20:49:32.514Z,"7km ESE of Ocotillo, California",earthquake,,0.674,,161,reviewed,ci,ci
+1999-01-13T13:20:55.910Z,32.711,-115.925,10.269,4.38,ml,0,70.3,,0.345,ci,ci9075803,2016-02-16T06:24:37.404Z,"7km ESE of Ocotillo, California",earthquake,,0.602,,174,reviewed,ci,ci
+1999-01-13T23:10:29.220Z,41.547,-115.407,5,3.8,ml,,,,0.92,us,usp000912a,2014-11-07T01:06:48.860Z,"60 km NW of Wells, Nevada",earthquake,,,,,reviewed,us,us
+1999-01-18T08:48:36.710Z,36.6461667,-121.2678333,10.526,4.2,mw,83,39,0.02162,0.07,nc,nc30214213,2016-12-29T17:27:28.130Z,"16 km SSE of Tres Pinos, California",earthquake,0.13,0.22,,6,reviewed,nc,nc
+1999-01-20T00:53:56.240Z,36.061,-117.83,1.637,3.58,ml,0,103.2,,0.153,ci,ci9076380,2016-02-17T08:55:40.812Z,"11km E of Coso Junction, California",earthquake,,0.15,,170,reviewed,ci,ci
+1999-01-23T03:00:32.000Z,36.82,-115.92,0,3.7,ml,,,,,us,usp00091jh,2014-11-07T01:06:50.816Z,"35 km NW of Indian Springs, Nevada",earthquake,,,,,reviewed,ren,us
+1999-01-24T15:34:56.680Z,39.5608333,-123.7596667,5.25,4.1,mw,48,171,0.1892,0.19,nc,nc30214879,2016-12-29T17:51:47.220Z,"near the coast of Northern California",earthquake,0.34,0.51,,3,reviewed,nc,nc
+1999-01-25T18:52:06.130Z,36.817,-115.959,5,4.4,mb,,,,1.1,us,usp00091q5,2014-11-07T01:06:51.492Z,"37 km NW of Indian Springs, Nevada",earthquake,,,,5,reviewed,us,us
+1999-01-27T03:58:42.910Z,37.254,-121.639,6.027,3.8,mw,116,50,0.02793,0.04,nc,nc30215102,2016-12-29T18:01:43.430Z,"13 km N of Morgan Hill, California",earthquake,0.09,0.22,,5,reviewed,nc,nc
+1999-01-30T23:24:04.480Z,34.086,-117.432,2.456,3.59,ml,0,27.4,,0.25,ci,ci9077185,2016-02-16T13:29:24.817Z,"3km ESE of Fontana, California",earthquake,,0.057,,208,reviewed,ci,ci
+1999-02-04T00:19:36.900Z,37.1621667,-121.5516667,5.933,3.88,ml,103,67,0.05495,0.08,nc,nc30215953,2016-12-29T18:31:05.830Z,"9 km ENE of Morgan Hill, California",earthquake,0.13,0.4,,12,reviewed,nc,nc
+1999-02-04T00:21:41.190Z,37.1623333,-121.554,5.733,3.6,mw,105,67,0.05586,0.07,nc,nc30216083,2016-12-29T18:31:22.140Z,"9 km ENE of Morgan Hill, California",earthquake,0.11,0.35,,3,reviewed,nc,nc
+1999-02-04T16:30:42.410Z,42.227,-118.15,5,3.5,ml,,,,0.32,us,usp000928w,2014-11-07T01:06:58.401Z,"43 km NW of McDermitt, Nevada",earthquake,,,,,reviewed,us,us
+1999-02-09T14:32:47.090Z,40.714,-124.9985,12.411,4.1,mw,62,259,0.5577,0.09,nc,nc596169,2016-12-29T18:54:14.980Z,"63 km WNW of Ferndale, California",earthquake,0.93,1.74,,3,reviewed,nc,nc
+1999-02-18T08:58:41.500Z,38.7796667,-122.7708333,3.93,4.15,mw,67,45,0.05946,0.11,nc,nc30217691,2021-02-18T19:19:12.673Z,"6 km SW of Cobb, California",earthquake,0.16,0.22,,16,reviewed,nc,nc
+1999-02-19T03:08:32.290Z,32.591,-116.161,6.488,4.24,ml,0,190.6,,0.308,ci,ci9078694,2016-02-17T08:57:21.938Z,"22km SW of Ocotillo, California",earthquake,,1.138,,195,reviewed,ci,ci
+1999-02-19T03:22:38.310Z,32.602,-116.152,5.869,3.54,ml,0,196.7,,0.301,ci,ci9078698,2016-02-17T06:35:18.255Z,"21km SW of Ocotillo, California",earthquake,,1.326,,155,reviewed,ci,ci
+1999-02-24T10:02:03.340Z,40.7451667,-124.4805,22.958,3.92,ml,72,217,0.291,0.13,nc,nc30218245,2016-12-29T20:00:04.560Z,"21 km WNW of Indianola, California",earthquake,0.52,1.55,,5,reviewed,nc,nc
+1999-02-26T15:25:56.750Z,35.9455,-120.4916667,9.893,4,mw,61,32,0.01261,0.06,nc,nc30218574,2016-12-29T20:27:07.350Z,"7 km NW of Parkfield, California",earthquake,0.16,0.24,,3,reviewed,nc,nc
+1999-02-27T22:31:54.970Z,32.19,-115.096,5.963,3.52,ml,0,251.3,0.5556,0.414,ci,ci9079420,2016-02-17T04:10:49.632Z,"8km ESE of Alberto Oviedo Mota, B.C., MX",earthquake,,,,92,reviewed,ci,ci
+1999-02-28T14:26:20.520Z,38.785,-122.9793333,3.529,3.55,ml,44,42,0.03153,0.08,nc,nc21003494,2016-12-29T20:38:54.770Z,"Northern California",earthquake,0.15,0.43,0.119,1,reviewed,nc,nc
+1999-03-12T20:01:09.010Z,37.5215,-118.8738333,5.33,3.72,md,31,83,0.01261,0.04,nc,nc21005029,2016-12-29T21:32:01.600Z,"14 km WSW of Aspen Springs, California",earthquake,0.25,0.52,0.07,39,reviewed,nc,nc
+1999-03-13T13:31:20.340Z,32.584,-116.165,7.058,4.27,ml,0,191,,0.313,ci,ci9080531,2016-02-17T04:11:28.124Z,"23km SW of Ocotillo, California",earthquake,,1.006,,204,reviewed,ci,ci
+1999-03-14T20:25:43.350Z,37.2585,-120.5753333,2.082,3.94,md,8,161,0.6829,0.5,nc,nc40087068,2016-12-29T21:43:38.187Z,"9 km WSW of Merced, California",earthquake,10.68,30.29,,1,reviewed,nc,nc
+1999-03-22T08:31:29.350Z,34.034,-117.224,16.044,3.79,ml,0,27.2,,0.299,ci,ci9081410,2016-02-15T23:22:18.526Z,"4km ESE of Loma Linda, California",earthquake,,0.144,,220,reviewed,ci,ci
+1999-03-23T18:36:40.410Z,36.6755,-121.2993333,6.326,4,mw,73,65,0.02252,0.06,nc,nc21005551,2016-12-29T22:25:31.140Z,"12 km S of Tres Pinos, California",earthquake,0.13,0.3,,6,reviewed,nc,nc
+1999-04-04T06:00:36.730Z,38.8428333,-122.7573333,2.814,3.96,mw,51,39,0.04324,0.09,nc,nc21006582,2016-12-29T23:12:23.090Z,"3 km NW of Cobb, California",earthquake,0.14,0.44,,9,reviewed,nc,nc
+1999-04-07T06:26:40.120Z,32.594,-116.162,8.298,4.07,ml,0,190.2,,0.305,ci,ci9082683,2016-02-16T18:25:26.293Z,"22km SW of Ocotillo, California",earthquake,,0.716,,186,reviewed,ci,ci
+1999-04-11T09:09:19.560Z,34.353,-118.581,1.384,3.59,ml,0,20.6,,0.328,ci,ci9083105,2016-02-17T08:59:06.265Z,"10km SW of Santa Clarita, California",earthquake,,0.125,,199,reviewed,ci,ci
+1999-04-15T03:20:25.490Z,36.581,-121.176,6.522,3.7,mw,76,29,0.01261,0.06,nc,nc30220097,2016-12-29T23:53:15.420Z,"21 km NE of Soledad, California",earthquake,0.11,0.28,,4,reviewed,nc,nc
+1999-04-18T15:53:01.010Z,32.585,-116.162,7.698,4.15,ml,0,190.9,,0.292,ci,ci9084040,2016-02-16T20:54:11.960Z,"23km SW of Ocotillo, California",earthquake,,0.787,,196,reviewed,ci,ci
+1999-04-19T12:36:58.000Z,39.7,-117.97,14.6,4.1,ml,,,,,us,usp00096jr,2014-11-07T01:07:29.233Z,"68 km SE of Lovelock, Nevada",earthquake,,,,,reviewed,ren,us
+1999-04-21T17:28:18.010Z,34.138,-116.768,9.031,3.87,ml,0,27.6,,0.202,ci,ci9084273,2016-02-16T04:07:00.303Z,"15km SSE of Big Bear City, California",earthquake,,0.375,,220,reviewed,ci,ci
+1999-04-24T07:56:27.860Z,37.5461667,-118.8646667,5.41,3.5,mw,29,74,0.03784,0.04,nc,nc21009041,2016-12-30T00:32:05.430Z,"13 km W of Aspen Springs, California",earthquake,0.25,0.6,,2,reviewed,nc,nc
+1999-05-02T01:07:59.350Z,33.955,-116.318,6.841,3.7,ml,0,31,,0.254,ci,ci9085336,2016-02-16T15:59:29.068Z,"16km NNE of Thousand Palms, California",earthquake,,1.033,,208,reviewed,ci,ci
+1999-05-03T16:18:58.130Z,32.7173333,-118.1143333,5.729,3.58,ml,9,226,0.4485,0.52,ci,ci9085494,2016-04-02T01:34:02.591Z,"24km ESE of San Clemente Is. (SE tip), CA",earthquake,2.76,31.61,,25,reviewed,ci,ci
+1999-05-05T02:17:46.910Z,34.069,-116.371,0.926,3.57,ml,0,28.9,,0.225,ci,ci9085734,2016-02-17T09:00:11.071Z,"8km SE of Yucca Valley, California",earthquake,,0.233,,196,reviewed,ci,ci
+1999-05-13T22:06:27.000Z,37.91,-115.84,10.4,3.5,md,,,,,us,usp00097wt,2014-11-07T01:07:40.314Z,"30 km NNW of Rachel, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-05-14T08:22:07.140Z,34.028,-116.355,0.496,3.94,ml,0,44.7,,0.302,ci,ci9086693,2016-02-17T09:00:26.531Z,"12km SE of Yucca Valley, California",earthquake,,0.429,,189,reviewed,ci,ci
+1999-05-14T08:51:30.390Z,34.043,-116.353,-0.814,3.7,ml,0,39.4,,0.192,ci,ci3317344,2016-02-17T04:14:24.891Z,"11km SE of Yucca Valley, California",earthquake,,0.61,,27,reviewed,ci,ci
+1999-05-14T08:51:42.310Z,34.034,-116.364,-1.26,3.8,ml,0,37.3,,0.257,ci,ci7129394,2016-02-16T06:29:36.603Z,"11km SE of Yucca Valley, California",earthquake,,0.745,,191,reviewed,ci,ci
+1999-05-14T10:52:35.210Z,34.033,-116.359,0.926,4.15,ml,0,37.3,,0.209,ci,ci3317364,2016-02-16T08:48:37.931Z,"11km SE of Yucca Valley, California",earthquake,,0.222,,197,reviewed,ci,ci
+1999-05-15T13:28:17.850Z,37.4836667,-118.8355,0.66,3.52,md,26,87,0.09099,0.05,nc,nc30502259,2016-12-30T02:02:10.860Z,"13 km SW of Aspen Springs, California",earthquake,0.27,1.39,0.246,69,reviewed,nc,nc
+1999-05-15T13:38:06.230Z,37.514,-118.827,4.393,4.31,ml,21,79,0.08829,0.04,nc,nc21014803,2016-12-30T02:03:30.230Z,"11 km WSW of Aspen Springs, California",earthquake,0.37,1.75,,13,reviewed,nc,nc
+1999-05-15T15:59:56.190Z,37.5155,-118.819,0.655,3.61,ml,25,75,0.07477,0.05,nc,nc21014836,2016-12-30T02:23:39.130Z,"10 km WSW of Aspen Springs, California",earthquake,0.24,2,,8,reviewed,nc,nc
+1999-05-15T21:40:10.480Z,37.4891667,-118.8466667,2.999,4.04,ml,35,78,0.03514,0.05,nc,nc21015794,2016-12-30T02:59:31.410Z,"13 km WSW of Aspen Springs, California",earthquake,0.24,0.78,,11,reviewed,nc,nc
+1999-05-17T06:37:19.150Z,37.5118333,-118.8261667,0.498,4,mw,32,79,0.04505,0.04,nc,nc21015555,2016-12-30T04:12:20.640Z,"11 km WSW of Aspen Springs, California",earthquake,0.24,0.78,,6,reviewed,nc,nc
+1999-05-18T21:06:27.980Z,37.5056667,-118.8116667,-2.093,3.73,ml,31,116,0.04054,0.05,nc,nc21014738,2016-12-30T04:50:52.360Z,"10 km WSW of Aspen Springs, California",earthquake,0.22,0.58,,5,reviewed,nc,nc
+1999-05-25T16:42:46.450Z,37.5311667,-118.816,2.563,3.7,mw,32,109,0.05676,0.04,nc,nc21018555,2016-12-30T06:19:47.610Z,"9 km WSW of Aspen Springs, California",earthquake,0.24,0.52,,2,reviewed,nc,nc
+1999-05-26T03:53:53.460Z,37.5556667,-118.8033333,1.883,3.9,mw,30,99,0.03964,0.04,nc,nc30220271,2016-12-30T06:28:28.770Z,"7 km W of Aspen Springs, California",earthquake,0.24,0.56,,5,reviewed,nc,nc
+1999-05-26T18:04:07.210Z,37.5451667,-118.8053333,1.573,3.8,mw,29,98,0.04865,0.03,nc,nc30502495,2016-12-30T06:53:16.730Z,"8 km W of Aspen Springs, California",earthquake,0.24,0.58,,4,reviewed,nc,nc
+1999-05-26T18:35:36.920Z,37.5415,-118.805,2.583,3.61,ml,18,108,0.05225,0.02,nc,nc30220466,2016-12-30T06:54:35.151Z,"8 km W of Aspen Springs, California",earthquake,0.25,0.55,,7,reviewed,nc,nc
+1999-05-26T21:22:28.240Z,37.5213333,-118.8265,4.653,4,mw,31,75,0.04595,0.04,nc,nc30501080,2016-12-30T07:01:54.120Z,"10 km WSW of Aspen Springs, California",earthquake,0.25,0.55,,4,reviewed,nc,nc
+1999-05-28T20:45:54.250Z,37.5568333,-118.803,1.613,3.6,mw,29,98,0.03874,0.05,nc,nc21020262,2016-12-30T07:50:09.170Z,"7 km W of Aspen Springs, California",earthquake,0.25,0.55,,3,reviewed,nc,nc
+1999-06-02T15:13:26.760Z,37.887,-116.004,5,3.7,ml,,,,0.44,us,usp000996e,2014-11-07T01:07:49.145Z,"35 km NW of Rachel, Nevada",earthquake,,,,,reviewed,us,us
+1999-06-02T21:26:30.600Z,40.4473333,-124.657,19.878,3.9,mw,56,232,0.2459,0.07,nc,nc21021780,2016-12-30T09:05:32.780Z,"36 km WSW of Ferndale, California",earthquake,0.55,0.31,,3,reviewed,nc,nc
+1999-06-02T21:32:49.110Z,37.857,-115.985,5,3.5,ml,,,,0.49,us,usp000996t,2014-11-07T01:07:49.836Z,"31 km NW of Rachel, Nevada",earthquake,,,,,reviewed,us,us
+1999-06-03T03:32:59.410Z,37.5293333,-118.8181667,4.763,3.84,ml,30,113,0.05405,0.05,nc,nc21021875,2016-12-30T09:07:01.980Z,"9 km WSW of Aspen Springs, California",earthquake,0.27,0.56,,7,reviewed,nc,nc
+1999-06-03T16:33:07.010Z,34.067,-116.365,0.916,3.69,ml,0,38.3,,0.205,ci,ci9090571,2016-02-15T23:26:47.762Z,"8km SE of Yucca Valley, California",earthquake,,0.194,,180,reviewed,ci,ci
+1999-06-03T21:36:27.750Z,37.5371667,-118.805,0.753,4.3,mw,32,108,0.05586,0.05,nc,nc21022062,2016-12-30T09:15:37.990Z,"8 km WSW of Aspen Springs, California",earthquake,0.24,0.75,,6,reviewed,nc,nc
+1999-06-13T05:15:30.510Z,35.303,-118.556,4.099,3.58,ml,0,54.1,,0.189,ci,ci9091706,2016-02-16T20:57:31.046Z,"21km NNW of Tehachapi, California",earthquake,,0.239,,188,reviewed,ci,ci
+1999-06-14T22:40:38.540Z,37.4713333,-118.8175,5.175,3.67,ml,36,80,0.06486,0.04,nc,nc21025841,2016-12-30T10:53:08.190Z,"13 km SW of Aspen Springs, California",earthquake,0.24,0.53,,10,reviewed,nc,nc
+1999-06-15T07:50:15.170Z,39.7303333,-120.5645,8.197,3.63,md,71,203,0.5784,0.16,nc,nc21025973,2016-12-30T10:59:29.470Z,"0 km S of Valley Ranch, California",earthquake,0.53,0.64,0.11,100,reviewed,nc,nc
+1999-06-25T15:16:59.100Z,40.3493333,-122.1415,3.526,4.04,md,5,149,0.1414,0.21,nc,nc51086724,2016-12-30T12:50:32.588Z,"11 km NNE of Bend, California",earthquake,1.15,15.7,0.05,5,reviewed,nc,nc
+1999-06-29T12:55:00.830Z,34.01,-118.218,9.369,3.77,ml,0,41.4,,0.356,ci,ci9093975,2022-06-17T23:43:57.690Z,"3km NNE of Huntington Park, California",earthquake,,0.3,,223,reviewed,ci,ci
+1999-07-01T12:43:07.900Z,35.095,-118.306,5.867,3.83,ml,0,29.5,,0.226,ci,ci9094270,2016-02-16T06:32:34.939Z,"13km WNW of Mojave, California",earthquake,,0.977,,204,reviewed,ci,ci
+1999-07-04T10:40:05.000Z,38.49,-117.86,10.7,3.5,ml,,,,,us,usp0009b2a,2014-11-07T01:08:02.839Z,"24 km ENE of Mina, Nevada",earthquake,,,,,reviewed,ren,us
+1999-07-05T03:06:29.490Z,40.318,-124.532,21.758,4.1,mw,47,227,0.2171,0.1,nc,nc21031799,2016-12-30T13:52:58.080Z,"36 km SW of Ferndale, California",earthquake,0.56,0.39,,3,reviewed,nc,nc
+1999-07-11T18:20:46.890Z,35.731,-118.478,4.675,4.35,ml,0,101.5,0.06497,0.135,ci,ci9095528,2016-02-17T01:55:09.755Z,"3km NW of Wofford Heights, California",earthquake,,1.055,,195,reviewed,ci,ci
+1999-07-11T18:22:11.890Z,35.733,-118.478,2.435,3.54,ml,0,103.4,0.06479,0.193,ci,ci3318651,2016-02-16T23:29:32.453Z,"4km NW of Wofford Heights, California",earthquake,,0.25,,49,reviewed,ci,ci
+1999-07-16T08:44:38.020Z,37.4633333,-118.8506667,-2.194,3.73,ml,32,137,0.1054,0.05,nc,nc30220524,2016-12-30T15:44:11.233Z,"15 km SW of Aspen Springs, California",earthquake,0.35,6.96,,12,reviewed,nc,nc
+1999-07-16T10:14:50.920Z,37.4613333,-118.8435,-2.722,3.76,ml,36,92,0.05856,0.09,nc,nc21035199,2016-12-30T15:45:41.830Z,"15 km SW of Aspen Springs, California",earthquake,0.36,3.46,,5,reviewed,nc,nc
+1999-07-16T19:15:11.100Z,33.239,-119.376,20.764,3.65,ml,0,163.2,0.1103,0.188,ci,ci9096329,2016-02-16T04:12:34.972Z,"12km E of San Nicolas Is., California",earthquake,,1.71,,89,reviewed,ci,ci
+1999-07-19T22:09:27.480Z,33.632,-116.717,12.904,4.15,ml,0,16.9,,0.222,ci,ci9096656,2016-02-17T09:04:07.608Z,"10km NNW of Anza, California",earthquake,,0.089,,230,reviewed,ci,ci
+1999-07-22T09:57:24.070Z,34.398,-118.609,10.748,3.98,ml,0,16.4,,0.335,ci,ci9096972,2016-02-17T01:55:54.491Z,"7km SSW of Valencia, California",earthquake,,0.149,,240,reviewed,ci,ci
+1999-07-24T01:13:22.740Z,32.78,-115.541,14.937,3.7,ml,0,143.2,,0.311,ci,ci9097165,2016-02-17T11:28:29.651Z,"2km ESE of El Centro, California",earthquake,,0.194,,142,reviewed,ci,ci
+1999-07-24T02:01:25.100Z,32.77,-115.548,14.468,3.81,ml,0,127.6,0.101,0.337,ci,ci9097184,2016-04-02T07:59:30.452Z,"2km SSE of El Centro, CA",earthquake,,0.229,,58,reviewed,ci,ci
+1999-07-24T02:02:36.170Z,32.789,-115.55,11.519,3.59,ml,0,148.7,0.106,0.186,ci,ci9097185,2016-02-17T09:04:25.165Z,"1km E of El Centro, California",earthquake,,1.009,,3,reviewed,ci,ci
+1999-07-29T04:52:26.620Z,38.7965,-122.7338333,2.874,3.66,mw,54,30,0.02613,0.07,nc,nc21038803,2016-12-30T17:02:31.390Z,"2 km SSW of Cobb, California",earthquake,0.12,0.34,,12,reviewed,nc,nc
+1999-08-01T04:17:14.000Z,37.39,-117.08,6.3,3.9,ml,,,,,us,usp0009cda,2016-02-16T23:30:39.836Z,"37 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T14:56:40.630Z,37.417,-117.071,5,3.8,ml,,,,0.99,us,usp0009ceb,2016-02-17T11:29:00.568Z,"35 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,us,us
+1999-08-01T16:10:30.670Z,37.443,-117.059,4.208,3.62,mc,0,273.2,,0.494,ci,ci3319187,2016-02-16T13:37:10.494Z,"65km NNW of Beatty, Nevada",earthquake,,,,31,reviewed,ci,ci
+1999-08-01T16:26:47.000Z,37.38,-117.07,0,4.2,ml,,,,,us,usp0009cen,2016-02-16T13:37:11.889Z,"39 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,brk
+1999-08-01T16:32:44.300Z,37.398,-117.028,5,3.5,ml,,,,0.75,us,usp0009ceq,2016-02-17T04:19:05.481Z,"39 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,us,us
+1999-08-01T16:46:46.290Z,37.358,-117.064,5,3.7,ml,,,,0.49,us,usp0009cer,2014-11-07T01:08:12.489Z,"41 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,us,us
+1999-08-01T16:57:34.000Z,37.41,-117.07,4.5,3.5,md,,,,,us,usp0009ces,2016-02-16T08:52:53.794Z,"36 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-08-01T17:05:54.000Z,37.4,-117.15,0,3.7,ml,,,,,us,usp0009cet,2016-02-16T21:00:29.082Z,"35 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T17:15:50.000Z,37.43,-117.1,0,3.6,ml,,,,,us,usp0009ceu,2016-02-17T11:29:01.829Z,"33 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T17:47:45.000Z,37.38,-117.07,6.3,3.8,ml,,,,,us,usp0009cex,2016-02-17T04:19:07.005Z,"39 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T18:13:31.000Z,37.41,-117.09,5.9,3.5,ml,,,,,us,usp0009cf2,2016-02-16T08:52:55.246Z,"35 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T18:26:00.000Z,37.39,-117.07,2,3.7,ml,,,,,us,usp0009cf4,2016-02-16T08:52:56.532Z,"38 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T19:52:26.000Z,37.39,-117.06,4.3,3.5,ml,,,,,us,usp0009cf8,2016-02-16T11:13:44.859Z,"38 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T19:59:49.000Z,37.4,-117.23,5.5,3.5,ml,,,,,us,usp0009cfb,2016-02-17T09:04:42.988Z,"34 km S of Goldfield, Nevada",earthquake,,,,,reviewed,ren,us
+1999-08-01T23:38:56.000Z,37.38,-117.07,5.7,3.8,md,,,,,us,usp0009cft,2016-02-16T18:32:10.167Z,"39 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-08-02T05:40:27.000Z,37.38,-117.08,1.8,3.6,mb,,,,,us,usp0009cga,2016-02-17T01:56:31.001Z,"38 km SSE of Goldfield, Nevada",earthquake,,,,1,reviewed,ren,us
+1999-08-03T00:44:00.000Z,37.4,-117.09,3.9,3.5,md,,,,,us,usp0009chd,2016-02-17T11:29:11.802Z,"36 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-08-07T05:17:45.360Z,37.5191667,-118.8266667,4.849,3.71,ml,36,78,0.04505,0.04,nc,nc21041445,2016-12-30T17:40:47.540Z,"10 km WSW of Aspen Springs, California",earthquake,0.26,0.5,,5,reviewed,nc,nc
+1999-08-10T06:33:00.080Z,33.526,-117.654,10.817,3.52,ml,0,90.6,,0.3,ci,ci9099968,2022-06-17T23:48:00.856Z,"3km NNE of San Juan Capistrano, California",earthquake,,0.15,,211,reviewed,ci,ci
+1999-08-11T14:14:08.940Z,39.159,-115.681,5,3.7,ml,,,,0.75,us,usp0009cwq,2014-11-07T01:08:15.707Z,"46 km SSE of Eureka, Nevada",earthquake,,,,,reviewed,us,us
+1999-08-12T20:21:18.520Z,32.064,-114.665,5.972,3.71,ml,0,284.2,0.4976,0.283,ci,ci9100260,2016-02-17T06:43:32.907Z,"35km ESE of Estacion Coahuila, B.C., MX",earthquake,,,,76,reviewed,ci,ci
+1999-08-19T19:08:28.000Z,37.39,-117.08,3.9,3.5,md,,,,,us,usp0009dbd,2016-02-16T16:05:04.912Z,"37 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-08-21T11:25:15.550Z,32.048,-114.692,5.972,3.55,ml,0,283.1,0.5179,0.339,ci,ci9102013,2016-02-16T16:05:09.219Z,"33km ESE of Estacion Coahuila, B.C., MX",earthquake,,,,74,reviewed,ci,ci
+1999-08-24T16:14:27.810Z,32.001,-114.707,5.975,3.66,ml,0,293.1,0.5665,0.415,ci,ci9102459,2016-02-16T13:38:24.211Z,"35km SE of Estacion Coahuila, B.C., MX",earthquake,,,,73,reviewed,ci,ci
+1999-08-25T18:41:02.480Z,32.021,-114.708,5.975,3.51,ml,0,283.7,0.5473,0.363,ci,ci9102671,2016-02-17T06:44:16.813Z,"34km SE of Estacion Coahuila, B.C., MX",earthquake,,,,78,reviewed,ci,ci
+1999-08-27T23:31:14.230Z,32.035,-114.705,5.975,3.72,ml,0,286.3,0.5331,0.358,ci,ci9103026,2016-02-16T08:54:03.734Z,"33km ESE of Estacion Coahuila, B.C., MX",earthquake,,,,111,reviewed,ci,ci
+1999-09-03T21:10:42.830Z,32.63,-116.135,11.848,3.72,ml,0,189.8,,0.279,ci,ci9103860,2016-02-16T06:36:02.846Z,"18km SW of Ocotillo, California",earthquake,,0.268,,179,reviewed,ci,ci
+1999-09-16T00:19:18.960Z,36.6326667,-121.2501667,10.82,3.54,ml,76,40,0.03874,0.07,nc,nc21052850,2016-12-30T20:02:05.540Z,"18 km SSE of Tres Pinos, California",earthquake,0.14,0.25,,12,reviewed,nc,nc
+1999-09-16T03:02:44.510Z,36.022,-117.882,2.398,3.55,ml,0,48.4,0.07217,0.135,ci,ci9105143,2016-02-17T09:07:18.544Z,"6km ESE of Coso Junction, California",earthquake,,0.12,,130,reviewed,ci,ci
+1999-09-20T07:02:49.180Z,34.322,-116.846,1.494,4.12,ml,0,27.7,,0.214,ci,ci9105672,2016-04-02T10:32:46.972Z,"7km N of Big Bear City, CA",earthquake,,0.194,,207,reviewed,ci,ci
+1999-09-21T15:42:48.390Z,35.7913333,-121.2568333,9.157,3.5,mw,44,178,0.1378,0.06,nc,nc21054260,2016-12-30T20:26:33.840Z,"17 km NNW of San Simeon, California",earthquake,0.23,0.63,,2,reviewed,nc,nc
+1999-09-22T22:27:13.130Z,38.395,-122.6345,8.988,4.2,ml,66,48,0.02252,0.11,nc,nc21054737,2022-06-17T23:50:42.624Z,"7 km WSW of Kenwood, California",earthquake,0.16,0.48,,15,reviewed,nc,nc
+1999-09-26T20:11:22.000Z,37.37,-117.09,9,4.4,ml,,,,,us,usp0009f2p,2016-04-02T10:32:51.122Z,"39 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,brk
+1999-09-29T06:22:03.170Z,41.3713333,-123.431,36.995,3.89,mw,68,49,0.09403,0.2,nc,nc21056120,2023-02-13T21:58:59.780Z,"4km E of Somes Bar, CA",earthquake,0.28,0.34,,3,reviewed,nc,nc
+1999-09-30T04:02:54.610Z,41.3745,-123.4368333,38.015,3.93,ml,58,64,0.0964,0.17,nc,nc21056323,2016-12-30T20:57:14.660Z,"46 km WSW of Etna, California",earthquake,0.35,0.43,,6,reviewed,nc,nc
+1999-10-08T17:58:11.000Z,37.36,-117.11,5.6,4.1,md,,,,,us,usp0009fks,2016-02-17T04:22:59.183Z,"40 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-10-08T18:29:41.000Z,37.36,-117.1,5,3.5,ml,,,,,us,usp0009fkt,2016-02-16T06:37:18.770Z,"40 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,pas
+1999-10-10T15:46:14.000Z,37.36,-117.11,3.7,3.6,md,,,,,us,usp0009fp6,2016-02-17T11:32:55.111Z,"40 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-10-16T00:17:38.700Z,39.021,-123.0681667,0.915,3.65,ml,42,29,0.04234,0.06,nc,nc21059545,2016-12-30T21:42:18.300Z,"6 km NE of Hopland, California",earthquake,0.13,0.86,0.111,4,reviewed,nc,nc
+1999-10-16T02:41:04.690Z,34.594,-116.27,-1.063,3.7,ml,0,57.5,,0.178,ci,ci9108606,2016-04-02T13:39:07.665Z,"17km SW of Ludlow, CA",earthquake,,0.625,,176,reviewed,ci,ci
+1999-10-16T09:52:15.800Z,34.609,-116.286,4.57,4.15,ml,0,181.5,0.2245,0.378,ci,ci3327069,2016-04-02T10:32:12.981Z,"17km SW of Ludlow, CA",earthquake,,,,17,reviewed,ci,ci
+1999-10-16T09:54:54.930Z,34.617,-116.289,1.527,4.25,ml,0,209.2,,0.255,ci,ci3327070,2016-04-02T16:50:35.808Z,"16km SW of Ludlow, CA",earthquake,,9.029,,14,reviewed,ci,ci
+1999-10-16T09:55:45.970Z,34.536,-116.311,4.622,4.02,ml,0,224,0.28,0.253,ci,ci3327071,2016-04-02T19:49:33.014Z,"25km SW of Ludlow, CA",earthquake,,,,18,reviewed,ci,ci
+1999-10-16T09:56:30.320Z,33.286,-115.647,2.558,4.47,ml,0,62.6,0.05615,0.258,ci,ci3327072,2017-02-09T14:58:38.954Z,"11km SE of Bombay Beach, CA",earthquake,,0.684,,25,reviewed,ci,ci
+1999-10-16T10:02:39.820Z,34.584,-116.262,-1.203,4.48,ml,0,187.9,,0.233,ci,ci3320849,2017-02-07T19:01:41.900Z,"18km SSW of Ludlow, CA",earthquake,,1.548,,124,reviewed,ci,ci
+1999-10-16T10:04:54.100Z,34.6235,-116.2948333,4.787,4.11,ml,17,82,0.2725,0.17,ci,ci3320857,2017-02-07T19:11:08.789Z,"16km SW of Ludlow, CA",earthquake,0.41,16.46,,121,reviewed,ci,ci
+1999-10-16T10:07:29.690Z,34.803,-116.3203333,-1.115,4.46,ml,14,95,,0.3,ci,ci9108646,2017-02-09T15:03:15.263Z,"17km WNW of Ludlow, CA",earthquake,0.73,3.04,0.21,159,reviewed,ci,ci
+1999-10-16T10:09:54.620Z,34.671,-116.292,0.72,3.99,ml,0,75.4,,0.3,ci,ci3320876,2017-02-07T19:15:32.073Z,"13km WSW of Ludlow, CA",earthquake,,3.391,,40,reviewed,ci,ci
+1999-10-16T10:10:48.900Z,34.6388333,-116.2865,-1.1,4.36,ml,11,108,,0.07,ci,ci9108699,2017-02-09T15:08:09.956Z,"15km SW of Ludlow, CA",earthquake,0.33,1.45,0.165,54,reviewed,ci,ci
+1999-10-16T10:12:19.720Z,34.5036667,-116.2348333,-0.212,4.03,ml,10,79,0.2314,0.18,ci,ci9108647,2016-04-02T15:04:26.899Z,"25km SSW of Ludlow, CA",earthquake,1.12,1.33,0.265,77,reviewed,ci,ci
+1999-10-16T10:13:15.250Z,33.1836667,-115.5285,2.89,3.71,ml,5,103,0.07334,0.03,ci,ci9574828,2017-02-09T02:02:56.673Z,"6km S of Niland, CA",earthquake,0.6,0.89,0.261,4,reviewed,ci,ci
+1999-10-16T10:18:47.900Z,34.6423333,-116.299,5.72,4.01,ml,11,70,,0.54,ci,ci9108649,2016-04-02T18:12:27.043Z,"15km SW of Ludlow, CA",earthquake,1.3,34.8,0.182,61,reviewed,ci,ci
+1999-10-16T10:23:46.540Z,34.7365,-116.2328333,6.172,3.96,ml,6,154,,0.04,ci,ci9574856,2017-02-09T02:22:02.929Z,"7km WNW of Ludlow, CA",earthquake,1.74,12.9,0.266,20,reviewed,ci,ci
+1999-10-16T10:25:55.250Z,34.1873333,-116.5545,6.125,3.93,ml,19,119,0.3926,0.43,ci,ci9574868,2017-02-09T02:17:56.905Z,"14km NW of Yucca Valley, CA",earthquake,3.15,36.06,0.281,18,reviewed,ci,ci
+1999-10-16T10:29:41.560Z,34.5265,-116.3755,8.84,4.28,ml,9,203,0.2364,0.13,ci,ci37366733,2016-04-02T14:10:52.331Z,"29km SW of Ludlow, CA",earthquake,0.73,31.61,0.034,1,reviewed,ci,ci
+1999-10-16T10:31:15.790Z,34.6475,-116.3258333,4.43,4.04,ml,16,56,,0.5,ci,ci9574876,2017-02-09T02:26:55.622Z,"17km WSW of Ludlow, CA",earthquake,1.9,43.32,0.236,31,reviewed,ci,ci
+1999-10-16T10:32:24.750Z,34.3688333,-116.7536667,6.226,3.52,ml,24,94,0.421,0.53,ci,ci9574880,2017-02-09T02:23:52.963Z,"15km NE of Big Bear City, CA",earthquake,2.34,37.11,0.202,13,reviewed,ci,ci
+1999-10-16T10:33:47.090Z,34.6161667,-116.3293333,6.303,4.08,ml,13,70,,0.37,ci,ci9574884,2017-02-09T02:31:40.129Z,"19km SW of Ludlow, CA",earthquake,0.66,32,0.22,21,reviewed,ci,ci
+1999-10-16T10:35:58.920Z,34.2028333,-116.3801667,4.986,3.75,ml,10,252,0.5601,0.25,ci,ci9574888,2017-02-09T02:29:53.995Z,"10km NW of Joshua Tree, CA",earthquake,3.49,31.61,0.166,52,reviewed,ci,ci
+1999-10-16T10:49:50.700Z,33.2641667,-115.6721667,6.051,3.96,ml,34,40,,0.27,ci,ci9108673,2016-04-01T22:58:00.747Z,"11km SSE of Bombay Beach, CA",earthquake,0.66,31.61,0.291,40,reviewed,ci,ci
+1999-10-16T10:54:12.220Z,34.5205,-116.2565,4.268,3.77,ml,22,98,,0.21,ci,ci9574908,2017-02-09T02:32:56.687Z,"24km SSW of Ludlow, CA",earthquake,0.66,21.21,0.172,25,reviewed,ci,ci
+1999-10-16T10:56:56.210Z,34.702,-116.3046667,4.314,3.66,ml,19,59,,0.24,ci,ci9574916,2017-02-09T02:35:57.188Z,"13km W of Ludlow, CA",earthquake,0.55,23.81,0.145,16,reviewed,ci,ci
+1999-10-16T11:04:32.680Z,34.432,-116.205,4.707,3.88,ml,0,131.4,,0.249,ci,ci9108687,2016-04-01T19:43:26.202Z,"32km S of Ludlow, CA",earthquake,,,0.148,138,reviewed,ci,ci
+1999-10-16T11:06:38.380Z,34.583,-116.282,-1.103,4.33,ml,0,57.6,,0.192,ci,ci9108750,2017-02-09T15:21:42.092Z,"19km SW of Ludlow, CA",earthquake,,1.535,0.202,136,reviewed,ci,ci
+1999-10-16T11:07:23.300Z,34.603,-116.294,-1.203,3.82,ml,0,82.7,,0.253,ci,ci9108859,2016-04-02T07:47:59.129Z,"18km SW of Ludlow, CA",earthquake,,4.912,0.048,21,reviewed,ci,ci
+1999-10-16T11:10:17.350Z,34.6461678,-116.3311691,4.081,3.59,ml,0,120,,0.25,ci,ci9574948,2017-02-09T02:44:55.953Z,"18km WSW of Ludlow, CA",earthquake,0.59,24.5,0.1,100,automatic,ci,ci
+1999-10-16T11:20:17.000Z,34.469,-116.2601667,5.268,3.5,mh,24,118,,0.46,ci,ci10084582,2016-02-17T11:33:22.543Z,"30km SSW of Ludlow, California",earthquake,0.84,31.61,,0,reviewed,ci,ci
+1999-10-16T11:20:38.180Z,34.588,-116.29,0.206,3.86,ml,20,92,0.2814,0.16,ci,ci9108765,2016-04-02T11:54:14.991Z,"19km SW of Ludlow, CA",earthquake,7.38,31.61,0.111,153,reviewed,ci,ci
+1999-10-16T11:21:38.720Z,34.495,-116.253,-1.162,3.87,ml,0,67.7,,0.202,ci,ci9108894,2016-04-02T01:20:35.699Z,"26km SSW of Ludlow, CA",earthquake,,0.753,0.124,20,reviewed,ci,ci
+1999-10-16T11:27:42.150Z,34.8003333,-116.3676667,5.395,3.5,mh,18,62,,0.34,ci,ci3320941,2017-02-09T14:10:19.169Z,"21km WNW of Ludlow, CA",earthquake,0.78,25.55,,0,reviewed,ci,ci
+1999-10-16T11:27:53.760Z,34.37,-116.141,0.191,4.2,ml,0,122.2,0.1932,0.231,ci,ci3323814,2017-02-09T15:26:22.779Z,"26km NNW of Twentynine Palms, CA",earthquake,,0.578,0.178,35,reviewed,ci,ci
+1999-10-16T11:38:50.250Z,34.506,-116.307,4.779,3.89,ml,0,144.3,,0.227,ci,ci9108753,2016-04-02T16:49:44.892Z,"27km SSW of Ludlow, CA",earthquake,,,,149,reviewed,ci,ci
+1999-10-16T11:47:43.910Z,34.681,-116.347,-0.023,3.78,ml,0,175,,0.252,ci,ci9108760,2016-04-02T16:49:46.357Z,"18km WSW of Ludlow, CA",earthquake,,2.617,,82,reviewed,ci,ci
+1999-10-16T11:49:58.550Z,34.711,-116.304,0.136,3.97,ml,0,61.7,,0.159,ci,ci9108803,2016-04-02T11:54:19.442Z,"13km W of Ludlow, CA",earthquake,,1.719,0.206,157,reviewed,ci,ci
+1999-10-16T11:55:37.570Z,34.444,-116.264,0.178,3.88,ml,0,83.6,,0.157,ci,ci9108771,2016-04-02T15:03:57.698Z,"32km SSW of Ludlow, CA",earthquake,,0.611,,149,reviewed,ci,ci
+1999-10-16T12:03:18.390Z,34.7218333,-116.2973333,-1.374,4.25,ml,23,55,,0.24,ci,ci9108831,2016-04-01T22:07:09.359Z,"13km W of Ludlow, CA",earthquake,0.45,2.6,0.189,148,reviewed,ci,ci
+1999-10-16T12:03:34.960Z,34.6513333,-116.2966667,4.983,3.5,mh,10,71,,0.33,ci,ci9109017,2016-04-02T11:07:45.141Z,"15km WSW of Ludlow, CA",earthquake,0.95,31.61,,0,reviewed,ci,ci
+1999-10-16T12:14:11.780Z,34.6823333,-116.3628333,0.086,3.56,ml,28,108,,0.15,ci,ci9109053,2016-04-02T14:14:07.781Z,"19km WSW of Ludlow, CA",earthquake,0.35,1.13,0.151,179,reviewed,ci,ci
+1999-10-16T12:15:08.670Z,34.6028333,-116.2885,-1.234,3.67,ml,32,45,,0.15,ci,ci9108846,2016-04-02T14:14:10.760Z,"18km SW of Ludlow, CA",earthquake,0.29,0.69,0.206,52,reviewed,ci,ci
+1999-10-16T12:37:19.650Z,34.5388333,-116.3048333,-1.314,3.74,ml,25,57,,0.16,ci,ci9108864,2016-04-02T01:21:07.936Z,"24km SSW of Ludlow, CA",earthquake,0.41,1.03,0.196,134,reviewed,ci,ci
+1999-10-16T12:51:50.950Z,34.368,-116.132,-0.717,3.66,ml,0,100.5,,0.146,ci,ci9108876,2016-04-02T01:21:09.777Z,"26km NNW of Twentynine Palms, CA",earthquake,,0.658,0.162,159,reviewed,ci,ci
+1999-10-16T12:55:09.650Z,34.505,-116.26,-1.171,4.42,ml,37,60,,0.19,ci,ci9108881,2017-02-09T15:12:44.594Z,"26km SSW of Ludlow, CA",earthquake,0.28,0.88,0.185,164,reviewed,ci,ci
+1999-10-16T13:05:20.550Z,34.6811667,-116.3058333,4.559,3.75,ml,23,63,,0.26,ci,ci9109241,2016-04-02T01:20:34.240Z,"14km WSW of Ludlow, CA",earthquake,0.61,21.45,0.258,113,reviewed,ci,ci
+1999-10-16T13:22:10.530Z,34.555,-116.274,-0.071,3.93,ml,0,59.2,,0.171,ci,ci9108924,2016-04-01T21:31:22.623Z,"21km SSW of Ludlow, CA",earthquake,,0.596,,160,reviewed,ci,ci
+1999-10-16T13:23:54.840Z,34.604,-116.283,4.626,3.57,ml,0,175.3,,0.268,ci,ci9108890,2016-04-02T13:41:21.756Z,"17km SW of Ludlow, CA",earthquake,,,,150,reviewed,ci,ci
+1999-10-16T13:32:20.930Z,34.4276667,-116.214,-1.172,3.62,ml,45,68,,0.25,ci,ci9108902,2016-04-01T22:06:17.690Z,"33km S of Ludlow, CA",earthquake,0.38,1.12,,154,reviewed,ci,ci
+1999-10-16T13:34:56.540Z,34.6,-116.301,-1.211,3.65,ml,0,150.4,,0.198,ci,ci9108915,2016-04-02T10:31:48.423Z,"19km SW of Ludlow, CA",earthquake,,1.671,,164,reviewed,ci,ci
+1999-10-16T13:42:50.080Z,33.7963333,-116.1215,8.741,3.55,ml,41,47,,0.17,ci,ci9108920,2016-04-02T04:35:08.218Z,"12km NE of Indio, CA",earthquake,0.37,1.34,0.179,57,reviewed,ci,ci
+1999-10-16T13:50:33.790Z,34.5513344,-116.3366699,4.307,3.5,mh,0,110,,0.34,ci,ci9578860,2016-04-02T10:33:08.072Z,"25km SW of Ludlow, CA",earthquake,0.84,31.18,0.1,0,automatic,ci,ci
+1999-10-16T13:51:17.620Z,34.4505,-116.233,-1.172,4.24,ml,45,46,,0.18,ci,ci9108964,2016-04-02T11:07:42.223Z,"31km SSW of Ludlow, CA",earthquake,0.28,0.67,0.144,57,reviewed,ci,ci
+1999-10-16T13:55:23.560Z,33.274,-115.7166667,4.402,3.52,ml,28,38,0.07963,0.26,ci,ci9520938,2016-04-02T13:06:05.847Z,"9km S of Bombay Beach, CA",earthquake,0.46,0.81,0.065,8,reviewed,ci,ci
+1999-10-16T13:59:17.020Z,34.829,-116.345,-0.966,4.37,ml,0,47.5,,0.206,ci,ci9108985,2017-02-09T15:17:17.716Z,"21km NW of Ludlow, CA",earthquake,,1.207,,178,reviewed,ci,ci
+1999-10-16T14:43:44.230Z,34.452,-116.233,-0.802,3.65,ml,0,65.6,,0.167,ci,ci9112176,2016-04-02T04:00:13.522Z,"31km SSW of Ludlow, CA",earthquake,,1.093,,147,reviewed,ci,ci
+1999-10-16T14:52:35.030Z,34.495,-116.258,-1.162,3.74,ml,0,123.7,,0.17,ci,ci9109043,2016-04-02T07:13:50.079Z,"27km SSW of Ludlow, CA",earthquake,,0.648,,172,reviewed,ci,ci
+1999-10-16T15:31:45.860Z,34.619,-116.2995,-1.221,3.51,ml,29,53,,0.14,ci,ci9109085,2016-04-02T07:48:01.085Z,"17km SW of Ludlow, CA",earthquake,0.25,0.63,0.149,60,reviewed,ci,ci
+1999-10-16T15:38:33.420Z,34.3701667,-116.1588333,3.868,3.74,ml,28,73,,0.15,ci,ci9109099,2016-04-01T18:52:50.884Z,"27km NNW of Twentynine Palms, CA",earthquake,0.33,17.71,0.181,47,reviewed,ci,ci
+1999-10-16T16:08:24.570Z,34.68,-116.309,-0.391,4.03,ml,0,74.6,,0.234,ci,ci9109131,2016-04-02T07:48:02.843Z,"14km WSW of Ludlow, CA",earthquake,,1.557,0.237,163,reviewed,ci,ci
+1999-10-16T16:12:08.610Z,34.521,-116.268,-1.211,3.61,ml,0,60.9,,0.148,ci,ci9109141,2016-04-02T16:54:11.157Z,"24km SSW of Ludlow, CA",earthquake,,0.532,,155,reviewed,ci,ci
+1999-10-16T16:22:57.970Z,34.678,-116.301,-1.221,3.83,ml,0,88.3,,0.208,ci,ci7149398,2016-04-02T13:39:21.373Z,"14km WSW of Ludlow, CA",earthquake,,1.436,,28,reviewed,ci,ci
+1999-10-16T16:31:30.540Z,34.6663333,-116.303,0.439,3.56,ml,18,93,,0.12,ci,ci7149405,2016-04-02T17:35:55.089Z,"14km WSW of Ludlow, CA",earthquake,0.46,0.92,0.248,65,reviewed,ci,ci
+1999-10-16T16:55:58.580Z,33.788,-116.117,10.087,3.6,ml,0,47.1,,0.163,ci,ci3321258,2016-04-02T13:40:36.457Z,"12km NE of Indio, CA",earthquake,,0.529,,152,reviewed,ci,ci
+1999-10-16T17:48:31.360Z,33.268,-115.717,0.768,3.53,ml,0,37.3,0.1144,0.256,ci,ci9109243,2016-04-02T04:00:16.374Z,"9km S of Bombay Beach, CA",earthquake,,0.485,,128,reviewed,ci,ci
+1999-10-16T18:01:57.490Z,34.7038333,-116.2936667,2.401,4.27,ml,20,60,,0.21,ci,ci9109287,2016-04-02T04:34:59.614Z,"12km W of Ludlow, CA",earthquake,0.41,0.6,0.2,66,reviewed,ci,ci
+1999-10-16T18:05:22.720Z,34.568,-116.265,-1.221,3.73,ml,0,79.1,,0.188,ci,ci9109267,2016-04-02T16:51:23.726Z,"20km SSW of Ludlow, CA",earthquake,,0.731,,169,reviewed,ci,ci
+1999-10-16T18:10:20.420Z,34.787,-116.343,-1.247,3.61,ml,0,81.4,,0.182,ci,ci9109270,2016-04-02T19:51:42.567Z,"18km WNW of Ludlow, CA",earthquake,,1.117,,167,reviewed,ci,ci
+1999-10-16T19:15:09.280Z,34.607,-116.28,-1.063,3.67,ml,0,81.8,0.2265,0.175,ci,ci9109342,2016-04-02T07:13:21.251Z,"17km SW of Ludlow, CA",earthquake,,0.809,,165,reviewed,ci,ci
+1999-10-16T21:10:50.520Z,34.6698333,-116.3416667,1.654,3.94,ml,33,54,,0.16,ci,ci9109496,2016-04-02T14:13:47.535Z,"18km WSW of Ludlow, CA",earthquake,0.29,0.58,0.211,167,reviewed,ci,ci
+1999-10-16T22:54:08.220Z,34.658,-116.334,-0.167,3.97,mc,0,76.1,0.171,0.234,ci,ci3321581,2016-04-02T13:40:47.479Z,"17km WSW of Ludlow, CA",earthquake,,1.951,,83,reviewed,ci,ci
+1999-10-17T00:27:48.550Z,34.488,-116.242,-0.233,3.54,ml,0,71.4,,0.269,ci,ci9109705,2016-04-01T21:32:12.058Z,"27km SSW of Ludlow, CA",earthquake,,0.424,,159,reviewed,ci,ci
+1999-10-17T01:57:13.890Z,34.522,-116.286,-1.053,3.73,ml,0,70.6,,0.226,ci,ci9109799,2016-04-02T11:07:49.480Z,"25km SSW of Ludlow, CA",earthquake,,0.456,0.225,158,reviewed,ci,ci
+1999-10-17T04:22:48.600Z,34.832,-116.361,3.323,4.16,ml,0,130,,0.214,ci,ci9110089,2016-04-02T10:35:43.306Z,"22km NW of Ludlow, CA",earthquake,,2.646,,183,reviewed,ci,ci
+1999-10-17T04:58:15.850Z,34.607,-116.289,-1.211,3.59,ml,0,80.6,,0.198,ci,ci9110126,2016-04-02T19:51:47.285Z,"17km SW of Ludlow, CA",earthquake,,0.72,,166,reviewed,ci,ci
+1999-10-17T06:48:44.000Z,34.85,-116.32,2.8,3.5,ml,,,,,us,usp0009g1v,2014-11-07T01:08:42.949Z,"51 km SSW of Baker, California",earthquake,,,,,reviewed,pas,pas
+1999-10-17T08:14:47.420Z,34.8215,-116.4035,2.958,3.63,ml,26,47,,0.17,ci,ci9110271,2016-04-02T04:35:29.589Z,"25km WNW of Ludlow, CA",earthquake,0.31,0.74,0.221,65,reviewed,ci,ci
+1999-10-17T08:22:11.480Z,34.557,-116.258,-1.063,3.77,ml,0,96.5,,0.177,ci,ci9110281,2016-04-02T13:40:43.203Z,"20km SSW of Ludlow, CA",earthquake,,0.781,,180,reviewed,ci,ci
+1999-10-17T09:18:20.040Z,34.695,-116.31,5.799,3.6,ml,0,88.4,,0.197,ci,ci9110323,2016-04-02T07:15:17.145Z,"14km WSW of Ludlow, CA",earthquake,,2.618,,180,reviewed,ci,ci
+1999-10-17T09:45:57.030Z,34.612,-116.318,-1.211,3.54,ml,0,75.8,,0.172,ci,ci9110340,2016-04-02T19:53:22.281Z,"19km SW of Ludlow, CA",earthquake,,0.736,,173,reviewed,ci,ci
+1999-10-17T10:15:23.630Z,34.708,-116.367,1.887,3.63,ml,0,57.6,,0.176,ci,ci9110366,2016-04-02T19:53:24.415Z,"19km W of Ludlow, CA",earthquake,,0.299,,179,reviewed,ci,ci
+1999-10-17T10:41:45.690Z,34.664,-116.297,2.294,3.87,ml,0,86.6,,0.161,ci,ci9110390,2016-04-02T07:15:20.072Z,"14km WSW of Ludlow, CA",earthquake,,1.456,,177,reviewed,ci,ci
+1999-10-17T14:15:51.180Z,34.648,-116.285,0.454,3.82,ml,0,58.3,,0.216,ci,ci3321014,2016-04-02T13:40:46.072Z,"14km SW of Ludlow, CA",earthquake,,0.75,,145,reviewed,ci,ci
+1999-10-17T15:09:58.080Z,34.7928333,-116.3633333,0.669,3.52,ml,26,46,,0.14,ci,ci9110644,2016-04-02T11:07:58.459Z,"20km WNW of Ludlow, CA",earthquake,0.32,0.7,0.223,58,reviewed,ci,ci
+1999-10-17T15:50:36.260Z,34.345,-116.137,-0.457,3.6,ml,0,90.1,,0.139,ci,ci9110665,2016-04-02T07:13:11.852Z,"24km NNW of Twentynine Palms, CA",earthquake,,0.602,,165,reviewed,ci,ci
+1999-10-17T16:22:48.200Z,34.3533333,-116.1425,-0.744,4.23,ml,44,68,,0.19,ci,ci9110685,2016-04-02T11:08:00.122Z,"25km NNW of Twentynine Palms, CA",earthquake,0.26,0.83,0.199,70,reviewed,ci,ci
+1999-10-17T16:32:40.670Z,34.3625,-116.1448333,-0.634,4.09,ml,47,43,,0.19,ci,ci9110704,2016-04-01T22:06:58.274Z,"26km NNW of Twentynine Palms, CA",earthquake,0.26,0.8,0.192,64,reviewed,ci,ci
+1999-10-17T16:32:53.260Z,34.362,-116.138,-1.139,4.18,ml,0,248.2,0.2129,0.219,ci,ci3320801,2016-04-02T04:01:36.826Z,"26km NNW of Twentynine Palms, CA",earthquake,,11.403,,28,reviewed,ci,ci
+1999-10-17T18:02:56.240Z,34.6661667,-116.2948333,1.274,3.7,ml,24,60,,0.16,ci,ci3321054,2016-04-02T11:20:09.161Z,"14km WSW of Ludlow, CA",earthquake,0.29,0.7,0.198,65,reviewed,ci,ci
+1999-10-17T22:56:20.400Z,34.5453333,-116.3066667,4.779,3.62,ml,25,78,,0.23,ci,ci3321280,2016-04-02T08:00:49.117Z,"24km SW of Ludlow, CA",earthquake,0.41,31.61,,172,reviewed,ci,ci
+1999-10-17T23:54:46.290Z,34.3636667,-116.1443333,-0.594,3.55,ml,48,74,,0.24,ci,ci9111114,2016-04-02T14:13:39.152Z,"26km NNW of Twentynine Palms, CA",earthquake,0.32,0.82,0.14,68,reviewed,ci,ci
+1999-10-18T02:56:42.490Z,34.668,-116.276,-1.073,3.73,ml,0,69.9,,0.217,ci,ci9111249,2016-04-02T10:33:32.686Z,"12km WSW of Ludlow, CA",earthquake,,0.488,,186,reviewed,ci,ci
+1999-10-18T06:58:28.130Z,34.583,-116.259,-1.063,3.68,ml,0,58.5,,0.224,ci,ci9111366,2016-04-02T16:49:09.547Z,"18km SSW of Ludlow, CA",earthquake,,0.639,,166,reviewed,ci,ci
+1999-10-18T07:07:36.850Z,34.509,-116.26,-0.671,3.53,ml,0,72.3,,0.193,ci,ci9111372,2016-04-02T07:15:22.190Z,"25km SSW of Ludlow, CA",earthquake,,0.472,,162,reviewed,ci,ci
+1999-10-18T08:30:31.420Z,34.576,-116.294,-1.211,3.53,ml,0,75.8,,0.203,ci,ci7151403,2016-04-02T19:51:50.183Z,"20km SW of Ludlow, CA",earthquake,,0.642,,28,reviewed,ci,ci
+1999-10-18T10:17:40.520Z,34.563,-116.257,-1.063,3.66,ml,0,81.5,,0.138,ci,ci9111484,2016-04-02T04:04:04.232Z,"20km SSW of Ludlow, CA",earthquake,,1.854,,174,reviewed,ci,ci
+1999-10-18T11:02:19.910Z,34.856,-116.351,-0.872,4.35,ml,0,65.4,,0.21,ci,ci9111518,2016-04-02T04:04:05.819Z,"23km NW of Ludlow, CA",earthquake,,0.808,,185,reviewed,ci,ci
+1999-10-18T16:44:50.360Z,34.453,-116.291,-1.211,3.65,ml,0,62.6,,0.192,ci,ci9111770,2016-04-02T04:01:41.350Z,"32km SSW of Ludlow, CA",earthquake,,0.347,,160,reviewed,ci,ci
+1999-10-18T19:02:02.760Z,32.335,-115.177,5.973,4.37,ml,0,218.1,0.4344,0.469,ci,ci9111874,2017-02-09T00:28:54.578Z,"3km SE of Delta, B.C., MX",earthquake,,,,114,reviewed,ci,ci
+1999-10-18T21:16:42.040Z,33.059,-115.563,4.828,3.5,ml,0,58.3,0.08061,0.283,ci,ci9112008,2016-04-02T16:54:25.963Z,"6km ENE of Westmorland, CA",earthquake,,0.218,,5,reviewed,ci,ci
+1999-10-18T21:34:01.150Z,34.82,-116.34,6.201,3.58,ml,0,65.1,0.01024,0.124,ci,ci3324255,2016-04-01T21:33:47.743Z,"20km NW of Ludlow, CA",earthquake,,0.358,,91,reviewed,ci,ci
+1999-10-19T00:46:53.000Z,37.36,-117.11,7.5,3.7,md,,,,,us,usp0009g72,2014-11-07T01:08:44.144Z,"40 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,ren
+1999-10-19T02:14:42.690Z,34.857,-116.402,1.656,3.56,ml,0,131,,0.2,ci,ci9112297,2016-04-02T07:16:36.768Z,"27km NW of Ludlow, CA",earthquake,,0.728,,163,reviewed,ci,ci
+1999-10-19T02:38:52.850Z,34.375,-116.191,-1.152,3.78,ml,0,70.9,,0.183,ci,ci9112308,2016-04-01T22:06:24.899Z,"28km NNW of Twentynine Palms, CA",earthquake,,0.45,0.186,135,reviewed,ci,ci
+1999-10-19T03:05:57.450Z,34.802,-116.275,6.102,3.63,ml,0,69.8,,0.216,ci,ci9112323,2016-04-02T03:59:39.400Z,"14km NW of Ludlow, CA",earthquake,,0.644,,164,reviewed,ci,ci
+1999-10-19T10:39:18.890Z,34.594,-116.297,-0.301,4.14,ml,0,77.4,0.2378,0.121,ci,ci3326751,2016-04-02T19:49:44.383Z,"19km SW of Ludlow, CA",earthquake,,0.779,,50,reviewed,ci,ci
+1999-10-19T10:39:40.180Z,34.701,-116.305,-0.541,4.08,ml,0,60.9,,0.206,ci,ci9112663,2016-04-01T21:30:56.470Z,"13km W of Ludlow, CA",earthquake,,0.824,,189,reviewed,ci,ci
+1999-10-19T12:20:44.270Z,34.71,-116.341,6.178,4.49,ml,0,79.4,,0.176,ci,ci9112735,2017-02-09T00:33:26.501Z,"17km W of Ludlow, CA",earthquake,,1.752,,209,reviewed,ci,ci
+1999-10-19T22:30:31.030Z,32.34,-115.134,5.978,3.69,ml,0,224.2,0.4174,0.171,ci,ci9113147,2016-04-02T04:00:26.827Z,"6km ESE of Delta, B.C., MX",earthquake,,,,3,reviewed,ci,ci
+1999-10-20T00:48:39.120Z,34.603,-116.281,-1.211,3.55,ml,0,81.4,,0.142,ci,ci3326785,2016-04-01T21:30:59.460Z,"17km SW of Ludlow, CA",earthquake,,0.725,,166,reviewed,ci,ci
+1999-10-20T02:39:12.340Z,34.596,-116.232,-1.211,3.56,ml,0,88.1,,0.127,ci,ci3324587,2016-04-02T07:16:42.474Z,"15km SSW of Ludlow, CA",earthquake,,0.806,,161,reviewed,ci,ci
+1999-10-20T02:42:39.090Z,34.593,-116.232,-1.211,3.98,ml,0,87.6,,0.178,ci,ci3324589,2016-04-02T13:38:51.043Z,"16km SSW of Ludlow, CA",earthquake,,0.839,,178,reviewed,ci,ci
+1999-10-20T10:15:04.000Z,37.36,-117.11,7.2,4,mw,,,,,us,usp0009g9z,2016-04-02T13:43:20.890Z,"40 km SSE of Goldfield, Nevada",earthquake,,,,,reviewed,ren,brk
+1999-10-20T16:40:57.010Z,34.67,-116.358,1.954,4.12,ml,0,56,,0.161,ci,ci9113677,2016-04-02T00:47:48.709Z,"19km WSW of Ludlow, CA",earthquake,,0.521,,177,reviewed,ci,ci
+1999-10-20T19:47:23.890Z,34.594,-116.29,0.067,3.58,ml,0,77.2,,0.152,ci,ci9113752,2016-04-02T07:12:53.847Z,"18km SW of Ludlow, CA",earthquake,,0.381,,27,reviewed,ci,ci
+1999-10-21T01:25:42.120Z,34.866,-116.397,2.261,4.25,ml,0,47.2,,0.223,ci,ci9113909,2016-04-02T07:11:49.893Z,"27km NW of Ludlow, CA",earthquake,,0.37,,176,reviewed,ci,ci
+1999-10-21T01:54:06.470Z,34.8675,-116.3958333,3.2,3.77,ml,45,68,,0.14,ci,ci3320883,2017-02-07T19:52:31.949Z,"27km NW of Ludlow, CA",earthquake,0.18,0.59,0.182,10,reviewed,ci,ci
+1999-10-21T03:56:59.620Z,34.864,-116.402,0.961,3.58,ml,0,70.8,,0.195,ci,ci9113992,2016-04-02T13:40:05.772Z,"27km NW of Ludlow, CA",earthquake,,0.479,,171,reviewed,ci,ci
+1999-10-21T05:47:38.870Z,34.528,-116.27,-1.063,3.8,ml,0,60.6,,0.227,ci,ci9114042,2016-04-02T07:12:28.580Z,"24km SSW of Ludlow, CA",earthquake,,0.586,,167,reviewed,ci,ci
+1999-10-21T10:17:19.480Z,34.866,-116.407,-0.969,3.5,ml,0,71.2,,0.209,ci,ci9114157,2016-04-02T10:32:20.084Z,"28km NW of Ludlow, CA",earthquake,,0.746,,199,reviewed,ci,ci
+1999-10-22T01:58:43.080Z,34.564,-116.262,-1.226,3.95,ml,0,53,,0.189,ci,ci9114515,2016-04-01T21:32:30.527Z,"20km SSW of Ludlow, CA",earthquake,,0.499,,201,reviewed,ci,ci
+1999-10-22T03:49:33.490Z,34.509,-116.269,-1.169,3.98,ml,0,61.5,,0.214,ci,ci9114563,2016-04-02T13:40:26.090Z,"26km SSW of Ludlow, CA",earthquake,,0.934,,210,reviewed,ci,ci
+1999-10-22T05:54:01.540Z,34.696,-116.36,1.824,3.71,ml,0,54,,0.178,ci,ci9114612,2016-04-02T07:12:59.009Z,"18km W of Ludlow, CA",earthquake,,0.435,,25,reviewed,ci,ci
+1999-10-22T11:34:23.650Z,34.597,-116.266,-1.169,3.79,ml,0,158.3,,0.147,ci,ci3324595,2016-04-02T10:31:04.686Z,"17km SW of Ludlow, CA",earthquake,,0.865,,243,reviewed,ci,ci
+1999-10-22T12:40:52.530Z,34.336,-116.207,8.35,4.18,ml,0,124.6,,0.212,ci,ci9114763,2016-04-02T16:49:15.725Z,"24km NNE of Joshua Tree, CA",earthquake,,0.897,,260,reviewed,ci,ci
+1999-10-22T13:43:14.730Z,34.855,-116.398,3.221,3.77,ml,0,83.5,,0.197,ci,ci9114775,2016-04-02T13:38:39.512Z,"26km NW of Ludlow, CA",earthquake,,0.533,,160,reviewed,ci,ci
+1999-10-22T16:39:24.380Z,34.824,-116.387,2.749,3.69,ml,0,41,,0.176,ci,ci9114850,2016-04-02T13:40:27.602Z,"24km WNW of Ludlow, CA",earthquake,,0.553,,220,reviewed,ci,ci
+1999-10-22T16:48:23.190Z,34.827,-116.382,3.302,4.06,ml,0,66.2,,0.205,ci,ci9114858,2016-04-02T04:01:11.408Z,"23km WNW of Ludlow, CA",earthquake,,0.253,,225,reviewed,ci,ci
+1999-10-22T16:51:36.130Z,34.822,-116.394,1.513,3.68,ml,0,115,,0.18,ci,ci3320951,2016-04-02T10:33:50.083Z,"24km WNW of Ludlow, CA",earthquake,,0.472,,225,reviewed,ci,ci
+1999-10-22T16:54:04.570Z,34.861,-116.398,0.621,3.54,ml,0,71.3,,0.216,ci,ci9114865,2016-04-02T16:49:18.519Z,"27km NW of Ludlow, CA",earthquake,,0.489,,210,reviewed,ci,ci
+1999-10-22T20:16:01.090Z,34.87,-116.396,0.361,4.06,ml,0,69,,0.214,ci,ci3320940,2016-04-01T21:31:14.072Z,"27km NW of Ludlow, CA",earthquake,,0.486,,207,reviewed,ci,ci
+1999-10-22T20:17:30.150Z,34.861,-116.388,1.743,4.18,ml,0,130.6,,0.202,ci,ci3320954,2016-04-02T13:39:09.168Z,"26km NW of Ludlow, CA",earthquake,,0.85,,225,reviewed,ci,ci
+1999-10-22T20:59:56.460Z,34.858,-116.393,0.731,3.84,ml,0,67.7,,0.208,ci,ci9114995,2016-04-02T16:50:58.727Z,"26km NW of Ludlow, CA",earthquake,,0.525,,241,reviewed,ci,ci
+1999-10-24T07:56:27.170Z,34.828,-116.391,1.081,3.52,ml,0,123.4,,0.242,ci,ci9115701,2016-04-02T10:32:28.306Z,"24km WNW of Ludlow, CA",earthquake,,1.244,,3,reviewed,ci,ci
+1999-10-24T12:13:24.210Z,34.842,-116.399,3.234,3.58,ml,0,68.1,,0.165,ci,ci9115808,2016-04-02T10:33:04.538Z,"26km WNW of Ludlow, CA",earthquake,,0.195,,24,reviewed,ci,ci
+1999-10-25T18:24:45.780Z,34.53,-116.29,-0.251,3.65,ml,0,50.1,,0.193,ci,ci9116355,2016-04-01T21:32:03.426Z,"24km SSW of Ludlow, CA",earthquake,,0.35,,94,reviewed,ci,ci
+1999-10-25T20:02:34.000Z,34.49,-116.266,1.029,3.69,mh,0,139.5,0.09078,0.16,ci,ci9116365,2016-04-02T13:39:14.733Z,"28km SSW of Ludlow, CA",earthquake,,3.027,,1,reviewed,ci,ci
+1999-10-26T01:45:58.810Z,38.837,-122.7728333,1.834,3.5,ml,57,37,0.03423,0.07,nc,nc21063001,2016-12-30T22:18:36.460Z,"4 km WNW of Cobb, California",earthquake,0.12,0.36,,11,reviewed,nc,nc
+1999-10-26T22:59:36.210Z,36.445,-117.904,-1.855,3.88,ml,0,111.4,,0.174,ci,ci9116921,2016-04-02T10:31:45.729Z,"20km NNE of Olancha, CA",earthquake,,2.013,,141,reviewed,ci,ci
+1999-10-29T12:36:37.510Z,34.522,-116.273,-0.533,4.31,ml,0,40.4,,0.194,ci,ci9117942,2017-02-09T00:45:41.737Z,"24km SSW of Ludlow, CA",earthquake,,0.354,,162,reviewed,ci,ci
+1999-10-29T16:22:51.240Z,34.566,-116.258,-0.123,3.52,ml,0,79.5,,0.191,ci,ci9117998,2016-04-01T21:32:48.630Z,"19km SSW of Ludlow, CA",earthquake,,0.772,,197,reviewed,ci,ci
+1999-10-30T03:32:59.220Z,34.848,-116.355,6.594,4.11,ml,0,64.9,,0.202,ci,ci9118145,2016-04-01T21:32:50.295Z,"23km NW of Ludlow, CA",earthquake,,0.176,,233,reviewed,ci,ci
+1999-10-30T11:18:57.080Z,34.709,-116.307,5.879,3.84,ml,0,61.3,,0.18,ci,ci9118257,2016-04-02T13:41:06.741Z,"14km W of Ludlow, CA",earthquake,,3.094,,249,reviewed,ci,ci
+1999-11-01T20:19:10.670Z,33.1593333,-116.0195,5.533,3.51,ml,36,30,,0.26,ci,ci9119111,2016-04-02T05:41:45.312Z,"11km E of Ocotillo Wells, CA",earthquake,0.38,24.87,0.137,8,reviewed,ci,ci
+1999-11-03T02:55:05.730Z,34.7986667,-116.2833333,3.494,3.77,ml,21,100,,0.11,ci,ci3321426,2016-04-02T14:11:05.897Z,"14km NW of Ludlow, CA",earthquake,0.43,0.41,0.183,76,reviewed,ci,ci
+1999-11-03T03:27:57.030Z,34.8473333,-116.357,5.224,4.04,ml,52,48,,0.21,ci,ci9119414,2016-04-02T15:18:02.046Z,"23km NW of Ludlow, CA",earthquake,0.38,0.78,0.124,223,reviewed,ci,ci
+1999-11-04T05:00:01.030Z,34.708,-116.302,2.204,3.53,ml,0,61.5,,0.209,ci,ci9119773,2016-02-16T16:15:58.951Z,"13km W of Ludlow, California",earthquake,,0.312,,212,reviewed,ci,ci
+1999-11-06T03:47:34.160Z,34.83,-116.383,2.921,3.5,ml,0,64.9,,0.173,ci,ci9120440,2016-04-02T04:03:57.652Z,"24km WNW of Ludlow, CA",earthquake,,0.171,,199,reviewed,ci,ci
+1999-11-07T06:47:49.700Z,34.79,-116.292,4.061,4.03,ml,0,67.5,,0.141,ci,ci9120741,2016-04-02T00:51:17.563Z,"14km WNW of Ludlow, CA",earthquake,,0.195,,236,reviewed,ci,ci
+1999-11-08T01:53:12.440Z,37.3581667,-118.5813333,7.261,3.9,mw,36,113,0.01532,0.04,nc,nc21065717,2016-12-30T22:54:30.750Z,"6 km S of Round Valley, California",earthquake,0.47,0.77,,2,reviewed,nc,nc
+1999-11-08T01:53:15.000Z,37.29,-118.54,0,4.3,mb,,,,,ci,ci9503481,2016-02-16T16:17:09.853Z,"11km SW of West Bishop, California",earthquake,,,,0,automatic,ci,ci
+1999-11-11T00:39:18.390Z,34.351,-116.464,7.196,3.51,ml,0,25.4,,0.198,ci,ci9121805,2016-04-02T13:39:24.452Z,"26km N of Yucca Valley, CA",earthquake,,1.111,,197,reviewed,ci,ci
+1999-11-12T15:50:54.000Z,38.13,-118.41,10.6,3.5,ml,,,,,us,usp0009her,2016-04-01T19:56:58.795Z,"35 km N of Benton, California",earthquake,,,,,reviewed,ren,us
+1999-11-12T18:01:44.770Z,32.363,-115.303,6.007,3.52,ml,0,212.5,0.4575,0.498,ci,ci9122259,2016-04-02T07:13:10.422Z,"10km W of Delta, B.C., MX",earthquake,,,,85,reviewed,ci,ci
+1999-11-12T18:08:14.200Z,32.376,-115.306,6.007,3.61,ml,0,238.3,0.4443,0.327,ci,ci9122271,2016-04-02T19:50:50.961Z,"11km WNW of Delta, B.C., MX",earthquake,,,,131,reviewed,ci,ci
+1999-11-14T14:20:09.410Z,34.836,-116.405,5.301,4.42,ml,0,60.2,,0.181,ci,ci9122706,2017-02-09T01:06:34.417Z,"26km WNW of Ludlow, CA",earthquake,,0.806,,117,reviewed,ci,ci
+1999-11-19T05:57:31.090Z,34.543,-116.305,-0.172,3.63,ml,0,56.3,,0.182,ci,ci9123924,2016-04-02T07:16:20.181Z,"24km SW of Ludlow, CA",earthquake,,0.343,,214,reviewed,ci,ci
+1999-11-20T05:45:13.280Z,38.7583333,-122.712,1.601,3.8,ml,49,46,0.01622,0.08,nc,nc21067959,2016-12-30T23:30:31.980Z,"7 km S of Cobb, California",earthquake,0.13,0.36,,14,reviewed,nc,nc
+1999-11-24T07:45:23.250Z,39.9438333,-120.4956667,-1.416,3.66,md,162,102,0.2279,0.38,nc,nc21068635,2016-12-30T23:43:08.140Z,"8 km N of Lake Davis, California",earthquake,0.36,0.91,0.14,176,reviewed,nc,nc
+1999-11-25T01:54:03.580Z,33.179,-115.594,2.202,3.55,ml,0,40,0.01821,0.322,ci,ci9125084,2016-04-02T07:13:26.271Z,"10km NW of Calipatria, CA",earthquake,,0.081,,154,reviewed,ci,ci
+1999-12-01T16:44:30.110Z,34.8495,-116.3495,4.943,3.58,ml,26,89,,0.18,ci,ci9126544,2016-04-02T04:33:25.052Z,"22km NW of Ludlow, CA",earthquake,0.46,0.59,,210,reviewed,ci,ci
+1999-12-05T13:39:03.430Z,38.8238333,-122.789,1.52,3.58,ml,52,38,0.01622,0.07,nc,nc21070513,2016-12-31T00:13:44.390Z,"5 km W of Cobb, California",earthquake,0.12,0.57,,13,reviewed,nc,nc
+1999-12-07T21:58:16.160Z,33.811,-117.711,10.9,3.81,ml,0,64.5,,0.242,ci,ci3321584,2022-06-18T00:09:24.941Z,"9km NE of North Tustin, CA",earthquake,,0.248,,219,reviewed,ci,ci
+1999-12-08T07:35:54.740Z,34.851,-116.345,4.351,3.74,ml,0,65.9,,0.197,ci,ci9127859,2016-04-02T11:07:54.201Z,"22km NW of Ludlow, CA",earthquake,,0.152,,230,reviewed,ci,ci
+1999-12-08T22:45:26.760Z,34.642,-116.322,2.048,3.87,mh,0,198.4,0.2424,0.204,ci,ci9127950,2016-04-02T16:53:19.115Z,"17km WSW of Ludlow, CA",earthquake,,1.34,,2,reviewed,ci,ci
+1999-12-09T11:06:44.000Z,38.14,-118.41,11.4,3.5,ml,,,,,us,usp0009jnb,2014-11-07T01:09:08.459Z,"36 km N of Benton, California",earthquake,,,,,reviewed,ren,us
+1999-12-11T06:59:43.680Z,32.327,-115.75,5.527,3.98,ml,0,339.4,0.3511,0.08,ci,ci9128444,2016-04-02T16:53:21.791Z,"32km SSW of Progreso, B.C., MX",earthquake,,,,3,reviewed,ci,ci
+1999-12-12T18:12:38.000Z,39.69,-118.29,11.3,3.6,mb,,,,,us,usp0009jt3,2014-11-07T01:09:09.199Z,"47 km NE of Fallon Station, Nevada",earthquake,,,,2,reviewed,ren,us
+1999-12-13T13:20:16.300Z,34.1013333,-117.0086667,2.021,3.81,ml,77,15,,0.18,ci,ci9128775,2016-04-02T05:43:46.559Z,"8km NNE of Yucaipa, CA",earthquake,0.2,0.45,0.197,195,reviewed,ci,ci
+1999-12-20T20:35:19.000Z,37.97,-115.88,7.1,3.7,ml,,,,,us,usp0009k2p,2014-11-07T01:09:10.405Z,"38 km NNW of Rachel, Nevada",earthquake,,,,,reviewed,ren,us
+1999-12-23T14:30:54.380Z,34.592,-116.265,6.53,4.03,ml,0,41.4,,0.161,ci,ci9130422,2016-04-02T16:51:16.481Z,"17km SW of Ludlow, CA",earthquake,,2.538,,209,reviewed,ci,ci
+1999-12-26T20:21:21.480Z,34.813,-116.355,3.251,3.84,ml,0,56.3,,0.185,ci,ci3321763,2016-04-02T19:51:34.216Z,"20km WNW of Ludlow, CA",earthquake,,0.326,,218,reviewed,ci,ci
+1999-12-27T09:44:04.730Z,39.9405,-120.4903333,-1.416,3.58,md,88,111,0.2279,0.28,nc,nc21074195,2016-12-31T01:08:14.130Z,"7 km N of Lake Davis, California",earthquake,0.32,1.23,0.13,97,reviewed,nc,nc
+1999-12-28T21:21:14.020Z,40.525,-116.129,5,3.5,mb,,,,0.86,us,usp0009kdj,2014-11-07T01:09:12.116Z,"21 km S of Carlin, Nevada",earthquake,,,,1,reviewed,us,us
+1999-12-29T23:47:44.500Z,34.703,-116.294,9.22,3.81,mh,0,105.2,0.1192,0.052,ci,ci9131560,2016-04-01T21:34:52.612Z,"12km W of Ludlow, CA",earthquake,,3.815,,2,reviewed,ci,ci
+1999-12-31T08:46:29.670Z,40.6415,-124.7121667,17.348,4.02,ml,56,238,0.3306,0.11,nc,nc30503902,2016-12-31T01:17:46.272Z,"38 km W of Ferndale, California",earthquake,0.83,3.82,,1,automatic,nc,nc

@@ -1,0 +1,137 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1997-01-02T22:36:09.270Z,39.0165,-123.0623333,2.806,4,mw,40,55,0.04144,0.07,nc,nc30124970,2016-12-25T17:22:09.610Z,"6 km NE of Hopland, California",earthquake,0.16,0.62,,3,reviewed,nc,nc
+1997-01-04T14:58:35.020Z,36.0718333,-117.6513333,-1.503,3.97,ml,29,159,0.1043,0.28,ci,ci7055248,2016-04-01T22:55:22.281Z,"27km E of Coso Junction, CA",earthquake,0.72,1.2,,0,reviewed,ci,ci
+1997-01-10T05:05:03.350Z,40.8625,-123.8055,25.501,3.55,md,18,110,0.05676,0.07,nc,nc30125267,2016-12-25T17:40:25.540Z,"15 km E of Blue Lake, California",earthquake,0.38,0.68,0.1,39,reviewed,nc,nc
+1997-01-13T11:29:37.650Z,33.447,-116.901,12.531,3.76,ml,0,31.1,,0.237,ci,ci7056254,2016-02-12T11:22:22.855Z,"3km W of Aguanga, California",earthquake,,0.199,,70,reviewed,ci,ci
+1997-01-13T14:54:38.950Z,40.2875,-124.3906667,20.936,4.2,mw,21,229,0.07477,0.09,nc,nc490946,2016-12-25T17:51:51.340Z,"32 km SW of Scotia, California",earthquake,0.91,0.28,,2,reviewed,nc,nc
+1997-01-13T16:09:34.830Z,33.267,-116.01,3.569,3.87,ml,0,22.5,,0.226,ci,ci7056275,2016-02-12T13:55:26.450Z,"6km SW of Salton City, California",earthquake,,0.218,,67,reviewed,ci,ci
+1997-02-02T00:19:15.530Z,32.6188333,-115.915,12.687,3.66,ml,29,195,0.02908,0.46,ci,ci7058273,2016-02-12T21:42:26.872Z,"15km SSE of Ocotillo, California",earthquake,1.11,1.44,,0,reviewed,ci,ci
+1997-02-02T02:20:20.210Z,36.198,-120.2808333,9.534,3.9,mw,63,62,0.07207,0.07,nc,nc493647,2016-12-25T18:46:17.770Z,"9 km NE of Coalinga, California",earthquake,0.15,0.32,,3,reviewed,nc,nc
+1997-02-04T23:45:45.270Z,38.3625,-122.6486667,5.928,3.5,mw,68,41,0.02883,0.13,nc,nc494022,2016-12-25T18:53:42.420Z,"5 km ENE of Rohnert Park, California",earthquake,0.17,0.41,,3,reviewed,nc,nc
+1997-02-05T00:25:41.060Z,38.3641667,-122.651,6.508,3.7,mw,58,42,0.02613,0.12,nc,nc494027,2016-12-25T18:54:02.220Z,"5 km ENE of Rohnert Park, California",earthquake,0.17,0.42,,3,reviewed,nc,nc
+1997-02-07T06:59:49.340Z,33.5028333,-116.5738333,0.775,3.91,ml,55,31,,0.41,ci,ci7058729,2016-02-12T01:33:28.258Z,"11km ESE of Anza, California",earthquake,0.39,1.03,,0,reviewed,ci,ci
+1997-02-10T23:26:28.880Z,37.565,-118.8605,7.515,4.2,mw,31,128,0.03514,0.15,nc,nc494572,2016-12-25T19:09:27.110Z,"13 km W of Aspen Springs, California",earthquake,0.55,0.82,,3,reviewed,nc,nc
+1997-02-12T03:05:00.720Z,32.5931667,-115.9228333,14.047,3.58,ml,28,199,0.05397,0.54,ci,ci7059153,2016-02-13T05:17:35.161Z,"17km SSE of Ocotillo, California",earthquake,1.39,1.34,,0,reviewed,ci,ci
+1997-02-15T04:22:10.180Z,36.072,-117.634,1.25,3.88,ml,0,87.5,,0.212,ci,ci7059434,2016-02-12T04:05:21.461Z,"28km E of Coso Junction, California",earthquake,,0.214,,100,reviewed,ci,ci
+1997-02-15T08:13:47.980Z,36.0785,-117.6381667,0.595,3.75,ml,35,169,0.1168,0.19,ci,ci7059455,2016-02-11T23:03:28.438Z,"28km E of Coso Junction, California",earthquake,0.8,0.87,,0,reviewed,ci,ci
+1997-02-21T13:23:25.010Z,34.4035,-119.7188333,-0.949,3.51,ml,35,116,,0.61,ci,ci7060006,2016-02-13T07:51:48.844Z,"3km SW of Santa Barbara, California",earthquake,0.98,2.99,,0,reviewed,ci,ci
+1997-02-23T03:43:33.280Z,33.729,-116.046,6.078,3.87,ml,45,54,,0.23,ci,ci7060178,2016-02-12T01:34:24.927Z,"13km ENE of Coachella, California",earthquake,0.36,1.85,,0,reviewed,ci,ci
+1997-02-24T16:26:54.770Z,37.5706667,-118.8541667,7.647,3.56,md,26,126,0.02793,0.03,nc,nc496025,2016-12-25T19:54:19.300Z,"12 km W of Aspen Springs, California",earthquake,0.33,0.53,0.08,107,reviewed,nc,nc
+1997-02-24T18:13:25.490Z,37.5698333,-118.8536667,7.35,4.1,mw,29,68,0.02793,0.03,nc,nc496064,2016-12-25T19:55:52.460Z,"12 km W of Aspen Springs, California",earthquake,0.3,0.47,,2,reviewed,nc,nc
+1997-03-08T15:36:51.880Z,36.092,-117.664,-0.436,3.6,mh,0,140.2,0.1061,0.193,ci,ci7061511,2016-02-12T11:26:05.777Z,"26km ENE of Coso Junction, California",earthquake,,0.283,,0,reviewed,ci,ci
+1997-03-11T06:30:16.330Z,37.7125,-122.5673333,5.105,3.56,md,77,107,0.1045,0.05,nc,nc497456,2016-12-25T20:43:43.300Z,"7 km WNW of Broadmoor, California",earthquake,0.18,0.49,0.08,131,reviewed,nc,nc
+1997-03-11T06:33:53.420Z,37.7136667,-122.5675,4.845,3.53,md,78,107,0.1054,0.05,nc,nc497458,2016-12-25T20:44:17.880Z,"8 km WNW of Broadmoor, California",earthquake,0.15,0.46,0.09,169,reviewed,nc,nc
+1997-03-18T16:19:23.100Z,34.971,-116.826,-0.029,3.85,ml,0,37.7,,0.208,ci,ci7062535,2016-02-12T19:15:02.609Z,"20km ENE of Barstow, California",earthquake,,0.764,,36,reviewed,ci,ci
+1997-03-22T11:31:49.340Z,36.8376667,-121.4091667,8.935,4.2,mw,90,29,0.01892,0.09,nc,nc498938,2016-12-25T21:19:59.930Z,"1 km SSW of Hollister, California",earthquake,0.14,0.23,,5,reviewed,nc,nc
+1997-03-27T11:30:06.990Z,38.15,-121.9335,21.335,3.57,md,70,65,0.1036,0.09,nc,nc499625,2016-12-25T21:36:07.680Z,"13 km SE of Suisun, California",earthquake,0.21,0.17,0.11,195,reviewed,nc,nc
+1997-03-27T15:39:49.000Z,38.151,-121.9306667,21.425,3.7,mw,70,57,0.1018,0.08,nc,nc499656,2016-12-25T21:37:19.790Z,"13 km SE of Suisun, California",earthquake,0.22,0.19,,4,reviewed,nc,nc
+1997-03-27T22:43:20.630Z,40.3306667,-121.9798333,8.02,4.41,md,7,225,0.1786,0.04,nc,nc30130352,2023-07-07T07:25:41.083Z,"14km SW of Manton, CA",earthquake,0.65,5.19,0.252,10,reviewed,nc,nc
+1997-03-27T22:47:53.010Z,38.151,-121.9328333,21.675,3.6,md,70,65,0.1036,0.08,nc,nc499729,2016-12-25T21:39:38.500Z,"13 km SE of Suisun, California",earthquake,0.19,0.17,0.11,155,reviewed,nc,nc
+1997-04-01T01:36:54.860Z,38.1508333,-121.93,21.385,3.65,md,70,72,0.1009,0.07,nc,nc500112,2016-12-25T21:51:42.360Z,"13 km SE of Suisun, California",earthquake,0.22,0.16,0.14,195,reviewed,nc,nc
+1997-04-01T08:24:57.630Z,40.555,-116.248,5,3.6,ml,,,,1.14,us,usp0007zt5,2014-11-07T01:02:26.648Z,"21 km SW of Carlin, NV",earthquake,,,,,reviewed,us,us
+1997-04-05T05:57:19.840Z,40.535,-124.7973333,12.704,4.2,mw,72,246,0.3559,0.11,nc,nc500469,2016-12-25T22:05:02.430Z,"45 km W of Ferndale, California",earthquake,0.59,0.98,,4,reviewed,nc,nc
+1997-04-14T11:20:53.630Z,38.0721667,-118.7305,8.172,4.04,md,43,89,0.2532,0.07,nc,nc30131473,2016-12-25T22:43:43.900Z,"35 km NW of Benton, California",earthquake,0.32,1.64,0.1,120,reviewed,nc,nc
+1997-04-16T16:41:03.480Z,36.8806667,-121.6138333,7.083,3.55,md,79,53,0.01802,0.09,nc,nc30131608,2016-12-25T22:52:16.630Z,"2 km ESE of Aromas, California",earthquake,0.13,0.24,0.11,122,reviewed,nc,nc
+1997-04-17T14:39:38.250Z,40.369,-116.177,5,4.3,ml,,,,0.98,us,usp00080r1,2014-11-07T01:02:35.610Z,"34 km E of Crescent Valley, Nevada",earthquake,,,,,reviewed,us,us
+1997-04-21T07:38:47.040Z,34.975,-116.812,-0.279,3.55,ml,0,98.4,,0.204,ci,ci9008328,2016-02-12T08:57:39.150Z,"21km ENE of Barstow, California",earthquake,,1.006,,32,reviewed,ci,ci
+1997-04-26T01:49:35.200Z,37.16,-115.937,5,4.3,ml,,,,0.91,us,usp000819b,2014-11-07T01:02:38.500Z,"56 km SSW of Rachel, Nevada",earthquake,,,,,reviewed,us,us
+1997-04-26T10:40:29.780Z,34.375,-118.671,14.052,3.97,ml,0,23.5,,0.257,ci,ci3295648,2016-02-13T00:21:17.782Z,"12km ESE of Piru, California",earthquake,,0.124,,100,reviewed,ci,ci
+1997-04-26T11:55:47.510Z,34.373,-118.665,14.673,3.83,ml,0,23.6,,0.297,ci,ci9008791,2016-02-12T01:39:00.038Z,"12km SW of Valencia, California",earthquake,,0.075,,100,reviewed,ci,ci
+1997-04-27T11:31:20.880Z,34.38,-118.641,13.142,3.64,ml,0,22.4,,0.217,ci,ci9008951,2018-07-09T17:32:24.620Z,"10km SW of Valencia, California",earthquake,,0.178,,100,reviewed,ci,ci
+1997-04-27T11:31:51.220Z,34.372,-118.647,13.919,3.68,ml,0,44,0.09649,0.198,ci,ci3295658,2016-02-12T08:58:13.964Z,"12km SW of Valencia, California",earthquake,,0.579,,72,reviewed,ci,ci
+1997-05-06T19:12:53.760Z,35.453,-118.431,4.97,4.49,ml,0,17.9,,0.253,ci,ci9009850,2016-02-12T14:05:31.091Z,"16km SSE of Bodfish, California",earthquake,,0.768,,100,reviewed,ci,ci
+1997-05-11T00:16:28.610Z,33.974,-116.672,15.359,3.81,ml,0,20.9,,0.214,ci,ci9010203,2016-02-12T04:11:32.145Z,"12km SW of Morongo Valley, California",earthquake,,0.489,,100,reviewed,ci,ci
+1997-05-16T01:23:19.830Z,40.612,-114.986,5,4.4,ml,,,,1.3,us,usp00082c8,2014-11-07T01:02:47.144Z,"43 km ESE of Lamoille, Nevada",earthquake,,,,,reviewed,us,us
+1997-05-16T10:34:36.850Z,32.223,-116.686,5.582,3.55,ml,0,262.6,0.4559,0.305,ci,ci9010708,2016-02-12T21:49:29.522Z,"22km E of Primo Tapia, B.C., MX",earthquake,,,,13,reviewed,ci,ci
+1997-05-23T06:48:32.130Z,34.972,-116.809,-0.179,3.61,ml,0,38.7,,0.207,ci,ci9011341,2016-02-12T16:41:18.378Z,"21km ENE of Barstow, California",earthquake,,0.94,,100,reviewed,ci,ci
+1997-05-23T14:38:41.690Z,33.07,-116.459,12.887,3.51,ml,0,60,0.1306,0.274,ci,ci9011379,2016-02-12T01:41:35.745Z,"13km E of Julian, California",earthquake,,0.288,,100,reviewed,ci,ci
+1997-05-24T04:36:13.260Z,35.797,-117.637,4.534,3.95,ml,0,40.3,,0.167,ci,ci9011429,2016-02-13T07:58:22.142Z,"20km N of Ridgecrest, California",earthquake,,0.144,,100,reviewed,ci,ci
+1997-05-29T10:21:06.820Z,37.117,-121.5201667,7.551,3.59,ml,104,89,0.003604,0.07,nc,nc506875,2016-12-26T01:11:08.100Z,"8 km ENE of San Martin, California",earthquake,0.13,0.3,,0,reviewed,nc,nc
+1997-05-29T18:28:44.090Z,37.119,-121.5223333,7.651,3.52,md,106,89,0.005405,0.06,nc,nc506932,2016-12-26T01:13:32.830Z,"8 km ENE of San Martin, California",earthquake,0.12,0.28,0.11,224,reviewed,nc,nc
+1997-06-05T22:43:18.290Z,35.97,-117.984,4.108,3.66,ml,0,60.7,0.08466,0.146,ci,ci9012603,2016-02-13T10:29:17.411Z,"8km WNW of Little Lake, California",earthquake,,6.042,,8,reviewed,ci,ci
+1997-06-06T20:06:29.410Z,34.99,-116.948,4.461,3.68,ml,0,78.5,,0.241,ci,ci9012662,2016-02-11T23:10:05.019Z,"12km NE of Barstow, California",earthquake,,3.129,,7,reviewed,ci,ci
+1997-06-06T20:07:18.980Z,32.835,-118.003,5.784,3.68,ml,0,190,,0.312,ci,ci9012651,2016-02-13T00:23:58.991Z,"32km E of San Clemente Is. (SE tip), California",earthquake,,,,7,reviewed,ci,ci
+1997-06-14T19:48:19.800Z,36.639,-115.823,5,3.5,ml,,,,1.35,us,usp00083h0,2016-02-13T05:25:38.877Z,"15 km WNW of Indian Springs, Nevada",earthquake,,,,,reviewed,us,us
+1997-06-20T05:38:55.010Z,32.685,-118.137,5.83,4.18,ml,0,206.3,,0.488,ci,ci9013626,2016-02-11T23:10:38.855Z,"25km SE of San Clemente Is. (SE tip), California",earthquake,,,,80,reviewed,ci,ci
+1997-06-20T11:17:40.960Z,32.721,-118.132,5.83,3.5,ml,0,214.7,,0.462,ci,ci9013656,2016-02-12T01:43:28.123Z,"23km ESE of San Clemente Is. (SE tip), California",earthquake,,,,77,reviewed,ci,ci
+1997-06-23T07:57:27.200Z,32.734,-115.432,16.159,3.52,ml,0,148.1,0.1275,0.297,ci,ci9013950,2016-02-13T10:30:13.956Z,"9km NE of Calexico, California",earthquake,,0.774,,100,reviewed,ci,ci
+1997-06-27T20:17:45.850Z,35.442,-118.311,4.356,3.65,ml,0,34.1,,0.142,ci,ci9014396,2016-02-12T14:08:50.409Z,"23km SE of Bodfish, California",earthquake,,4.61,,100,reviewed,ci,ci
+1997-06-28T14:12:51.670Z,39.728,-118.067,5,3.5,ml,,,,0.82,us,usp000843f,2014-11-07T01:03:00.986Z,"60 km SE of Lovelock, Nevada",earthquake,,,,,reviewed,us,us
+1997-06-28T21:45:25.100Z,34.168,-117.336,8.892,4.18,ml,0,22.2,,0.261,ci,ci9014489,2016-02-11T23:11:14.410Z,"2km NNE of Muscoy, California",earthquake,,0.173,,100,reviewed,ci,ci
+1997-06-30T22:35:27.050Z,39.68,-118.066,5,3.5,ml,,,,1.26,us,usp0008465,2014-11-07T01:03:01.391Z,"63 km ENE of Fallon Station, Nevada",earthquake,,,,,reviewed,us,us
+1997-07-03T17:49:37.580Z,35.791,-117.638,3.934,4.25,ml,0,30.9,,0.177,ci,ci9014887,2016-02-13T10:30:44.470Z,"19km N of Ridgecrest, California",earthquake,,0.107,,100,reviewed,ci,ci
+1997-07-03T19:17:50.970Z,32.193,-115.412,5.972,3.52,ml,0,231.2,0.527,0.516,ci,ci9014900,2016-02-13T08:01:16.673Z,"23km W of Alberto Oviedo Mota, B.C., MX",earthquake,,,,87,reviewed,ci,ci
+1997-07-05T12:42:38.300Z,32.712,-115.416,19.812,3.5,ml,0,154.8,0.1504,0.29,ci,ci3296374,2016-02-12T01:44:29.646Z,"8km NE of Mexicali, B.C., MX",earthquake,,1.026,,100,reviewed,ci,ci
+1997-07-12T18:05:40.760Z,34.156,-117.328,9.142,3.51,ml,0,24.7,,0.246,ci,ci9015982,2016-02-12T21:52:30.587Z,"2km E of Muscoy, California",earthquake,,0.205,,100,reviewed,ci,ci
+1997-07-14T06:11:11.780Z,37.1815,-122.322,15.834,3.5,mw,92,164,0.02703,0.1,nc,nc512654,2016-12-26T04:51:36.110Z,"9 km SSE of Pescadero, California",earthquake,0.36,0.38,,4,reviewed,nc,nc
+1997-07-17T19:46:37.230Z,36.9636667,-121.5945,7.277,3.9,mw,90,20,0.01081,0.11,nc,nc513318,2016-12-26T05:09:42.650Z,"5 km SSW of Gilroy, California",earthquake,0.14,0.35,,3,reviewed,nc,nc
+1997-07-23T03:18:03.740Z,40.9051667,-123.372,24.542,4,mw,57,38,0.2712,0.18,nc,nc513930,2016-12-26T05:34:49.390Z,"13 km ENE of Trinity Village, California",earthquake,0.29,2.04,,3,reviewed,nc,nc
+1997-07-26T10:24:16.900Z,34.159,-117.329,8.702,3.73,ml,0,24.9,,0.275,ci,ci9017623,2016-02-12T21:53:35.382Z,"2km ENE of Muscoy, California",earthquake,,0.212,,100,reviewed,ci,ci
+1997-07-30T01:31:20.620Z,37.6341667,-118.857,3.428,3.53,ml,35,55,0.01712,0.06,nc,nc514663,2016-12-26T06:02:53.930Z,"10 km E of Mammoth Lakes, California",earthquake,0.22,0.33,,0,reviewed,nc,nc
+1997-07-31T11:43:25.250Z,32.399,-115.184,5.983,3.56,ml,0,209.1,0.3785,0.364,ci,ci9018229,2016-02-11T23:13:14.367Z,"5km N of Delta, B.C., MX",earthquake,,,,71,reviewed,ci,ci
+1997-08-06T11:04:37.340Z,36.98,-121.4663333,6.408,3.7,mw,99,45,0.04775,0.09,nc,nc515957,2016-12-26T07:16:36.630Z,"9 km ESE of Gilroy, California",earthquake,0.14,0.35,,4,reviewed,nc,nc
+1997-08-06T19:29:26.660Z,40.7491667,-124.45,21.018,4.3,mw,51,214,0.2865,0.1,nc,nc516026,2016-12-26T07:20:34.300Z,"19 km WNW of Indianola, California",earthquake,0.47,0.7,,3,reviewed,nc,nc
+1997-08-12T12:34:30.080Z,32.835,-118.397,17.113,3.61,ml,0,198.2,,0.26,ci,ci9019599,2016-02-13T05:29:40.853Z,"5km WNW of San Clemente Is. (SE tip), California",earthquake,,2.911,,100,reviewed,ci,ci
+1997-08-21T15:35:33.610Z,38.588,-118.496,10,3.9,mwr,,,,0.86,us,usp00086j4,2016-02-12T14:14:48.242Z,"13 km ENE of Hawthorne, Nevada",earthquake,,,,,reviewed,us,brk
+1997-08-21T16:36:47.290Z,38.563,-118.489,10,4.4,mwr,,,,1,us,usp00086ja,2016-02-13T05:30:29.193Z,"12 km ENE of Hawthorne, Nevada",earthquake,,,,,reviewed,us,brk
+1997-08-29T15:48:20.150Z,41.5856667,-120.594,44.438,4.15,md,37,264,0.7387,0.21,nc,nc519094,2016-12-26T08:53:18.813Z,"Northern California",earthquake,3.94,2.08,0.13,44,reviewed,nc,nc
+1997-09-01T00:36:21.690Z,35.45,-118.433,5.167,3.5,ml,0,30.3,,0.22,ci,ci9021959,2016-02-12T16:48:20.711Z,"16km SSE of Bodfish, California",earthquake,,0.856,,100,reviewed,ci,ci
+1997-09-12T13:36:54.110Z,36.864,-116.249,10,4,md,,,,0.62,us,usp00087ev,2016-02-12T21:56:27.786Z,"45 km E of Beatty, Nevada",earthquake,,,,,reviewed,us,ren
+1997-09-12T17:08:23.150Z,36.7841667,-121.501,7.26,3.5,mw,71,35,0.03153,0.11,nc,nc520878,2016-12-26T10:01:20.520Z,"7 km SSE of San Juan Bautista, California",earthquake,0.15,0.31,,3,reviewed,nc,nc
+1997-09-19T22:37:14.470Z,34.141,-116.856,8.674,4.11,ml,0,25,,0.27,ci,ci9023927,2016-02-12T14:16:46.338Z,"12km SSE of Big Bear Lake, California",earthquake,,0.351,,100,reviewed,ci,ci
+1997-09-28T15:57:22.950Z,34.301,-116.452,6.543,4.42,ml,0,40.7,,0.238,ci,ci9024626,2016-02-12T09:08:07.405Z,"21km N of Yucca Valley, California",earthquake,,0.589,,100,reviewed,ci,ci
+1997-09-28T20:07:31.540Z,37.6343333,-118.9171667,5.494,3.54,md,23,65,0.01441,0.05,nc,nc30144592,2016-12-26T12:04:04.531Z,"5 km ESE of Mammoth Lakes, California",earthquake,0.26,0.4,0.35,5,reviewed,nc,nc
+1997-10-14T22:31:33.740Z,34.11,-117.432,2.48,3.87,ml,0,24.9,,0.337,ci,ci9026401,2016-02-12T11:39:39.774Z,"3km ENE of Fontana, California",earthquake,,0.094,,100,reviewed,ci,ci
+1997-10-23T05:30:14.840Z,37.9686667,-118.687,8.069,3.52,md,43,210,0.2685,0.07,nc,nc528055,2016-12-26T16:10:20.790Z,"24 km NW of Benton, California",earthquake,0.48,1.6,0.09,87,reviewed,nc,nc
+1997-10-25T08:54:49.360Z,39.6038333,-122.0625,14.739,4,mw,120,20,0.3486,0.28,nc,nc528522,2016-12-26T16:29:25.380Z,"11 km E of Artois, California",earthquake,0.27,0.52,,3,reviewed,nc,nc
+1997-10-29T10:00:25.920Z,37.5711667,-118.4116667,10.184,3.7,mw,29,119,0.03423,0.06,nc,nc529540,2016-12-26T17:18:05.170Z,"20 km NE of Mesa, California",earthquake,0.84,1.04,,3,reviewed,nc,nc
+1997-10-30T06:35:58.530Z,37.845,-118.231,1.4,3.5,ml,,,,,us,usp00089sr,2014-11-07T01:03:46.997Z,"21 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-10-30T21:11:08.560Z,36.7168333,-121.0121667,0.577,3.8,mw,82,57,0.07207,0.28,nc,nc529955,2016-12-26T17:42:01.330Z,"28 km ESE of Tres Pinos, California",earthquake,0.29,2.44,,3,reviewed,nc,nc
+1997-11-02T08:34:22.320Z,37.831,-118.238,1.4,4.2,mwr,,,,,us,usp00089x6,2016-02-11T20:42:24.605Z,"21 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-02T09:14:53.830Z,37.834,-118.232,0.1,3.9,mw,,,,,us,usp00089xb,2016-02-12T11:40:31.881Z,"21 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-02T11:09:28.930Z,37.84,-118.163,5,3.6,ml,,,,0.9,us,usp00089xn,2016-02-12T11:40:33.317Z,"20 km NNW of Dyer, Nevada",earthquake,,,,,reviewed,us,us
+1997-11-02T15:28:16.220Z,37.831,-118.237,3.8,3.5,ml,,,,,us,usp00089yj,2016-02-12T11:40:38.330Z,"21 km E of Benton, California",earthquake,,,,,reviewed,nc,us
+1997-11-02T16:22:53.270Z,37.835,-118.273,6.3,4.2,mwr,,,,,us,usp00089yr,2016-02-11T23:18:29.190Z,"18 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-02T17:49:49.920Z,37.859,-118.17,7.4,3.5,ml,,,,,us,usp00089yx,2014-11-07T01:03:50.483Z,"23 km NNW of Dyer, Nevada",earthquake,,,,,reviewed,nc,us
+1997-11-02T17:54:04.890Z,37.85,-118.216,1.5,3.8,mwr,,,,,us,usp00089yy,2016-02-13T00:32:18.097Z,"23 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-02T19:04:45.900Z,37.868,-118.21,1.9,3.5,ml,,,,,us,usp00089z5,2016-02-12T19:29:52.005Z,"24 km ENE of Benton, California",earthquake,,,,,reviewed,nc,us
+1997-11-02T19:35:54.690Z,37.818,-118.267,1.5,3.6,ml,,,,,us,usp00089z9,2016-02-12T19:29:53.207Z,"18 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-02T21:21:49.640Z,37.87,-118.174,1.4,3.5,ml,,,,,us,usp00089zj,2016-02-12T19:29:54.423Z,"24 km NNW of Dyer, Nevada",earthquake,,,,,reviewed,nc,us
+1997-11-02T22:29:45.500Z,37.848,-118.228,1.4,3.8,mwr,,,,,us,usp00089zp,2016-02-12T11:40:40.909Z,"22 km E of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-04T14:36:21.790Z,34.1036667,-117.43,4.36,3.57,ml,74,27,,0.22,ci,ci9029821,2016-04-02T18:09:59.566Z,"3km ENE of Fontana, CA",earthquake,0.26,0.55,,100,reviewed,ci,ci
+1997-11-05T17:49:28.280Z,39.9468333,-120.866,-0.909,4.4,mw,231,177,0.4973,0.36,nc,nc531880,2016-12-26T19:03:57.400Z,"3 km ENE of East Quincy, California",earthquake,0.43,0.72,,4,reviewed,nc,nc
+1997-11-05T23:00:08.180Z,37.241,-117.86,4.472,4.21,ml,0,199.5,,0.172,ci,ci9030105,2016-02-13T00:32:38.191Z,"39km ENE of Big Pine, California",earthquake,,,,86,reviewed,ci,ci
+1997-11-06T04:33:43.460Z,34.979,-116.95,4.151,3.85,ml,0,41.4,0.07367,0.166,ci,ci9030140,2016-02-12T16:52:08.926Z,"11km NE of Barstow, California",earthquake,,0.222,,100,reviewed,ci,ci
+1997-11-07T08:58:28.260Z,37.863,-118.216,1.7,3.5,ml,,,,,us,usp0008a7s,2016-02-13T05:34:47.501Z,"23 km ENE of Benton, California",earthquake,,,,,reviewed,nc,us
+1997-11-10T01:35:43.750Z,37.862,-118.21,0.7,3.8,ml,,,,,us,usp0008ad2,2016-02-12T21:59:52.997Z,"23 km ENE of Benton, California",earthquake,,,,,reviewed,nc,brk
+1997-11-11T20:33:52.500Z,37.891,-118.15,5,3.5,ml,,,,0.95,us,usp0008age,2016-02-12T09:10:25.788Z,"25 km NNW of Dyer, Nevada",earthquake,,,,,reviewed,us,brk
+1997-11-13T19:42:22.080Z,37.6475,-118.8973333,3.426,3.9,mw,33,90,0.00991,0.07,nc,nc534141,2016-12-26T21:07:43.560Z,"6 km E of Mammoth Lakes, California",earthquake,0.21,0.34,,3,reviewed,nc,nc
+1997-11-14T06:53:28.900Z,35.657,-118.272,10.546,3.6,ml,0,56.1,0.04543,0.159,ci,ci9031252,2016-02-13T10:38:22.960Z,"18km ESE of Wofford Heights, California",earthquake,,0.439,,100,reviewed,ci,ci
+1997-11-15T06:42:30.220Z,37.216,-117.95,4.306,3.54,ml,0,223.9,,0.216,ci,ci9031318,2016-02-12T06:45:27.089Z,"31km E of Big Pine, California",earthquake,,,,98,reviewed,ci,ci
+1997-11-22T01:33:18.720Z,38.8866667,-123.2165,0.451,3.8,mw,44,74,0.05676,0.08,nc,nc40044248,2016-12-27T00:52:08.020Z,"12 km SW of Hopland, California",earthquake,0.17,1.27,,2,reviewed,nc,nc
+1997-11-22T02:22:46.070Z,38.8906667,-123.2193333,0.305,3.5,md,45,74,0.05405,0.07,nc,nc40044254,2016-12-27T00:52:38.440Z,"12 km SW of Hopland, California",earthquake,0.16,1.1,0.14,64,reviewed,nc,nc
+1997-11-22T19:02:04.580Z,37.6363333,-118.9185,4.744,3.7,ml,38,45,0.01622,0.05,nc,nc30152588,2016-12-27T01:46:10.920Z,"4 km ESE of Mammoth Lakes, California",earthquake,0.17,0.29,,1,reviewed,nc,nc
+1997-11-23T02:19:50.400Z,37.6408333,-118.9508333,4.813,3.73,ml,39,67,0.01532,0.07,nc,nc537092,2016-12-27T02:35:41.130Z,"2 km ESE of Mammoth Lakes, California",earthquake,0.23,0.31,,1,reviewed,nc,nc
+1997-11-23T06:57:03.170Z,37.6341667,-118.9465,4.489,3.83,ml,37,57,0.01622,0.06,nc,nc537210,2016-12-27T02:57:41.390Z,"California-Nevada border region",earthquake,0.22,0.29,,1,reviewed,nc,nc
+1997-11-24T00:44:35.190Z,37.635,-118.9545,4.869,3.68,ml,38,59,0.00991,0.07,nc,nc537495,2016-12-27T03:34:43.580Z,"2 km SE of Mammoth Lakes, California",earthquake,0.23,0.32,,1,reviewed,nc,nc
+1997-11-24T12:47:18.060Z,37.6353333,-118.943,5.334,3.78,ml,37,58,0.01892,0.05,nc,nc537727,2016-12-27T04:03:41.280Z,"2 km ESE of Mammoth Lakes, California",earthquake,0.23,0.32,,1,reviewed,nc,nc
+1997-11-28T14:51:37.980Z,32.274,-115.301,5.997,3.71,ml,0,223.5,0.519,0.439,ci,ci9032954,2016-02-11T23:20:07.181Z,"13km WNW of Alberto Oviedo Mota, B.C., MX",earthquake,,,,9,reviewed,ci,ci
+1997-12-03T00:19:18.970Z,37.6366667,-118.9315,3.194,3.85,ml,37,63,0.02523,0.06,nc,nc540498,2016-12-27T08:33:38.850Z,"3 km ESE of Mammoth Lakes, California",earthquake,0.2,0.26,,1,reviewed,nc,nc
+1997-12-03T11:46:42.970Z,37.6371667,-118.9343333,2.804,3.8,ml,39,58,0.02613,0.07,nc,nc540630,2016-12-27T08:47:16.930Z,"3 km ESE of Mammoth Lakes, California",earthquake,0.21,0.28,,0,reviewed,nc,nc
+1997-12-04T21:38:03.080Z,37.6353333,-118.9565,4.709,3.8,mw,39,60,0.008108,0.06,nc,nc541059,2016-12-27T09:25:37.100Z,"2 km SE of Mammoth Lakes, California",earthquake,0.23,0.31,,2,reviewed,nc,nc
+1997-12-05T17:04:38.920Z,34.097,-116.996,3.069,4.08,ml,0,21.7,,0.339,ci,ci9033757,2016-02-11T20:44:10.578Z,"8km NNE of Yucaipa, California",earthquake,,0.121,,100,reviewed,ci,ci
+1997-12-06T10:56:14.790Z,37.2976667,-120.1943333,4.548,3.64,md,7,218,1.055,0.06,nc,nc51034505,2016-12-27T10:01:10.226Z,"9 km NNE of Le Grand, California",earthquake,4.69,9.43,,1,reviewed,nc,nc
+1997-12-08T12:22:04.350Z,37.425,-119.4391667,16.186,4.02,md,4,354,0.473,0.03,nc,nc51034902,2016-12-27T10:35:51.332Z,"15 km NE of Bass Lake, California",earthquake,6.26,6.24,,1,reviewed,nc,nc
+1997-12-09T01:10:12.620Z,32.337,-115.263,5.997,4.01,ml,0,216.2,0.4647,0.425,ci,ci9034200,2016-02-12T09:11:56.648Z,"7km WSW of Delta, B.C., MX",earthquake,,,,100,reviewed,ci,ci
+1997-12-10T05:12:02.470Z,37.6306667,-118.8911667,3.272,3.7,ml,33,77,0.00991,0.06,nc,nc542415,2016-12-27T11:00:43.050Z,"7 km ESE of Mammoth Lakes, California",earthquake,0.24,0.28,,0,reviewed,nc,nc
+1997-12-11T18:10:00.550Z,37.635,-118.9448333,4.193,3.66,ml,38,73,0.01712,0.06,nc,nc30156583,2016-12-27T11:46:45.780Z,"2 km ESE of Mammoth Lakes, California",earthquake,0.22,0.29,,0,reviewed,nc,nc
+1997-12-15T22:42:42.110Z,40.3165,-124.5551667,21.296,4.2,mw,32,234,0.2009,0.1,nc,nc544051,2016-12-27T12:53:57.130Z,"37 km SW of Ferndale, California",earthquake,1.04,0.44,,3,reviewed,nc,nc
+1997-12-18T21:19:35.230Z,40.2916667,-124.5095,4.306,4.4,ml,34,232,0.1604,0.21,nc,nc544743,2016-12-27T13:33:50.470Z,"37 km SSW of Ferndale, California",earthquake,1.32,0.88,,11,reviewed,nc,nc
+1997-12-19T07:07:01.290Z,36.456,-117.659,4.497,3.73,ml,0,126.2,,0.305,ci,ci9035535,2016-02-12T16:55:17.982Z,"36km ENE of Olancha, California",earthquake,,,,98,reviewed,ci,ci
+1997-12-19T17:45:03.700Z,37.6381667,-118.9716667,4.502,3.82,ml,37,63,0.008108,0.06,nc,nc544926,2016-12-27T13:47:56.760Z,"1 km S of Mammoth Lakes, California",earthquake,0.25,0.33,,8,reviewed,nc,nc
+1997-12-26T12:56:26.000Z,37.6281667,-118.868,2.912,3.81,ml,34,69,0.01982,0.05,nc,nc546348,2016-12-27T15:23:15.480Z,"9 km ESE of Mammoth Lakes, California",earthquake,0.24,0.31,,4,reviewed,nc,nc
+1997-12-26T15:05:32.290Z,33.32,-115.689,10.193,3.68,ml,0,40.6,,0.339,ci,ci9036250,2016-02-11T20:45:31.577Z,"5km SE of Bombay Beach, California",earthquake,,0.519,,100,reviewed,ci,ci
+1997-12-27T16:56:41.230Z,33.312,-115.695,2.003,3.53,ml,0,40,,0.388,ci,ci9036406,2016-02-12T19:33:15.996Z,"6km SE of Bombay Beach, California",earthquake,,0.259,,97,reviewed,ci,ci
+1997-12-29T20:02:32.690Z,37.6023333,-118.9128333,5.804,4.1,mw,34,91,0.00991,0.04,nc,nc30159197,2016-12-27T16:30:03.540Z,"7 km SE of Mammoth Lakes, California",earthquake,0.15,0.25,,5,reviewed,nc,nc
+1997-12-31T12:22:45.060Z,33.192,-115.608,10.282,4.07,ml,0,40.1,,0.358,ci,ci9036954,2016-02-12T14:21:45.418Z,"10km WSW of Niland, California",earthquake,,0.436,,100,reviewed,ci,ci
+1997-12-31T20:39:52.670Z,37.6346667,-118.8601667,1.942,3.63,ml,23,85,0.01982,0.07,nc,nc30222552,2016-12-27T17:33:07.000Z,"9 km E of Mammoth Lakes, California",earthquake,0.26,0.36,,5,reviewed,nc,nc
