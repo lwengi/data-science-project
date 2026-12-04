@@ -1,0 +1,479 @@
+{
+  "scope": {
+    "source": "USGS ComCat FDSN Event Web Service",
+    "start_year": 1990,
+    "end_year": 2023,
+    "headline_min_magnitude": 4.5,
+    "magnitude_thresholds": [
+      4.5,
+      5.0,
+      5.5
+    ],
+    "regions": {
+      "California region": {
+        "folder": "california_region",
+        "min_latitude": 32.0,
+        "max_latitude": 43.0,
+        "min_longitude": -125.0,
+        "max_longitude": -113.0
+      },
+      "Asia-Pacific": {
+        "folder": "asia_pacific",
+        "min_latitude": -45.0,
+        "max_latitude": 55.0,
+        "min_longitude": 60.0,
+        "max_longitude": 180.0
+      }
+    }
+  },
+  "overview": [
+    {
+      "region": "Asia-Pacific",
+      "records": 122507,
+      "first_event_utc": "1990-01-01 09:03:12.880000+00:00",
+      "last_event_utc": "2023-12-31 19:19:14.340000+00:00",
+      "minimum_magnitude": 4.5,
+      "maximum_magnitude": 9.1,
+      "median_depth_km": 33.0,
+      "unique_event_ids": 122507
+    },
+    {
+      "region": "California region",
+      "records": 547,
+      "first_event_utc": "1990-01-16 20:08:20.460000+00:00",
+      "last_event_utc": "2023-12-01 07:43:27.480000+00:00",
+      "minimum_magnitude": 4.5,
+      "maximum_magnitude": 7.3,
+      "median_depth_km": 6.5,
+      "unique_event_ids": 547
+    }
+  ],
+  "trends": [
+    {
+      "region": "California region",
+      "minimum_magnitude": 4.5,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 16.08823529411765,
+      "slope_events_per_year_per_year": -0.26906035141329265,
+      "slope_ci95_low": -0.8315941820719445,
+      "slope_ci95_high": 0.29347347924535916,
+      "p_value_exploratory": 0.3372318574129539
+    },
+    {
+      "region": "California region",
+      "minimum_magnitude": 5.0,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 4.823529411764706,
+      "slope_events_per_year_per_year": -0.12009167303284951,
+      "slope_ci95_low": -0.32017589317722484,
+      "slope_ci95_high": 0.07999254711152584,
+      "p_value_exploratory": 0.23041733861780445
+    },
+    {
+      "region": "California region",
+      "minimum_magnitude": 5.5,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 1.7352941176470589,
+      "slope_events_per_year_per_year": -0.05637891520244463,
+      "slope_ci95_low": -0.1658154029755735,
+      "slope_ci95_high": 0.05305757257068425,
+      "p_value_exploratory": 0.30186589331677766
+    },
+    {
+      "region": "Asia-Pacific",
+      "minimum_magnitude": 4.5,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 3603.1470588235293,
+      "slope_events_per_year_per_year": 56.70939648586706,
+      "slope_ci95_low": 31.155294680659765,
+      "slope_ci95_high": 82.26349829107436,
+      "p_value_exploratory": 7.96288321830498e-05
+    },
+    {
+      "region": "Asia-Pacific",
+      "minimum_magnitude": 5.0,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 957.0588235294117,
+      "slope_events_per_year_per_year": 1.3188693659281894,
+      "slope_ci95_low": -5.760727178676841,
+      "slope_ci95_high": 8.398465910533218,
+      "p_value_exploratory": 0.7068502614946688
+    },
+    {
+      "region": "Asia-Pacific",
+      "minimum_magnitude": 5.5,
+      "n_years": 34,
+      "hac_lag": 3,
+      "mean_annual_count": 267.3235294117647,
+      "slope_events_per_year_per_year": -1.5378151260504203,
+      "slope_ci95_low": -3.357769022971522,
+      "slope_ci95_high": 0.2821387708706813,
+      "p_value_exploratory": 0.09487870801768679
+    }
+  ],
+  "generated_at_utc": "2026-12-04T03:57:12.926153+00:00",
+  "california_reconciliation": [
+    {
+      "status": "matched_identical",
+      "records": 546
+    },
+    {
+      "status": "matched_updated",
+      "records": 1
+    },
+    {
+      "status": "historical_only",
+      "records": 0
+    },
+    {
+      "status": "fresh_only",
+      "records": 0
+    }
+  ],
+  "california_revised_fields": [
+    {
+      "field": "origin time",
+      "records_with_difference": 0
+    },
+    {
+      "field": "magnitude",
+      "records_with_difference": 1
+    },
+    {
+      "field": "latitude",
+      "records_with_difference": 0
+    },
+    {
+      "field": "longitude",
+      "records_with_difference": 0
+    },
+    {
+      "field": "depth",
+      "records_with_difference": 0
+    }
+  ],
+  "deep_event_comparison": [
+    {
+      "region": "California region",
+      "total_records": 547,
+      "records_with_depth": 547,
+      "deep_events_gt_70_km": 0,
+      "deep_event_share": 0.0,
+      "deep_event_share_ci95_low": 0.0,
+      "deep_event_share_ci95_high": 0.00697380118939916,
+      "median_depth_km": 6.5,
+      "depth_iqr_km": 6.2935
+    },
+    {
+      "region": "Asia-Pacific",
+      "total_records": 122507,
+      "records_with_depth": 122507,
+      "deep_events_gt_70_km": 27704,
+      "deep_event_share": 0.22614217963055172,
+      "deep_event_share_ci95_low": 0.22380823694717406,
+      "deep_event_share_ci95_high": 0.22849329652524247,
+      "median_depth_km": 33.0,
+      "depth_iqr_km": 50.3
+    }
+  ],
+  "period_comparisons": [
+    {
+      "comparison": "equal 11-year windows",
+      "early_start": 1990,
+      "early_end": 2000,
+      "recent_start": 2013,
+      "recent_end": 2023,
+      "n_early_years": 11,
+      "n_recent_years": 11,
+      "early_mean": 21.636363636363637,
+      "recent_mean": 13.272727272727273,
+      "difference_recent_minus_early": -8.363636363636363,
+      "difference_ci95_low": -23.77346822728151,
+      "difference_ci95_high": 7.046195500008782,
+      "welch_p_value_exploratory": 0.2681359150357653,
+      "region": "California region"
+    },
+    {
+      "comparison": "full-period split sensitivity",
+      "early_start": 1990,
+      "early_end": 2005,
+      "recent_start": 2006,
+      "recent_end": 2023,
+      "n_early_years": 16,
+      "n_recent_years": 18,
+      "early_mean": 17.875,
+      "recent_mean": 14.5,
+      "difference_recent_minus_early": -3.375,
+      "difference_ci95_low": -14.254875939031983,
+      "difference_ci95_high": 7.504875939031983,
+      "welch_p_value_exploratory": 0.5296233619068842,
+      "region": "California region"
+    },
+    {
+      "comparison": "equal 11-year windows",
+      "early_start": 1990,
+      "early_end": 2000,
+      "recent_start": 2013,
+      "recent_end": 2023,
+      "n_early_years": 11,
+      "n_recent_years": 11,
+      "early_mean": 2714.090909090909,
+      "recent_mean": 3991.181818181818,
+      "difference_recent_minus_early": 1277.090909090909,
+      "difference_ci95_low": 946.496112847346,
+      "difference_ci95_high": 1607.685705334472,
+      "welch_p_value_exploratory": 1.1289263791289146e-07,
+      "region": "Asia-Pacific"
+    },
+    {
+      "comparison": "full-period split sensitivity",
+      "early_start": 1990,
+      "early_end": 2005,
+      "recent_start": 2006,
+      "recent_end": 2023,
+      "n_early_years": 16,
+      "n_recent_years": 18,
+      "early_mean": 3005.6875,
+      "recent_mean": 4134.222222222223,
+      "difference_recent_minus_early": 1128.5347222222226,
+      "difference_ci95_low": 586.6077587479754,
+      "difference_ci95_high": 1670.4616856964699,
+      "welch_p_value_exploratory": 0.00018352256083895648,
+      "region": "Asia-Pacific"
+    }
+  ],
+  "proposal_alignment_updated_at_utc": "2026-12-04T03:57:13.621518+00:00",
+  "magnitude_completeness": [
+    {
+      "region": "California region",
+      "period": "full 1990–2023",
+      "start_year": 1990,
+      "end_year": 2023,
+      "mc_maximum_curvature": 3.6,
+      "mc_bootstrap_ci95_low": 3.6,
+      "mc_bootstrap_ci95_high": 3.6,
+      "n_events": 6052,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    },
+    {
+      "region": "California region",
+      "period": "early 1990–2005",
+      "start_year": 1990,
+      "end_year": 2005,
+      "mc_maximum_curvature": 3.6,
+      "mc_bootstrap_ci95_low": 3.5,
+      "mc_bootstrap_ci95_high": 3.6,
+      "n_events": 2999,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    },
+    {
+      "region": "California region",
+      "period": "recent 2006–2023",
+      "start_year": 2006,
+      "end_year": 2023,
+      "mc_maximum_curvature": 3.6,
+      "mc_bootstrap_ci95_low": 3.6,
+      "mc_bootstrap_ci95_high": 3.6,
+      "n_events": 3053,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    },
+    {
+      "region": "Asia-Pacific",
+      "period": "full 1990–2023",
+      "start_year": 1990,
+      "end_year": 2023,
+      "mc_maximum_curvature": 4.4,
+      "mc_bootstrap_ci95_low": 4.4,
+      "mc_bootstrap_ci95_high": 4.4,
+      "n_events": 243920,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    },
+    {
+      "region": "Asia-Pacific",
+      "period": "early 1990–2005",
+      "start_year": 1990,
+      "end_year": 2005,
+      "mc_maximum_curvature": 4.4,
+      "mc_bootstrap_ci95_low": 4.4,
+      "mc_bootstrap_ci95_high": 4.500000000000001,
+      "n_events": 94298,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    },
+    {
+      "region": "Asia-Pacific",
+      "period": "recent 2006–2023",
+      "start_year": 2006,
+      "end_year": 2023,
+      "mc_maximum_curvature": 4.4,
+      "mc_bootstrap_ci95_low": 4.4,
+      "mc_bootstrap_ci95_high": 4.4,
+      "n_events": 149622,
+      "bin_width": 0.1,
+      "bootstrap_replicates": 1000
+    }
+  ],
+  "common_analysis_threshold": 4.5,
+  "b_values": [
+    {
+      "region": "California region",
+      "catalog": "raw",
+      "mc_used": 3.6,
+      "b_value": 0.9314293295972143,
+      "b_standard_error": 0.012579273920549094,
+      "b_ci95_low": 0.9067744057612741,
+      "b_ci95_high": 0.9560842534331544,
+      "n_events": 4682,
+      "mean_magnitude": 4.01626670226399
+    },
+    {
+      "region": "California region",
+      "catalog": "Gardner–Knopoff background",
+      "mc_used": 3.6,
+      "b_value": 0.8463361596098652,
+      "b_standard_error": 0.01893630322105134,
+      "b_ci95_low": 0.8092216872962747,
+      "b_ci95_high": 0.8834506319234556,
+      "n_events": 1856,
+      "mean_magnitude": 4.063146551724138
+    },
+    {
+      "region": "Asia-Pacific",
+      "catalog": "raw",
+      "mc_used": 4.4,
+      "b_value": 1.0525370628542636,
+      "b_standard_error": 0.0026085181573718493,
+      "b_ci95_low": 1.047424461212796,
+      "b_ci95_high": 1.0576496644957312,
+      "n_events": 149392,
+      "mean_magnitude": 4.762616806790191
+    },
+    {
+      "region": "Asia-Pacific",
+      "catalog": "Gardner–Knopoff background",
+      "mc_used": 4.4,
+      "b_value": 0.9261663407750699,
+      "b_standard_error": 0.0037219889621798435,
+      "b_ci95_low": 0.9188713764583417,
+      "b_ci95_high": 0.933461305091798,
+      "n_events": 60182,
+      "mean_magnitude": 4.818916287261972
+    }
+  ],
+  "b_value_differences": [
+    {
+      "catalog": "raw",
+      "difference_AsiaPacific_minus_California": 0.12110773325704938,
+      "difference_standard_error": 0.012846886756936297,
+      "difference_ci95_low": 0.09592829789998966,
+      "difference_ci95_high": 0.1462871686141091,
+      "wald_z_exploratory": 9.427010259249062,
+      "wald_p_value_exploratory": 4.2194427514953215e-21
+    },
+    {
+      "catalog": "Gardner–Knopoff background",
+      "difference_AsiaPacific_minus_California": 0.07983018116520468,
+      "difference_standard_error": 0.01929862123350235,
+      "difference_ci95_low": 0.04200557859626012,
+      "difference_ci95_high": 0.11765478373414925,
+      "wald_z_exploratory": 4.136574328254068,
+      "wald_p_value_exploratory": 3.525291986435653e-05
+    }
+  ],
+  "declustering_summary": [
+    {
+      "region": "California region",
+      "input_events_M3_5_plus": 6052,
+      "background_events_M3_5_plus": 2315,
+      "aftershocks_M3_5_plus": 3737,
+      "aftershock_share_M3_5_plus": 0.6174818241903502,
+      "raw_events_at_common_threshold": 547,
+      "background_events_at_common_threshold": 253,
+      "removed_share_at_common_threshold": 0.5374771480804388,
+      "common_threshold": 4.5
+    },
+    {
+      "region": "Asia-Pacific",
+      "input_events_M3_5_plus": 243920,
+      "background_events_M3_5_plus": 96449,
+      "aftershocks_M3_5_plus": 147471,
+      "aftershock_share_M3_5_plus": 0.604587569694982,
+      "raw_events_at_common_threshold": 122507,
+      "background_events_at_common_threshold": 50330,
+      "removed_share_at_common_threshold": 0.5891663333523799,
+      "common_threshold": 4.5
+    }
+  ],
+  "region_areas": [
+    {
+      "region": "California region",
+      "min_longitude": -125.0,
+      "max_longitude": -113.0,
+      "min_latitude": 32.0,
+      "max_latitude": 43.0,
+      "bounding_box_surface_area_km2": 1292839.2998621073,
+      "area_definition": "spherical coordinate rectangle; land and ocean included"
+    },
+    {
+      "region": "Asia-Pacific",
+      "min_longitude": 60.0,
+      "max_longitude": 180.0,
+      "min_latitude": -45.0,
+      "max_latitude": 55.0,
+      "bounding_box_surface_area_km2": 129748758.73480026,
+      "area_definition": "spherical coordinate rectangle; land and ocean included"
+    }
+  ],
+  "normalized_rate_summary": [
+    {
+      "region": "California region",
+      "catalog": "raw",
+      "threshold": 4.5,
+      "mean_annual_count": 16.08823529411765,
+      "mean_events_per_10000_km2_per_year": 0.12444110645332022,
+      "mean_events_per_million_people_per_year": 0.46252768092457797,
+      "mean_population_1990_2023": 35701515.26470588,
+      "bounding_box_surface_area_km2": 1292839.2998621073
+    },
+    {
+      "region": "California region",
+      "catalog": "Gardner–Knopoff background",
+      "threshold": 4.5,
+      "mean_annual_count": 7.4411764705882355,
+      "mean_events_per_10000_km2_per_year": 0.057556855452815386,
+      "mean_events_per_million_people_per_year": 0.21263391245156668,
+      "mean_population_1990_2023": 35701515.26470588,
+      "bounding_box_surface_area_km2": 1292839.2998621073
+    },
+    {
+      "region": "Asia-Pacific",
+      "catalog": "raw",
+      "threshold": 4.5,
+      "mean_annual_count": 3603.1470588235293,
+      "mean_events_per_10000_km2_per_year": 0.27770185194512537,
+      "mean_events_per_million_people_per_year": 0.9527765511866612,
+      "mean_population_1990_2023": 3758887475.3651395,
+      "bounding_box_surface_area_km2": 129748758.73480026
+    },
+    {
+      "region": "Asia-Pacific",
+      "catalog": "Gardner–Knopoff background",
+      "threshold": 4.5,
+      "mean_annual_count": 1480.2941176470588,
+      "mean_events_per_10000_km2_per_year": 0.1140892700694504,
+      "mean_events_per_million_people_per_year": 0.39298777040100713,
+      "mean_population_1990_2023": 3758887475.3651395,
+      "bounding_box_surface_area_km2": 129748758.73480026
+    }
+  ],
+  "methodology_completion_updated_at_utc": "2026-12-04T03:57:17.704779+00:00"
+}

@@ -1,0 +1,3 @@
+﻿region,min_longitude,max_longitude,min_latitude,max_latitude,bounding_box_surface_area_km2,area_definition
+California region,-125.0,-113.0,32.0,43.0,1292839.2998621073,spherical coordinate rectangle; land and ocean included
+Asia-Pacific,60.0,180.0,-45.0,55.0,129748758.73480026,spherical coordinate rectangle; land and ocean included

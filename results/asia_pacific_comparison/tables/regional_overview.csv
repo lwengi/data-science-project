@@ -1,0 +1,3 @@
+﻿region,records,first_event_utc,last_event_utc,minimum_magnitude,maximum_magnitude,median_depth_km,unique_event_ids
+Asia-Pacific,122507,1990-01-01 09:03:12.880000+00:00,2023-12-31 19:19:14.340000+00:00,4.5,9.1,33.0,122507
+California region,547,1990-01-16 20:08:20.460000+00:00,2023-12-01 07:43:27.480000+00:00,4.5,7.3,6.5,547

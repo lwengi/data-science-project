@@ -1,0 +1,3 @@
+﻿region,input_events_M3_5_plus,background_events_M3_5_plus,aftershocks_M3_5_plus,aftershock_share_M3_5_plus,raw_events_at_common_threshold,background_events_at_common_threshold,removed_share_at_common_threshold,common_threshold
+California region,6052,2315,3737,0.6174818241903502,547,253,0.5374771480804388,4.5
+Asia-Pacific,243920,96449,147471,0.604587569694982,122507,50330,0.5891663333523799,4.5

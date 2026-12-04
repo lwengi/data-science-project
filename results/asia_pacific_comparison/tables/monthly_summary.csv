@@ -1,0 +1,817 @@
+﻿year,month,count,region
+1990,1,2,California region
+1990,2,1,California region
+1990,3,2,California region
+1990,4,6,California region
+1990,5,0,California region
+1990,6,0,California region
+1990,7,0,California region
+1990,8,0,California region
+1990,9,0,California region
+1990,10,1,California region
+1990,11,0,California region
+1990,12,0,California region
+1991,1,0,California region
+1991,2,1,California region
+1991,3,1,California region
+1991,4,1,California region
+1991,5,0,California region
+1991,6,1,California region
+1991,7,0,California region
+1991,8,1,California region
+1991,9,1,California region
+1991,10,0,California region
+1991,11,0,California region
+1991,12,0,California region
+1992,1,0,California region
+1992,2,0,California region
+1992,3,1,California region
+1992,4,10,California region
+1992,5,3,California region
+1992,6,34,California region
+1992,7,12,California region
+1992,8,5,California region
+1992,9,2,California region
+1992,10,2,California region
+1992,11,2,California region
+1992,12,3,California region
+1993,1,1,California region
+1993,2,2,California region
+1993,3,0,California region
+1993,4,0,California region
+1993,5,7,California region
+1993,6,0,California region
+1993,7,0,California region
+1993,8,2,California region
+1993,9,2,California region
+1993,10,0,California region
+1993,11,1,California region
+1993,12,1,California region
+1994,1,21,California region
+1994,2,0,California region
+1994,3,2,California region
+1994,4,1,California region
+1994,5,0,California region
+1994,6,2,California region
+1994,7,0,California region
+1994,8,2,California region
+1994,9,4,California region
+1994,10,2,California region
+1994,11,1,California region
+1994,12,3,California region
+1995,1,0,California region
+1995,2,0,California region
+1995,3,0,California region
+1995,4,1,California region
+1995,5,1,California region
+1995,6,1,California region
+1995,7,0,California region
+1995,8,1,California region
+1995,9,3,California region
+1995,10,0,California region
+1995,11,1,California region
+1995,12,3,California region
+1996,1,1,California region
+1996,2,0,California region
+1996,3,0,California region
+1996,4,1,California region
+1996,5,1,California region
+1996,6,0,California region
+1996,7,0,California region
+1996,8,1,California region
+1996,9,0,California region
+1996,10,0,California region
+1996,11,1,California region
+1996,12,1,California region
+1997,1,3,California region
+1997,2,0,California region
+1997,3,1,California region
+1997,4,2,California region
+1997,5,0,California region
+1997,6,2,California region
+1997,7,1,California region
+1997,8,1,California region
+1997,9,0,California region
+1997,10,0,California region
+1997,11,7,California region
+1997,12,1,California region
+1998,1,1,California region
+1998,2,0,California region
+1998,3,4,California region
+1998,4,0,California region
+1998,5,0,California region
+1998,6,1,California region
+1998,7,3,California region
+1998,8,2,California region
+1998,9,0,California region
+1998,10,3,California region
+1998,11,2,California region
+1998,12,0,California region
+1999,1,1,California region
+1999,2,1,California region
+1999,3,0,California region
+1999,4,0,California region
+1999,5,3,California region
+1999,6,1,California region
+1999,7,0,California region
+1999,8,5,California region
+1999,9,2,California region
+1999,10,20,California region
+1999,11,0,California region
+1999,12,1,California region
+2000,1,1,California region
+2000,2,0,California region
+2000,3,0,California region
+2000,4,1,California region
+2000,5,2,California region
+2000,6,2,California region
+2000,7,0,California region
+2000,8,0,California region
+2000,9,1,California region
+2000,10,0,California region
+2000,11,0,California region
+2000,12,0,California region
+2001,1,0,California region
+2001,2,1,California region
+2001,3,0,California region
+2001,4,0,California region
+2001,5,0,California region
+2001,6,0,California region
+2001,7,2,California region
+2001,8,1,California region
+2001,9,0,California region
+2001,10,1,California region
+2001,11,0,California region
+2001,12,2,California region
+2002,1,0,California region
+2002,2,1,California region
+2002,3,1,California region
+2002,4,1,California region
+2002,5,1,California region
+2002,6,1,California region
+2002,7,0,California region
+2002,8,0,California region
+2002,9,1,California region
+2002,10,1,California region
+2002,11,0,California region
+2002,12,1,California region
+2003,1,1,California region
+2003,2,3,California region
+2003,3,1,California region
+2003,4,0,California region
+2003,5,0,California region
+2003,6,0,California region
+2003,7,0,California region
+2003,8,0,California region
+2003,9,0,California region
+2003,10,0,California region
+2003,11,1,California region
+2003,12,3,California region
+2004,1,0,California region
+2004,2,1,California region
+2004,3,1,California region
+2004,4,0,California region
+2004,5,1,California region
+2004,6,1,California region
+2004,7,0,California region
+2004,8,0,California region
+2004,9,8,California region
+2004,10,1,California region
+2004,11,0,California region
+2004,12,0,California region
+2005,1,0,California region
+2005,2,0,California region
+2005,3,1,California region
+2005,4,1,California region
+2005,5,0,California region
+2005,6,3,California region
+2005,7,0,California region
+2005,8,2,California region
+2005,9,3,California region
+2005,10,1,California region
+2005,11,0,California region
+2005,12,0,California region
+2006,1,0,California region
+2006,2,0,California region
+2006,3,1,California region
+2006,4,0,California region
+2006,5,2,California region
+2006,6,0,California region
+2006,7,1,California region
+2006,8,1,California region
+2006,9,0,California region
+2006,10,1,California region
+2006,11,1,California region
+2006,12,0,California region
+2007,1,0,California region
+2007,2,2,California region
+2007,3,1,California region
+2007,4,1,California region
+2007,5,1,California region
+2007,6,2,California region
+2007,7,0,California region
+2007,8,1,California region
+2007,9,1,California region
+2007,10,1,California region
+2007,11,0,California region
+2007,12,0,California region
+2008,1,2,California region
+2008,2,12,California region
+2008,3,0,California region
+2008,4,4,California region
+2008,5,0,California region
+2008,6,0,California region
+2008,7,1,California region
+2008,8,1,California region
+2008,9,1,California region
+2008,10,1,California region
+2008,11,2,California region
+2008,12,3,California region
+2009,1,0,California region
+2009,2,0,California region
+2009,3,1,California region
+2009,4,0,California region
+2009,5,2,California region
+2009,6,0,California region
+2009,7,0,California region
+2009,8,1,California region
+2009,9,1,California region
+2009,10,5,California region
+2009,11,1,California region
+2009,12,2,California region
+2010,1,1,California region
+2010,2,1,California region
+2010,3,2,California region
+2010,4,23,California region
+2010,5,6,California region
+2010,6,1,California region
+2010,7,1,California region
+2010,8,0,California region
+2010,9,2,California region
+2010,10,0,California region
+2010,11,1,California region
+2010,12,1,California region
+2011,1,1,California region
+2011,2,2,California region
+2011,3,0,California region
+2011,4,1,California region
+2011,5,0,California region
+2011,6,0,California region
+2011,7,0,California region
+2011,8,1,California region
+2011,9,0,California region
+2011,10,2,California region
+2011,11,0,California region
+2011,12,0,California region
+2012,1,0,California region
+2012,2,2,California region
+2012,3,0,California region
+2012,4,0,California region
+2012,5,0,California region
+2012,6,0,California region
+2012,7,2,California region
+2012,8,6,California region
+2012,9,1,California region
+2012,10,1,California region
+2012,11,0,California region
+2012,12,0,California region
+2013,1,0,California region
+2013,2,1,California region
+2013,3,1,California region
+2013,4,0,California region
+2013,5,3,California region
+2013,6,0,California region
+2013,7,0,California region
+2013,8,0,California region
+2013,9,0,California region
+2013,10,1,California region
+2013,11,0,California region
+2013,12,0,California region
+2014,1,1,California region
+2014,2,0,California region
+2014,3,1,California region
+2014,4,0,California region
+2014,5,0,California region
+2014,6,0,California region
+2014,7,1,California region
+2014,8,1,California region
+2014,9,0,California region
+2014,10,0,California region
+2014,11,4,California region
+2014,12,0,California region
+2015,1,2,California region
+2015,2,1,California region
+2015,3,0,California region
+2015,4,0,California region
+2015,5,1,California region
+2015,6,0,California region
+2015,7,2,California region
+2015,8,0,California region
+2015,9,1,California region
+2015,10,0,California region
+2015,11,0,California region
+2015,12,0,California region
+2016,1,0,California region
+2016,2,2,California region
+2016,3,0,California region
+2016,4,0,California region
+2016,5,0,California region
+2016,6,1,California region
+2016,7,2,California region
+2016,8,1,California region
+2016,9,0,California region
+2016,10,0,California region
+2016,11,0,California region
+2016,12,4,California region
+2017,1,0,California region
+2017,2,0,California region
+2017,3,0,California region
+2017,4,0,California region
+2017,5,0,California region
+2017,6,0,California region
+2017,7,0,California region
+2017,8,0,California region
+2017,9,0,California region
+2017,10,0,California region
+2017,11,1,California region
+2017,12,0,California region
+2018,1,0,California region
+2018,2,0,California region
+2018,3,1,California region
+2018,4,1,California region
+2018,5,0,California region
+2018,6,0,California region
+2018,7,1,California region
+2018,8,0,California region
+2018,9,0,California region
+2018,10,0,California region
+2018,11,1,California region
+2018,12,0,California region
+2019,1,0,California region
+2019,2,0,California region
+2019,3,0,California region
+2019,4,0,California region
+2019,5,0,California region
+2019,6,1,California region
+2019,7,34,California region
+2019,8,1,California region
+2019,9,1,California region
+2019,10,1,California region
+2019,11,1,California region
+2019,12,0,California region
+2020,1,1,California region
+2020,2,0,California region
+2020,3,3,California region
+2020,4,3,California region
+2020,5,15,California region
+2020,6,7,California region
+2020,7,1,California region
+2020,8,2,California region
+2020,9,1,California region
+2020,10,1,California region
+2020,11,1,California region
+2020,12,4,California region
+2021,1,0,California region
+2021,2,0,California region
+2021,3,1,California region
+2021,4,0,California region
+2021,5,1,California region
+2021,6,1,California region
+2021,7,5,California region
+2021,8,1,California region
+2021,9,0,California region
+2021,10,1,California region
+2021,11,0,California region
+2021,12,3,California region
+2022,1,2,California region
+2022,2,1,California region
+2022,3,0,California region
+2022,4,0,California region
+2022,5,0,California region
+2022,6,0,California region
+2022,7,1,California region
+2022,8,0,California region
+2022,9,1,California region
+2022,10,1,California region
+2022,11,0,California region
+2022,12,2,California region
+2023,1,1,California region
+2023,2,0,California region
+2023,3,1,California region
+2023,4,0,California region
+2023,5,2,California region
+2023,6,0,California region
+2023,7,1,California region
+2023,8,1,California region
+2023,9,3,California region
+2023,10,1,California region
+2023,11,0,California region
+2023,12,1,California region
+1990,1,159,Asia-Pacific
+1990,2,223,Asia-Pacific
+1990,3,243,Asia-Pacific
+1990,4,322,Asia-Pacific
+1990,5,211,Asia-Pacific
+1990,6,180,Asia-Pacific
+1990,7,339,Asia-Pacific
+1990,8,236,Asia-Pacific
+1990,9,225,Asia-Pacific
+1990,10,181,Asia-Pacific
+1990,11,202,Asia-Pacific
+1990,12,238,Asia-Pacific
+1991,1,215,Asia-Pacific
+1991,2,187,Asia-Pacific
+1991,3,169,Asia-Pacific
+1991,4,158,Asia-Pacific
+1991,5,195,Asia-Pacific
+1991,6,262,Asia-Pacific
+1991,7,194,Asia-Pacific
+1991,8,186,Asia-Pacific
+1991,9,197,Asia-Pacific
+1991,10,213,Asia-Pacific
+1991,11,164,Asia-Pacific
+1991,12,321,Asia-Pacific
+1992,1,190,Asia-Pacific
+1992,2,177,Asia-Pacific
+1992,3,206,Asia-Pacific
+1992,4,173,Asia-Pacific
+1992,5,290,Asia-Pacific
+1992,6,243,Asia-Pacific
+1992,7,241,Asia-Pacific
+1992,8,240,Asia-Pacific
+1992,9,207,Asia-Pacific
+1992,10,204,Asia-Pacific
+1992,11,197,Asia-Pacific
+1992,12,276,Asia-Pacific
+1993,1,173,Asia-Pacific
+1993,2,225,Asia-Pacific
+1993,3,229,Asia-Pacific
+1993,4,181,Asia-Pacific
+1993,5,185,Asia-Pacific
+1993,6,193,Asia-Pacific
+1993,7,233,Asia-Pacific
+1993,8,241,Asia-Pacific
+1993,9,187,Asia-Pacific
+1993,10,211,Asia-Pacific
+1993,11,194,Asia-Pacific
+1993,12,225,Asia-Pacific
+1994,1,167,Asia-Pacific
+1994,2,180,Asia-Pacific
+1994,3,145,Asia-Pacific
+1994,4,167,Asia-Pacific
+1994,5,240,Asia-Pacific
+1994,6,313,Asia-Pacific
+1994,7,250,Asia-Pacific
+1994,8,243,Asia-Pacific
+1994,9,221,Asia-Pacific
+1994,10,542,Asia-Pacific
+1994,11,232,Asia-Pacific
+1994,12,219,Asia-Pacific
+1995,1,262,Asia-Pacific
+1995,2,256,Asia-Pacific
+1995,3,205,Asia-Pacific
+1995,4,340,Asia-Pacific
+1995,5,365,Asia-Pacific
+1995,6,201,Asia-Pacific
+1995,7,203,Asia-Pacific
+1995,8,223,Asia-Pacific
+1995,9,153,Asia-Pacific
+1995,10,214,Asia-Pacific
+1995,11,172,Asia-Pacific
+1995,12,390,Asia-Pacific
+1996,1,234,Asia-Pacific
+1996,2,345,Asia-Pacific
+1996,3,184,Asia-Pacific
+1996,4,152,Asia-Pacific
+1996,5,151,Asia-Pacific
+1996,6,207,Asia-Pacific
+1996,7,154,Asia-Pacific
+1996,8,223,Asia-Pacific
+1996,9,435,Asia-Pacific
+1996,10,301,Asia-Pacific
+1996,11,367,Asia-Pacific
+1996,12,198,Asia-Pacific
+1997,1,198,Asia-Pacific
+1997,2,159,Asia-Pacific
+1997,3,254,Asia-Pacific
+1997,4,311,Asia-Pacific
+1997,5,197,Asia-Pacific
+1997,6,168,Asia-Pacific
+1997,7,188,Asia-Pacific
+1997,8,183,Asia-Pacific
+1997,9,152,Asia-Pacific
+1997,10,180,Asia-Pacific
+1997,11,245,Asia-Pacific
+1997,12,418,Asia-Pacific
+1998,1,168,Asia-Pacific
+1998,2,152,Asia-Pacific
+1998,3,134,Asia-Pacific
+1998,4,129,Asia-Pacific
+1998,5,226,Asia-Pacific
+1998,6,156,Asia-Pacific
+1998,7,212,Asia-Pacific
+1998,8,186,Asia-Pacific
+1998,9,197,Asia-Pacific
+1998,10,182,Asia-Pacific
+1998,11,214,Asia-Pacific
+1998,12,200,Asia-Pacific
+1999,1,172,Asia-Pacific
+1999,2,189,Asia-Pacific
+1999,3,172,Asia-Pacific
+1999,4,181,Asia-Pacific
+1999,5,215,Asia-Pacific
+1999,6,206,Asia-Pacific
+1999,7,176,Asia-Pacific
+1999,8,191,Asia-Pacific
+1999,9,240,Asia-Pacific
+1999,10,218,Asia-Pacific
+1999,11,201,Asia-Pacific
+1999,12,255,Asia-Pacific
+2000,1,185,Asia-Pacific
+2000,2,168,Asia-Pacific
+2000,3,186,Asia-Pacific
+2000,4,194,Asia-Pacific
+2000,5,253,Asia-Pacific
+2000,6,439,Asia-Pacific
+2000,7,400,Asia-Pacific
+2000,8,350,Asia-Pacific
+2000,9,191,Asia-Pacific
+2000,10,233,Asia-Pacific
+2000,11,571,Asia-Pacific
+2000,12,265,Asia-Pacific
+2001,1,235,Asia-Pacific
+2001,2,258,Asia-Pacific
+2001,3,206,Asia-Pacific
+2001,4,209,Asia-Pacific
+2001,5,186,Asia-Pacific
+2001,6,215,Asia-Pacific
+2001,7,178,Asia-Pacific
+2001,8,232,Asia-Pacific
+2001,9,193,Asia-Pacific
+2001,10,238,Asia-Pacific
+2001,11,218,Asia-Pacific
+2001,12,196,Asia-Pacific
+2002,1,255,Asia-Pacific
+2002,2,182,Asia-Pacific
+2002,3,241,Asia-Pacific
+2002,4,163,Asia-Pacific
+2002,5,194,Asia-Pacific
+2002,6,241,Asia-Pacific
+2002,7,212,Asia-Pacific
+2002,8,204,Asia-Pacific
+2002,9,328,Asia-Pacific
+2002,10,395,Asia-Pacific
+2002,11,320,Asia-Pacific
+2002,12,255,Asia-Pacific
+2003,1,209,Asia-Pacific
+2003,2,181,Asia-Pacific
+2003,3,291,Asia-Pacific
+2003,4,253,Asia-Pacific
+2003,5,271,Asia-Pacific
+2003,6,255,Asia-Pacific
+2003,7,264,Asia-Pacific
+2003,8,242,Asia-Pacific
+2003,9,348,Asia-Pacific
+2003,10,312,Asia-Pacific
+2003,11,359,Asia-Pacific
+2003,12,357,Asia-Pacific
+2004,1,298,Asia-Pacific
+2004,2,260,Asia-Pacific
+2004,3,223,Asia-Pacific
+2004,4,298,Asia-Pacific
+2004,5,321,Asia-Pacific
+2004,6,228,Asia-Pacific
+2004,7,234,Asia-Pacific
+2004,8,215,Asia-Pacific
+2004,9,256,Asia-Pacific
+2004,10,286,Asia-Pacific
+2004,11,431,Asia-Pacific
+2004,12,748,Asia-Pacific
+2005,1,1048,Asia-Pacific
+2005,2,361,Asia-Pacific
+2005,3,573,Asia-Pacific
+2005,4,693,Asia-Pacific
+2005,5,383,Asia-Pacific
+2005,6,344,Asia-Pacific
+2005,7,384,Asia-Pacific
+2005,8,335,Asia-Pacific
+2005,9,379,Asia-Pacific
+2005,10,453,Asia-Pacific
+2005,11,269,Asia-Pacific
+2005,12,320,Asia-Pacific
+2006,1,243,Asia-Pacific
+2006,2,234,Asia-Pacific
+2006,3,370,Asia-Pacific
+2006,4,237,Asia-Pacific
+2006,5,305,Asia-Pacific
+2006,6,268,Asia-Pacific
+2006,7,504,Asia-Pacific
+2006,8,344,Asia-Pacific
+2006,9,233,Asia-Pacific
+2006,10,356,Asia-Pacific
+2006,11,775,Asia-Pacific
+2006,12,343,Asia-Pacific
+2007,1,514,Asia-Pacific
+2007,2,274,Asia-Pacific
+2007,3,310,Asia-Pacific
+2007,4,630,Asia-Pacific
+2007,5,291,Asia-Pacific
+2007,6,294,Asia-Pacific
+2007,7,296,Asia-Pacific
+2007,8,356,Asia-Pacific
+2007,9,575,Asia-Pacific
+2007,10,348,Asia-Pacific
+2007,11,296,Asia-Pacific
+2007,12,296,Asia-Pacific
+2008,1,257,Asia-Pacific
+2008,2,277,Asia-Pacific
+2008,3,333,Asia-Pacific
+2008,4,354,Asia-Pacific
+2008,5,507,Asia-Pacific
+2008,6,385,Asia-Pacific
+2008,7,289,Asia-Pacific
+2008,8,282,Asia-Pacific
+2008,9,258,Asia-Pacific
+2008,10,352,Asia-Pacific
+2008,11,266,Asia-Pacific
+2008,12,307,Asia-Pacific
+2009,1,452,Asia-Pacific
+2009,2,434,Asia-Pacific
+2009,3,228,Asia-Pacific
+2009,4,252,Asia-Pacific
+2009,5,190,Asia-Pacific
+2009,6,202,Asia-Pacific
+2009,7,242,Asia-Pacific
+2009,8,327,Asia-Pacific
+2009,9,209,Asia-Pacific
+2009,10,414,Asia-Pacific
+2009,11,194,Asia-Pacific
+2009,12,232,Asia-Pacific
+2010,1,289,Asia-Pacific
+2010,2,197,Asia-Pacific
+2010,3,230,Asia-Pacific
+2010,4,223,Asia-Pacific
+2010,5,229,Asia-Pacific
+2010,6,265,Asia-Pacific
+2010,7,327,Asia-Pacific
+2010,8,373,Asia-Pacific
+2010,9,287,Asia-Pacific
+2010,10,271,Asia-Pacific
+2010,11,221,Asia-Pacific
+2010,12,656,Asia-Pacific
+2011,1,442,Asia-Pacific
+2011,2,269,Asia-Pacific
+2011,3,2193,Asia-Pacific
+2011,4,619,Asia-Pacific
+2011,5,584,Asia-Pacific
+2011,6,434,Asia-Pacific
+2011,7,441,Asia-Pacific
+2011,8,429,Asia-Pacific
+2011,9,314,Asia-Pacific
+2011,10,339,Asia-Pacific
+2011,11,315,Asia-Pacific
+2011,12,318,Asia-Pacific
+2012,1,373,Asia-Pacific
+2012,2,444,Asia-Pacific
+2012,3,430,Asia-Pacific
+2012,4,549,Asia-Pacific
+2012,5,293,Asia-Pacific
+2012,6,274,Asia-Pacific
+2012,7,307,Asia-Pacific
+2012,8,280,Asia-Pacific
+2012,9,421,Asia-Pacific
+2012,10,310,Asia-Pacific
+2012,11,279,Asia-Pacific
+2012,12,353,Asia-Pacific
+2013,1,342,Asia-Pacific
+2013,2,779,Asia-Pacific
+2013,3,267,Asia-Pacific
+2013,4,337,Asia-Pacific
+2013,5,360,Asia-Pacific
+2013,6,260,Asia-Pacific
+2013,7,320,Asia-Pacific
+2013,8,293,Asia-Pacific
+2013,9,267,Asia-Pacific
+2013,10,395,Asia-Pacific
+2013,11,345,Asia-Pacific
+2013,12,364,Asia-Pacific
+2014,1,356,Asia-Pacific
+2014,2,311,Asia-Pacific
+2014,3,302,Asia-Pacific
+2014,4,608,Asia-Pacific
+2014,5,371,Asia-Pacific
+2014,6,340,Asia-Pacific
+2014,7,347,Asia-Pacific
+2014,8,342,Asia-Pacific
+2014,9,268,Asia-Pacific
+2014,10,346,Asia-Pacific
+2014,11,457,Asia-Pacific
+2014,12,320,Asia-Pacific
+2015,1,291,Asia-Pacific
+2015,2,288,Asia-Pacific
+2015,3,295,Asia-Pacific
+2015,4,313,Asia-Pacific
+2015,5,491,Asia-Pacific
+2015,6,281,Asia-Pacific
+2015,7,301,Asia-Pacific
+2015,8,286,Asia-Pacific
+2015,9,304,Asia-Pacific
+2015,10,249,Asia-Pacific
+2015,11,340,Asia-Pacific
+2015,12,334,Asia-Pacific
+2016,1,286,Asia-Pacific
+2016,2,239,Asia-Pacific
+2016,3,237,Asia-Pacific
+2016,4,412,Asia-Pacific
+2016,5,301,Asia-Pacific
+2016,6,315,Asia-Pacific
+2016,7,316,Asia-Pacific
+2016,8,367,Asia-Pacific
+2016,9,446,Asia-Pacific
+2016,10,249,Asia-Pacific
+2016,11,446,Asia-Pacific
+2016,12,647,Asia-Pacific
+2017,1,366,Asia-Pacific
+2017,2,266,Asia-Pacific
+2017,3,269,Asia-Pacific
+2017,4,259,Asia-Pacific
+2017,5,244,Asia-Pacific
+2017,6,214,Asia-Pacific
+2017,7,259,Asia-Pacific
+2017,8,223,Asia-Pacific
+2017,9,252,Asia-Pacific
+2017,10,269,Asia-Pacific
+2017,11,474,Asia-Pacific
+2017,12,285,Asia-Pacific
+2018,1,254,Asia-Pacific
+2018,2,367,Asia-Pacific
+2018,3,340,Asia-Pacific
+2018,4,235,Asia-Pacific
+2018,5,254,Asia-Pacific
+2018,6,241,Asia-Pacific
+2018,7,257,Asia-Pacific
+2018,8,432,Asia-Pacific
+2018,9,401,Asia-Pacific
+2018,10,503,Asia-Pacific
+2018,11,296,Asia-Pacific
+2018,12,516,Asia-Pacific
+2019,1,355,Asia-Pacific
+2019,2,334,Asia-Pacific
+2019,3,293,Asia-Pacific
+2019,4,410,Asia-Pacific
+2019,5,334,Asia-Pacific
+2019,6,280,Asia-Pacific
+2019,7,390,Asia-Pacific
+2019,8,268,Asia-Pacific
+2019,9,260,Asia-Pacific
+2019,10,337,Asia-Pacific
+2019,11,378,Asia-Pacific
+2019,12,366,Asia-Pacific
+2020,1,307,Asia-Pacific
+2020,2,259,Asia-Pacific
+2020,3,254,Asia-Pacific
+2020,4,248,Asia-Pacific
+2020,5,270,Asia-Pacific
+2020,6,265,Asia-Pacific
+2020,7,292,Asia-Pacific
+2020,8,282,Asia-Pacific
+2020,9,285,Asia-Pacific
+2020,10,260,Asia-Pacific
+2020,11,246,Asia-Pacific
+2020,12,265,Asia-Pacific
+2021,1,277,Asia-Pacific
+2021,2,608,Asia-Pacific
+2021,3,412,Asia-Pacific
+2021,4,264,Asia-Pacific
+2021,5,370,Asia-Pacific
+2021,6,296,Asia-Pacific
+2021,7,304,Asia-Pacific
+2021,8,357,Asia-Pacific
+2021,9,278,Asia-Pacific
+2021,10,275,Asia-Pacific
+2021,11,293,Asia-Pacific
+2021,12,392,Asia-Pacific
+2022,1,304,Asia-Pacific
+2022,2,332,Asia-Pacific
+2022,3,411,Asia-Pacific
+2022,4,374,Asia-Pacific
+2022,5,280,Asia-Pacific
+2022,6,250,Asia-Pacific
+2022,7,363,Asia-Pacific
+2022,8,308,Asia-Pacific
+2022,9,358,Asia-Pacific
+2022,10,305,Asia-Pacific
+2022,11,337,Asia-Pacific
+2022,12,298,Asia-Pacific
+2023,1,380,Asia-Pacific
+2023,2,241,Asia-Pacific
+2023,3,280,Asia-Pacific
+2023,4,300,Asia-Pacific
+2023,5,414,Asia-Pacific
+2023,6,292,Asia-Pacific
+2023,7,255,Asia-Pacific
+2023,8,243,Asia-Pacific
+2023,9,288,Asia-Pacific
+2023,10,446,Asia-Pacific
+2023,11,461,Asia-Pacific
+2023,12,812,Asia-Pacific

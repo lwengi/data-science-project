@@ -1,0 +1,7 @@
+﻿region,period,start_year,end_year,mc_maximum_curvature,mc_bootstrap_ci95_low,mc_bootstrap_ci95_high,n_events,bin_width,bootstrap_replicates
+California region,full 1990–2023,1990,2023,3.6,3.6,3.6,6052,0.1,1000
+California region,early 1990–2005,1990,2005,3.6,3.5,3.6,2999,0.1,1000
+California region,recent 2006–2023,2006,2023,3.6,3.6,3.6,3053,0.1,1000
+Asia-Pacific,full 1990–2023,1990,2023,4.4,4.4,4.4,243920,0.1,1000
+Asia-Pacific,early 1990–2005,1990,2005,4.4,4.4,4.500000000000001,94298,0.1,1000
+Asia-Pacific,recent 2006–2023,2006,2023,4.4,4.4,4.4,149622,0.1,1000

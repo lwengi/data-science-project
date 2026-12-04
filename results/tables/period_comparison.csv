@@ -1,0 +1,2 @@
+﻿early_period,recent_period,n_early_years,n_recent_years,early_mean,recent_mean,difference_recent_minus_early,difference_ci95_low,difference_ci95_high,relative_change_pct,welch_t_recent_minus_early,welch_df,welch_p_value_exploratory
+"[1990, 2000]","[2013, 2023]",11,11,2276.3636363636365,1505.4545454545455,-770.909090909091,-2070.3546948749454,528.5365130567634,-33.86581469648563,-1.2662448001710194,14.766856861238098,0.22503663584494976

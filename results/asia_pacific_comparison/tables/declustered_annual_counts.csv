@@ -1,0 +1,69 @@
+﻿region,year,raw_count,background_count
+California region,1990,12,9
+California region,1991,6,6
+California region,1992,74,15
+California region,1993,16,10
+California region,1994,38,7
+California region,1995,11,6
+California region,1996,6,5
+California region,1997,18,11
+California region,1998,16,11
+California region,1999,34,11
+California region,2000,7,6
+California region,2001,7,5
+California region,2002,8,7
+California region,2003,9,5
+California region,2004,13,6
+California region,2005,11,9
+California region,2006,7,7
+California region,2007,10,9
+California region,2008,27,16
+California region,2009,13,9
+California region,2010,39,4
+California region,2011,7,5
+California region,2012,12,6
+California region,2013,6,5
+California region,2014,8,7
+California region,2015,7,5
+California region,2016,10,9
+California region,2017,1,1
+California region,2018,4,4
+California region,2019,39,6
+California region,2020,39,12
+California region,2021,13,9
+California region,2022,8,4
+California region,2023,11,6
+Asia-Pacific,1990,2759,1503
+Asia-Pacific,1991,2461,1256
+Asia-Pacific,1992,2644,1275
+Asia-Pacific,1993,2477,1165
+Asia-Pacific,1994,2919,1216
+Asia-Pacific,1995,2984,1136
+Asia-Pacific,1996,2951,1102
+Asia-Pacific,1997,2653,1193
+Asia-Pacific,1998,2156,1130
+Asia-Pacific,1999,2416,1180
+Asia-Pacific,2000,3435,1251
+Asia-Pacific,2001,2564,1187
+Asia-Pacific,2002,2990,1356
+Asia-Pacific,2003,3342,1463
+Asia-Pacific,2004,3798,1592
+Asia-Pacific,2005,5542,1633
+Asia-Pacific,2006,4212,1573
+Asia-Pacific,2007,4480,1657
+Asia-Pacific,2008,3867,1464
+Asia-Pacific,2009,3376,1255
+Asia-Pacific,2010,3568,1384
+Asia-Pacific,2011,6697,1634
+Asia-Pacific,2012,4313,1589
+Asia-Pacific,2013,4329,1702
+Asia-Pacific,2014,4368,1860
+Asia-Pacific,2015,3773,1660
+Asia-Pacific,2016,4261,1724
+Asia-Pacific,2017,3380,1603
+Asia-Pacific,2018,4096,1781
+Asia-Pacific,2019,4005,1876
+Asia-Pacific,2020,3233,1699
+Asia-Pacific,2021,4126,1826
+Asia-Pacific,2022,3920,1720
+Asia-Pacific,2023,4412,1685

@@ -1,0 +1,3 @@
+﻿region,annual_files,downloaded_rows,expected_rows,first_year,last_year,row_count_match
+asia_pacific,34,122508,122508,1990,2023,True
+california_region,34,547,547,1990,2023,True

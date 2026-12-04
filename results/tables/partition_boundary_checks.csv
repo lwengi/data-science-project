@@ -1,0 +1,6 @@
+﻿source_file,final_calendar_day_utc,observed_events_on_final_day,coverage_status,last_recorded_time_utc
+CA_earthquake_1990_1994.csv,1994-12-31,0,unverified_no_observations,1994-12-30T11:28:42.500000+00:00
+CA_earthquake_1995_2000.csv,2000-12-31,0,unverified_no_observations,2000-12-30T21:47:07.930000+00:00
+CA_earthquake_2001_2010.csv,2010-12-31,0,unverified_no_observations,2010-12-30T17:37:20.820000+00:00
+CA_earthquake_2011_2017.csv,2017-12-31,0,unverified_no_observations,2017-12-30T21:32:15.280000+00:00
+CA_earthquake_2018_2023.csv,2023-12-31,0,unverified_no_observations,2023-12-30T08:29:11.160000+00:00
