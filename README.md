@@ -206,6 +206,8 @@ See `docs/VALIDATION.md` for full details.
 ## Project Repository 
 🔗 https://github.com/lwengi/data-science-project
 
+If you want to run these notebooks on your own computer, you can download them individually from GitHub or [download the submitted final project archive here](https://github.com/lwengi/data-science-project/releases/download/v1.0/cisc7204-Class_A-Team_03-FinalProjectArchive.zip).
+
 #### Key Findings
 - The regional earthquake catalogue exhibits strong interannual variability, with reproducible peaks in 1992, 2010 and 2019.
 - No statistically significant long‑term linear trend was detected at the 0.05 level; non‑significance does not imply stable hazard.
