@@ -38,11 +38,6 @@ It contains the complete local analysis, selected input snapshots, field definit
 │   ├── annual_summary.xlsx
 │   ├── analysis_report.html
 │   └── findings.md
-├── documents/
-│   ├── meeting_minutes/
-│   ├── video/
-│   ├── proposal/
-│   └── work_plan/
 ├── data/
 │   ├── source_provenance.json
 │   ├── manifests/
@@ -95,7 +90,6 @@ python src/run_analysis.py
 python -B -m unittest discover -s tests -v
 python src/validate_archive.py
 ```
-
 The runner executes all cells and writes outputs back into the notebook. Raw input data remains unchanged.
 Completeness bootstraps and declustering are the slowest computation stages.
 If imports fail, verify the selected kernel matches the active virtual environment.
@@ -172,10 +166,6 @@ Only files used by the notebook or legacy comparison are included.
 - `docs/FINAL_ARCHIVE_VALIDATION.json`: final validation output
 - `docs/PROPOSAL_REVIEW.md`: proposal consistency review
 - `docs/REVISION_SUMMARY.md`: summary of revisions
-- `documents/proposal/`: project proposal
-- `documents/meeting_minutes/`: team meeting records
-- `documents/work_plan/`: team work plan
-- `documents/video/`: presentation video guidance
 
 ## Comparison Scope
 - Time window: 1990–2023 (UTC)
@@ -207,6 +197,13 @@ Background counts, b-values, normalized rates and figures were regenerated.
 `tests/test_declustering_time_units.py` guards against misclassifying events far apart in time.
 See `docs/VALIDATION.md` for full details.
 
+## Visualisation
+
+<img width="2044" height="864" alt="01_annual_counts" src="https://github.com/user-attachments/assets/f263aec3-23d3-445f-9439-831190e6cd67" />
+
+<img width="1937" height="1436" alt="02_monthly_heatmap" src="https://github.com/user-attachments/assets/00613bdc-bc93-446a-9471-c9a23dfb318b" />
+
+<img width="2048" height="1163" alt="04_spatial_distribution" src="https://github.com/user-attachments/assets/abe64654-8e9f-4dd4-bb45-7bce145f6d0e" />
 
 ## Data Sources
 - U.S. Geological Survey. (n.d.). FDSN Event Web Service. [https://earthquake.usgs.gov/fdsnws/event/1/](https://earthquake.usgs.gov/fdsnws/event/1/)
