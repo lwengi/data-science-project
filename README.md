@@ -1,9 +1,9 @@
 # Contrasting Seismicity and Population Exposure Between the Asia-Pacific and the US West Coast, 1990–2023
 Class A, Team 03 | CISC7204 Final Project
 
-## Project Overview
-This project preserves the original California-region M≥2.5 analysis and adds a proposal-aligned California–Asia-Pacific comparison using fresh, source-consistent USGS ComCat extracts at M≥4.5.
-All paths used to run this submission are relative to the extracted project folder.
+## Research Question
+Between 1990 and 2023, how do the Asia-Pacific region and the US West Coast differ in:
+earthquake frequency, magnitude distribution, focal depth and exposed population?
 
 ## Submission Contents
 Extract `cisc7204-Class_A-Team_03-FinalProjectArchive.zip` to obtain the project root folder.
@@ -199,11 +199,22 @@ See `docs/VALIDATION.md` for full details.
 
 ## Visualisation
 
-<img width="2044" height="864" alt="01_annual_counts" src="https://github.com/user-attachments/assets/f263aec3-23d3-445f-9439-831190e6cd67" />
-
 <img width="1937" height="1436" alt="02_monthly_heatmap" src="https://github.com/user-attachments/assets/00613bdc-bc93-446a-9471-c9a23dfb318b" />
 
 <img width="2048" height="1163" alt="04_spatial_distribution" src="https://github.com/user-attachments/assets/abe64654-8e9f-4dd4-bb45-7bce145f6d0e" />
+
+## Project Repository
+https://github.com/lwengi/data-science-project
+
+#### Key Findings
+- The regional earthquake catalogue exhibits strong interannual variability, with reproducible peaks in 1992, 2010 and 2019.
+- No statistically significant long‑term linear trend was detected at the 0.05 level; non‑significance does not imply stable hazard.
+- A consistent pattern of missing observations on the final day of each raw time partition was observed.
+
+#### Limitations
+- Original data query parameters are unavailable. Magnitude homogenisation was not completed, and negative depth values remain unmodified. Missing end‑of‑partition records may reflect selection bias rather than zero seismic activity.
+- Aftershocks are included in the analysis. Welch inference assumes independent annual observations, an assumption compromised by clustering and variable catalogue coverage. HAC standard errors offer only partial robustness, and exploratory thresholds/lags have no multiple‑testing adjustment.
+- Scatter plots are not hazard/density maps, and rectangular study boundaries do not correspond to uniform tectonic or administrative zones. Population‑normalised counts do not equal individual risk. The area‑weighted exposure model assumes uniform national population, and overlapping event buffers lack a clear counting rule.
 
 ## Data Sources
 - U.S. Geological Survey. (n.d.). FDSN Event Web Service. [https://earthquake.usgs.gov/fdsnws/event/1/](https://earthquake.usgs.gov/fdsnws/event/1/)
