@@ -203,8 +203,8 @@ See `docs/VALIDATION.md` for full details.
 
 <img width="2048" height="1163" alt="04_spatial_distribution" src="https://github.com/user-attachments/assets/abe64654-8e9f-4dd4-bb45-7bce145f6d0e" />
 
-## Project Repository
-https://github.com/lwengi/data-science-project
+## Project Repository 
+🔗 https://github.com/lwengi/data-science-project
 
 #### Key Findings
 - The regional earthquake catalogue exhibits strong interannual variability, with reproducible peaks in 1992, 2010 and 2019.
